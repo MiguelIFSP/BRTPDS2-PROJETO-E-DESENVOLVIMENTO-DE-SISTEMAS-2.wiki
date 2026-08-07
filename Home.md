@@ -2,4 +2,4 @@ Este é um simples programa para gerenciar reuniões, utilizado como exemplo par
 
 Para visualizar a documentação, consulte:
 
-[Documentação](), para visualização dos requisitos e demais informações sobre a documentação do sistema
+[Documentação](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Documenta%C3%A7%C3%A3o), para visualização dos requisitos e demais informações sobre a documentação do sistema
