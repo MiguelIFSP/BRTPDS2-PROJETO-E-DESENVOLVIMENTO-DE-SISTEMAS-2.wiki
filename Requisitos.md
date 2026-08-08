@@ -16,3 +16,6 @@ A API REST deve ser construída em Node.js com Express, utilizando Prisma ORM pa
 
 ## RNF04 - Velocidade de Carregamento
 A tela inicial deve aparecer em, no máximo, 15 segundos após o login/autenticação
+
+## RNF05 - Documentação da API
+As rotas do backend devem ser documentadas utilizando Swagger/OpenAPI, apresentando parâmetros, exemplos de resposta e códigos de erro.
