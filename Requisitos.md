@@ -4,3 +4,6 @@ Descrevem funcionalidades do sistema.
 
 # Requisitos Não Funcionais
 Descrevem propriedades do sistema.
+
+## RNF02 - Tecnologias e Frameworks
+O aplicativo mobile deve ser construído com React Native e Expo, gerenciando seu estado com Zustand. O backend deve ser desenvolvido em Node.js com Express e ORM Prisma.
