@@ -9,13 +9,16 @@ Descrevem propriedades do sistema.
 O aplicativo mobile deve ser construído com React Native e Expo, gerenciando seu estado com Zustand. O backend deve ser desenvolvido em Node.js com Express e ORM Prisma.
 
 ## RNF02 - Proteção de Dados Sensíveis
-Nenhuma informação sensível de usuário ou do sistema deve ser exposta no aplicativo móvel.
+Nenhuma informação sensível de usuário ou do sistema deve ser exposta de forma indevida no aplicativo móvel para usuário o qual não tenha uma finalidade justa para acessar essas informações.
 
 ## RNF03 - Tecnologia Backend 
-A API REST deve ser construída em Node.js com Express, utilizando Prisma ORM para comunicação com o banco de dados MySQL
+A API REST deve ser construída em Node.js com Express, utilizando Prisma ORM para comunicação com o banco de dados MySQL.
 
 ## RNF04 - Velocidade de Carregamento
-A tela inicial deve aparecer em, no máximo, 15 segundos após o login/autenticação
+A tela inicial deve aparecer em, no máximo, 15 segundos após o login/autenticação.
 
 ## RNF05 - Documentação da API
 As rotas do backend devem ser documentadas utilizando Swagger/OpenAPI, apresentando parâmetros, exemplos de resposta e códigos de erro.
+
+## RNF06 - Criptografia de senha
+As senhas devem ser criptografadas em hash-256.
