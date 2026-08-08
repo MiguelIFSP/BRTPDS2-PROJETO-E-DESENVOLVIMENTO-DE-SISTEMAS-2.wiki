@@ -13,3 +13,6 @@ Nenhuma informação sensível de usuário ou do sistema deve ser exposta no apl
 
 ## RNF03 - Tecnologia Backend 
 A API REST deve ser construída em Node.js com Express, utilizando Prisma ORM para comunicação com o banco de dados MySQL
+
+## RNF04 - Velocidade de Carregamento
+A tela inicial deve aparecer em, no máximo, 15 segundos após o login/autenticação
