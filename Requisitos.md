@@ -10,3 +10,6 @@ O aplicativo mobile deve ser construído com React Native e Expo, gerenciando se
 
 ## RNF02 - Proteção de Dados Sensíveis
 Nenhuma informação sensível de usuário ou do sistema deve ser exposta no aplicativo móvel.
+
+## RNF03 - Tecnologia Backend 
+A API REST deve ser construída em Node.js com Express, utilizando Prisma ORM para comunicação com o banco de dados MySQL
