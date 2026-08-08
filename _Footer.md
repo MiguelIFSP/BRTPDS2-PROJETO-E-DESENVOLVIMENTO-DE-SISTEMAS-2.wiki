@@ -1,3 +1,3 @@
 <div align="center">
- <img width="1376" height="768" alt="Gemini_Generated_Image_oj0kgqoj0kgqoj0k" src="https://github.com/user-attachments/assets/fdcb627c-5d6d-4b8a-84be-c416f318a4d2" />
+ <img width="1376" height="346" alt="b" src="https://github.com/user-attachments/assets/abb22b24-f06a-42ac-a803-621ac5f8dd4c" />
 </div>
