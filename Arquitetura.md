@@ -58,7 +58,6 @@ Responsável pela interface da aplicação.
 **Tecnologias:**
 
 - React Native;
-- React Native Web;
 - Zustand;
 
 ---
