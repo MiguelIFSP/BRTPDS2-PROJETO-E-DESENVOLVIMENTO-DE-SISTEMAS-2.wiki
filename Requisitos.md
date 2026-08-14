@@ -22,3 +22,7 @@ As rotas do backend devem ser documentadas utilizando Swagger/OpenAPI, apresenta
 
 ## RNF06 - Criptografia de senha
 As senhas devem ser criptografadas em hash-256.
+
+## RNF07 - Interface gráfica
+RNF – Painel Administrativo:
+O painel administrativo deverá permitir o gerenciamento do sistema por meio de uma interface gráfica, sem a necessidade de utilização de comandos diretamente no terminal do servidor.
