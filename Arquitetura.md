@@ -23,10 +23,9 @@ A arquitetura é composta por:
 
 ## Diagrama da Arquitetura
 
-> Adicione a imagem da arquitetura ao repositório da Wiki e ajuste o caminho abaixo, caso necessário.
 
 ```markdown
-![Arquitetura do Sistema](images/arquitetura-sistema.png)
+<img width="1448" height="1086" alt="arquitetura" src="https://github.com/user-attachments/assets/d3c6d762-e8ed-40d6-8bc1-2937165a9562" />
 ```
 
 ---
