@@ -24,9 +24,7 @@ A arquitetura é composta por:
 ## Diagrama da Arquitetura
 
 
-```markdown
 <img width="1448" height="1086" alt="arquitetura" src="https://github.com/user-attachments/assets/d3c6d762-e8ed-40d6-8bc1-2937165a9562" />
-```
 
 ---
 
