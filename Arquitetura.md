@@ -60,9 +60,6 @@ Responsável pela interface da aplicação.
 - React Native;
 - React Native Web;
 - Zustand;
-- Nginx.
-
-O Nginx é utilizado para disponibilização do frontend.
 
 ---
 
