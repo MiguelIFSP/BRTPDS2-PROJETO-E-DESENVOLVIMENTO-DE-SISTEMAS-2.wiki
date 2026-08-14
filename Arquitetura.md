@@ -188,7 +188,6 @@ O servidor deve possuir espaço suficiente para:
 | React Native | Aplicativo Mobile |
 | React Native Web | Frontend |
 | Zustand | Gerenciamento de estado |
-| Nginx | Disponibilização do frontend |
 | Node.js | Backend |
 | Express | API e rotas do backend |
 | MySQL | Banco de dados |
