@@ -229,8 +229,8 @@ Servidor do Cliente
   │     └── Docker Compose
   │           ├── Frontend
   │           │     ├── React Native Web
-  │           │     ├── Zustand
-  │           │     └── Nginx
+  │           │     └── Zustand
+  │           │     
   │           │
   │           ├── Backend
   │           │     ├── Node.js
