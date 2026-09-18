@@ -1,10 +1,6 @@
 Os casos de uso descrevem o comportamento básico do sistema.
 
-## Caso de uso comissão
-
-## 1. Diagrama de Casos de Uso
-
-```
+```mermaid
 usecaseDiagram
     actor "Administrador da Organização" as Admin
     
