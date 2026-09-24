@@ -10,4 +10,4 @@ Para realizar o cadastro, o usuário não deve possuir uma conta cadastrada no s
 # Pós-condição
 O cadastro do usuário é registrado no sistema ou a solicitação de acesso é registrada para posterior análise e autorização.
 
-<img width="1066" height="794" alt="image" src="https://github.com/user-attachments/assets/03012a61-7000-49f8-89d2-9435bac8847c" />
+<img width="1066" height="594" alt="image" src="https://github.com/user-attachments/assets/03012a61-7000-49f8-89d2-9435bac8847c" />
