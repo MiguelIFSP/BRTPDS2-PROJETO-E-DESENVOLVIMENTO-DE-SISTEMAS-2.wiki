@@ -1,7 +1,7 @@
 # Descrição
 Este caso de uso ocorre quando o usuário deseja solicitar a criação de uma nova organização ou quando o administrador deseja gerenciar as organizações existentes no sistema.
 
-# Para maiores informações sobre os requisitos, consulte os RFs relacionados à gestão de organizações.
+Para maiores informações sobre os requisitos, consulte os RFs relacionados à gestão de organizações.
 
 # Autores
 Usuário / Administrador
