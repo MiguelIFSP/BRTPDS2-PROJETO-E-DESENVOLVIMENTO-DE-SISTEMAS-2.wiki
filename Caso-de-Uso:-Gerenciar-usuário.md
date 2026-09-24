@@ -1,4 +1,4 @@
-## Descrição
+# Descrição
 Este caso de uso ocorre quando o usuário deseja realizar seu cadastro no sistema ou solicitar acesso a uma organização. O usuário deverá informar os dados necessários para o cadastro ou para a solicitação de acesso, e o sistema deverá validar e registrar as informações fornecidas.
 
 ##Autores
