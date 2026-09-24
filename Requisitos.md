@@ -1,6 +1,8 @@
 # Requisitos Funcionais
 Descrevem funcionalidades do sistema.
 
+## RF02 - Gerenciar organizações
+Este requisito é realizado quando o usuário deseja solicitar a criação de uma nova organização ou quando o administrador deseja gerenciar as organizações cadastradas no sistema. O sistema deve permitir que o usuário solicite a criação de uma organização e que o administrador possa analisar, autorizar, revogar e gerenciar as organizações existentes. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF02)
 
 # Requisitos Não Funcionais
 Descrevem propriedades do sistema.
