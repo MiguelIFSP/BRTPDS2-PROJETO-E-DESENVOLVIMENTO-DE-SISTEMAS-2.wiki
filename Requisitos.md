@@ -11,7 +11,7 @@ Este requisito é realizado quando o usuário deseja solicitar a criação de um
 Descrevem propriedades do sistema.
 
 ## RNF01 - Tecnologias e Frameworks
-O aplicativo mobile deve ser construído com React Native e Expo, gerenciando seu estado com Zustand. O backend deve ser desenvolvido em Node.js com Express e ORM Prisma.
+O aplicativo mobile deve ser construído com React Native e Expo, gerenciando seu estado com Zustand. O backend deve ser desenvolvido em Node.js com Express e ORM Prisma (7.10).
 
 ## RNF02 - Proteção de Dados Sensíveis
 Nenhuma informação sensível de usuário ou do sistema deve ser exposta de forma indevida no aplicativo móvel para usuário o qual não tenha uma finalidade justa para acessar essas informações.
