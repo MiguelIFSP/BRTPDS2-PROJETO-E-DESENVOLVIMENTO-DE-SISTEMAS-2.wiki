@@ -11,3 +11,5 @@ O usuário deve estar autenticado no sistema. Para as operações administrativa
 
 # Pós-condição
 A solicitação de criação de organização é registrada ou a organização é gerenciada de acordo com a ação realizada pelo usuário ou administrador.
+
+<img width="880" height="760" alt="image" src="https://github.com/user-attachments/assets/92153eef-169d-40f1-8e49-6c5e29d948de" />
