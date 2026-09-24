@@ -29,8 +29,8 @@ As senhas devem ser criptografadas em hash-256.
 RNF – Painel Administrativo:
 O painel administrativo deverá permitir o gerenciamento do sistema por meio de uma interface gráfica, sem a necessidade de utilização de comandos diretamente no terminal do servidor.
 
-## RNF07 - Segurança no cadastro de organização
+## RNF08 - Segurança no cadastro de organização
 Os dados informados durante o cadastro de uma organização devem ser protegidos, permitindo o acesso e a alteração dessas informações somente a usuários autorizados.
 
-## RNF06 - Confirmação da solicitação de organização
+## RNF09 - Confirmação da solicitação de organização
 Após o cadastro de uma organização ser realizado com sucesso, o sistema deve apresentar uma seção informando ao usuário que a solicitação foi registrada e está pendente.
