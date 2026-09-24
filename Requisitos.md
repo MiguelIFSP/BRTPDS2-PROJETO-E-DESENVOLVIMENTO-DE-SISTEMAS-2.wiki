@@ -37,3 +37,9 @@ Os dados informados durante o cadastro de uma organização devem ser protegidos
 
 ## RNF09 - Confirmação da solicitação de organização
 Após o cadastro de uma organização ser realizado com sucesso, o sistema deve apresentar uma seção informando ao usuário que a solicitação foi registrada e está pendente.
+
+## RNF10 - Validação dos dados do cadastro
+O sistema deve validar os dados informados pelo usuário durante o cadastro, impedindo o registro de informações em formato inválido ou campos obrigatórios não preenchidos.
+
+## RNF11 - Facilidade de cadastro
+O processo de cadastro deve apresentar os campos e orientações necessárias de forma clara, permitindo que o usuário compreenda facilmente as informações que devem ser preenchidas.
