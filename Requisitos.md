@@ -4,7 +4,7 @@ Descrevem funcionalidades do sistema.
 ## RF01 - Cadastro de usuário
 Este requisito é realizado quando o usuário deseja realizar seu cadastro no sistema. O sistema deve permitir que o usuário informe seus dados, valide as informações fornecidas e registre seu cadastro, possibilitando posteriormente o acesso e gerenciamento de seus dados. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF01)
 
-## RF02 - Gerenciar organizações
+## RF02 - Cadastro de organizações
 Este requisito é realizado quando o usuário deseja solicitar a criação de uma nova organização ou quando o administrador deseja gerenciar as organizações cadastradas no sistema. O sistema deve permitir que o usuário solicite a criação de uma organização e que o administrador possa analisar, autorizar, revogar e gerenciar as organizações existentes. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF02)
 
 # Requisitos Não Funcionais
