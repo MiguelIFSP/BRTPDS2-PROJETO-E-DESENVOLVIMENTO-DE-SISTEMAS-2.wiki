@@ -1,5 +1,6 @@
 # Descrição
 Este caso de uso ocorre quando o usuário deseja realizar seu cadastro no sistema ou solicitar acesso a uma organização. O usuário deverá informar os dados necessários para o cadastro ou para a solicitação de acesso, e o sistema deverá validar e registrar as informações fornecidas.
+Para maiores informações sobre os requisitos, consulte o [RF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF01) relacionado ao Cadastro no Sistema.
 
 # Autores
 Usuário/Administrador
