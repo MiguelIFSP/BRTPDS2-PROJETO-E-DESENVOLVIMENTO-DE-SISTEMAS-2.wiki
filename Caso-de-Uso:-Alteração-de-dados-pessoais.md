@@ -4,7 +4,7 @@
 
 Este caso de uso ocorre quando o usuário autenticado deseja alterar seus dados pessoais, como nome e e-mail. O usuário deverá informar os novos dados, e o sistema deverá validar as informações e atualizar o registro.
 
-Para maiores informações sobre os requisitos, consulte o [RF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF03) relacionado à alteração de dados pessoais.
+Para maiores informações sobre os requisitos, consulte o [RF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF05) relacionado à alteração de dados pessoais.
 
 ## Autores
 
