@@ -86,8 +86,8 @@ classDiagram
 
 ## Observações
 
-- Um usuário pode pertencer a várias organizações via `OrganizacaoMembro`.
-- Uma organização pode ter vários membros e várias comissões.
-- Cada comissao tem uma equipe de usuários, modelada em `ComissaoEquipe`.
+- A modelagem relacional já representa as associações por meio de chaves estrangeiras e tabelas de junção.
+- `OrganizacaoMembro` atua como entidade associativa entre `User` e `Organizacao`.
+- `ComissaoEquipe` atua como entidade associativa entre `User` e `Comissao`.
 - `PasswordResetToken` guarda tokens temporários para recuperação de senha.
-- A relação `OrganizacaoMembro` centraliza o papel do usuário dentro da organização.
+- O diagrama mostra os conceitos principais do domínio, sem redundância com as relações já existentes no banco.
