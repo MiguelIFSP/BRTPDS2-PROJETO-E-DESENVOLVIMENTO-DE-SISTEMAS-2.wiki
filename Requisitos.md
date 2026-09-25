@@ -7,6 +7,22 @@ Este requisito é realizado quando o usuário deseja realizar seu cadastro no si
 ## RF02 - Cadastro de organizações
 Este requisito é realizado quando o usuário deseja solicitar a criação de uma nova organização ou quando o administrador deseja gerenciar as organizações cadastradas no sistema. O sistema deve permitir que o usuário solicite a criação de uma organização e que o administrador possa analisar, autorizar, revogar e gerenciar as organizações existentes. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF02)
 
+## RF03 - Troca de senha de usuário
+
+Este requisito é realizado quando o usuário autenticado deseja alterar sua própria senha no sistema. O sistema deve permitir que o usuário informe a senha atual e uma nova senha, validando as informações e armazenando o novo hash da senha. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF03)
+
+## RF04 - Recuperação de conta
+
+Este requisito é realizado quando o usuário perde o acesso à sua conta e deseja redefinir sua senha. O sistema deve permitir que o usuário informe o e-mail cadastrado, gere um token temporário e possibilite a definição de uma nova senha após a validação do token. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF04)
+
+## RF05 - Alteração de dados pessoais
+
+Este requisito é realizado quando o usuário autenticado deseja alterar seus dados pessoais, como nome e e-mail. O sistema deve validar as informações fornecidas, verificar a disponibilidade do novo e-mail e atualizar os dados do usuário. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF05)
+
+## RF06 - Tema preferido do aplicativo
+
+Este requisito é realizado quando o usuário autenticado deseja alterar o tema visual do aplicativo. O sistema deve permitir a escolha entre os temas claro, escuro ou seguir o sistema operacional, aplicando a alteração imediatamente e armazenando a preferência para futuras sessões. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF06)
+
 # Requisitos Não Funcionais
 Descrevem propriedades do sistema.
 
