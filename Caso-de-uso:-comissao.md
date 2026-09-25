@@ -30,9 +30,9 @@ Na gestão de equipe (UC03): O quadro de membros da comissão é atualizado. O s
 ```mermaid
 flowchart LR
     %% Atores
-    OrgMember(["👤 Membro da Org."])
-    AdminComissao(["👑 Admin da Comissão"])
-    Facilitador(["🛡️ Facilitador"])
+    OrgMember([" Membro da Org."])
+    AdminComissao(["Admin da Comissão"])
+    Facilitador(["Facilitador"])
 
     %% Casos de Uso
     UC01(["UC01: Criar Comissão"])
@@ -41,20 +41,14 @@ flowchart LR
     UC03_Add(["UC03: Adicionar Membro à Equipe"])
     UC03_Rem(["UC03: Remover Membro da Equipe"])
 
-    %% Relacionamentos - Membro Comum
+    %% Relacionamentos
     OrgMember -->|Cria e se torna Admin| UC01
     OrgMember -->|Visualiza| UC02_List
 
-    %% Relacionamentos - Admin
     AdminComissao -->|Controle Total| UC02_Del
     AdminComissao -->|Gerencia| UC03_Add
     AdminComissao -->|Gerencia| UC03_Rem
 
-    %% Relacionamentos - Facilitador
     Facilitador -->|Apoia gestão| UC03_Add
     Facilitador -->|Remove membros comuns| UC03_Rem
-
-    %% Herança
-    AdminComissao -.->|é um| OrgMember
-    Facilitador -.->|é um| OrgMember
 ```
