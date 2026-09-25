@@ -39,3 +39,33 @@ Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.c
 O Módulo de Comissões que permite a estruturação de grupos de trabalho dentro do BetterMeet.
 
 Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-uso:-comissao).
+
+# 8. Status do sistema e dos subsistemas
+
+O usuário autenticado consulta o status atual e o histórico dos subsistemas, que são verificados automaticamente a cada 3 horas e podem reportar o próprio status.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Status-do-sistema-e-dos-subsistemas).
+
+# 9. Relatórios do sistema
+
+O usuário autenticado visualiza indicadores de organizações e comissões, e o administrador também visualiza os relatórios globais e o de usuários.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Relat%C3%B3rios-do-sistema).
+
+# 10. Reinicialização de subsistemas
+
+O administrador inicia, para ou reinicia os subsistemas pelo painel de gestão, sem acessar o servidor.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Reinicializa%C3%A7%C3%A3o-de-subsistemas).
+
+# 11. Setup inicial e inicialização do sistema
+
+O administrador do servidor prepara e inicia todos os subsistemas de uma só vez com o script de setup.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Setup-inicial-e-inicializa%C3%A7%C3%A3o-do-sistema).
+
+# 12. Reset do sistema
+
+O administrador do servidor encerra os subsistemas e, se desejado, apaga os dados do sistema, podendo fazer backup dos volumes antes.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Reset-do-sistema).

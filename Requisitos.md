@@ -25,6 +25,21 @@ Este requisito é realizado quando um membro de uma organização aprovada desej
 ## RF08 - Gestão de Equipa e Papéis na Comissão
 Este requisito é realizado quando um Administrador ou Facilitador de uma comissão deseja gerenciar os participantes. O sistema deve permitir adicionar novos membros da organização atribuindo papéis específicos (`ADMINISTRADOR`, `FACILITADOR`, `SECRETARIO`, `MEMBRO`) e remover membros respeitando as travas de segurança (impedindo a remoção do último administrador ou ações indevidas por facilitadores).
 
+## RF09 - Status do sistema e dos subsistemas
+Este requisito é realizado quando um usuário autenticado deseja consultar o status atual e o histórico dos subsistemas, e automaticamente, quando o sistema verifica a saúde de cada subsistema a cada 3 horas. O sistema deve registrar cada checagem, permitir que os demais sistemas reportem o próprio status e exibir essas informações no aplicativo e no painel de gestão. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF09)
+
+## RF10 - Relatórios de usuários, organizações e comissões
+Este requisito é realizado quando o usuário autenticado deseja visualizar indicadores sobre organizações, comissões e usuários. O sistema deve calcular os relatórios a partir dos dados atuais, exibindo ao administrador os relatórios globais e o de usuários, e ao usuário comum apenas os das organizações e comissões das quais participa. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF10)
+
+## RF11 - Reinicialização de subsistemas
+Este requisito é realizado quando o administrador deseja iniciar, parar ou reiniciar um subsistema pelo painel de gestão, sem acessar o servidor. O sistema deve validar o administrador, executar a ação no PM2 ou no Docker apenas para subsistemas conhecidos e atualizar o status exibido no painel. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF11)
+
+## RF12 - Setup inicial e inicialização do sistema
+Este requisito é realizado quando o administrador do servidor deseja preparar e iniciar todos os subsistemas de uma só vez. O sistema deve fornecer um script que instala as dependências, configura os arquivos de ambiente, sobe os bancos e as APIs, cria o administrador padrão, registra o status inicial e disponibiliza o painel de gestão. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF12)
+
+## RF13 - Reset do sistema
+Este requisito é realizado quando o administrador do servidor deseja encerrar todos os subsistemas e, se desejado, apagar os dados do sistema. Os subsistemas devem ser encerrados pelo PM2 ou pelo painel de gestão e, para o reset completo, os containers e volumes do Docker devem ser removidos, com a possibilidade de backup prévio dos volumes. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF13)
+
 # Requisitos Não Funcionais
 Descrevem propriedades do sistema.
 
@@ -64,3 +79,72 @@ O processo de cadastro deve apresentar os campos e orientações necessárias de
 
 ## RNF12 - Autenticação Segura por Token JWT no Módulo de Comissões
 Todas as requisições de criação, listagem, exclusão e gestão de membros de comissões devem validar obrigatoriamente o token de autenticação JWT via cabeçalho HTTP (`Authorization: Bearer`), garantindo que o utilizador autenticado tenha permissões válidas antes de executar qualquer alteração no banco de dados.
+
+## RNF13 - Periodicidade das checagens automáticas
+O sistema deve verificar a saúde dos subsistemas a cada 3 horas (00h, 03h, 06h, 09h, 12h, 15h, 18h, 21h), sem intervenção manual
+
+## RNF14 - Isolamento de falhas entre checagens
+A falha em checar um subsistema não pode impedir a checagem dos demais (checagens executadas em paralelo, cada uma com seu próprio tratamento de erro)
+
+## RNF15 - Timeout de checagens externas
+Toda chamada de rede a um subsistema externo deve ter timeout de 5 segundos, para não travar o ciclo do cron indefinidamente
+
+## RNF16 - Autenticação diferenciada por tipo de acesso
+Rotas de leitura (consulta de status) exigem token JWT de usuário autenticado; rotas de escrita (registrar/forçar checagem) exigem chave de API própria para comunicação entre serviços
+
+## RNF17 - Comparação seguro de credenciais
+A validação da chave de API deve ser feita em tempo constante (`crypto.timingSafeEqual`), para não expor a chave a ataques de timing
+
+## RNF18 - Isolamento de infraestrutura
+O banco de dados de monitoramento deve rodar em um container/instância separada do banco da aplicação, para que uma falha no banco da aplicação não derrube também o monitoramento
+
+## RNF19 - Retenção histórica
+Registros de status (`StatusCheck`) não são sobrescritos nem apagados automaticamente — cada checagem gera um novo registro, preservando o histórico completo para cálculo de uptime e auditoria
+
+## RNF20 - Tecnologia
+API REST implementada em Node.js + TypeScript + Express, com Prisma ORM sobre MySQL 8.4, containerizado via Docker
+
+## RNF21 - Whitelist fixa de subsistemas controláveis
+Nenhum nome vindo do `body`/`params` pode virar comando arbitrário pro PM2 ou Docker — só os nomes conhecidos (`api`, `monitoring`, `management`, `database`, `monitoring-database`) são aceitos
+
+## RNF22 - Autorização por papel
+Toda ação de start/stop/restart exige token JWT válido **e** `role: ADMIN`; um usuário comum autenticado recebe `403` mesmo com token válido
+
+## RNF23 - Resposta antes de efeito colateral irreversível
+Ao agir sobre si mesma, a API de Gestão responde `202` antes de disparar o comando de restart/stop, evitando deixar a conexão HTTP pendente indefinidamente
+
+## RNF24 - Ausência de banco de dados próprio
+A API de Gestão não mantém estado persistente próprio (sem schema/tabelas); autenticação é validada via JWT compartilhado com a Data API, e status é delegado à API de Monitoramento — reduz pontos únicos de falha adicionais
+
+## RNF25 - Portabilidade do acesso ao Docker
+A conexão com o Docker Engine detecta automaticamente o sistema operacional (named pipe no Windows, socket Unix no Linux), sem configuração manual
+
+## RNF26 - Tecnologia
+API REST em Node.js + TypeScript + Express; comunicação com PM2 via API programática (pacote `pm2`) e com Docker via `dockerode`; painel administrativo em React Native Web (Expo), servido como build estático pela própria API de Gestão em `/admin`
+
+## RNF27 - Setup idempotente
+O script de setup (`start-all.ps1`) deve poder ser executado repetidas vezes sem duplicar containers, sem sobrescrever segredos já válidos nos `.env` e sem alterar o banco quando o schema já estiver em sincronia
+
+## RNF28 - Segredos compartilhados consistentes
+`JWT_SECRET` e a chave de API interna devem ter um único valor, gerado aleatoriamente (32 bytes) e replicado em todos os projetos que os usam — nunca um valor diferente por arquivo
+
+## RNF29 - Reset destrutivo apenas manual
+Não deve existir endpoint ou botão que apague os dados do sistema; o reset completo exige acesso ao servidor e a remoção explícita dos volumes (`docker compose down -v`), evitando perda de dados por acidente ou por um token comprometido
+
+## RNF30 - Persistência e backup via volumes
+Os dados dos dois bancos devem ficar em volumes Docker nomeados (`db_better_meet_data`, `db_monitoring_better_meet_data`), independentes do ciclo de vida dos containers, permitindo recriar containers sem perda de dados e fazer backup/restauração copiando o conteúdo dos volumes
+
+## RNF31 - Escopo do relatório conforme o papel
+Administradores veem relatórios globais; usuários comuns veem apenas dados das organizações e comissões das quais participam. As rotas globais exigem `role: ADMIN` no servidor (`403` caso contrário), independentemente do que o app exibe
+
+## RNF32 - Proteção de dados pessoais no relatório de usuários
+O relatório de usuários expõe dados de outras pessoas (nome, e-mail, vínculos) e deve ser acessível somente por administradores, tanto na interface (aba oculta) quanto na API (`requireAdmin`)
+
+## RNF33 - Relatórios calculados sob demanda
+Os relatórios devem ser calculados a partir dos dados atuais a cada requisição, sem tabelas de agregação ou cache, garantindo que reflitam imediatamente mudanças como aprovação de organizações ou alteração de equipe
+
+## RNF34 - Isolamento de falhas entre relatórios
+A falha no carregamento de um relatório não pode impedir a exibição dos demais — cada aba carrega de forma independente e mostra seu próprio erro
+
+## RNF35 - Série temporal completa
+O crescimento mensal deve sempre apresentar os últimos 12 meses, incluindo meses sem registros (valor 0), para que os gráficos não tenham lacunas
