@@ -27,23 +27,19 @@ Na exclusão (UC02): A comissão e todos os vínculos de equipe associados a ela
 
 Na gestão de equipe (UC03): O quadro de membros da comissão é atualizado. O sistema garante a integridade da comissão impedindo que ela fique sem pelo menos um ADMINISTRADOR e impedindo que um FACILITADOR remova ou adicione um ADMINISTRADOR.
 ## Diagrama Geral de Casos de Uso
-
+```mermaid
 flowchart LR
-    %% Definição de Estilos
-    classDef ator fill:#162126,stroke:#1FD5B5,stroke-width:2px,color:#FFF,shape:circle
-    classDef casoUso fill:#0D1B1D,stroke:#557B88,stroke-width:2px,color:#FFF,shape:ellipse
-
     %% Atores
-    OrgMember(["👤 Membro da Org."]):::ator
-    AdminComissao(["👑 Admin da Comissão"]):::ator
-    Facilitador(["🛡️ Facilitador"]):::ator
+    OrgMember(["👤 Membro da Org."])
+    AdminComissao(["👑 Admin da Comissão"])
+    Facilitador(["🛡️ Facilitador"])
 
     %% Casos de Uso
-    UC01(["UC01: Criar Comissão"]):::casoUso
-    UC02_List(["UC02: Listar Comissões"]):::casoUso
-    UC02_Del(["UC02: Excluir Comissão"]):::casoUso
-    UC03_Add(["UC03: Adicionar Membro à Equipe"]):::casoUso
-    UC03_Rem(["UC03: Remover Membro da Equipe"]):::casoUso
+    UC01(["UC01: Criar Comissão"])
+    UC02_List(["UC02: Listar Comissões"])
+    UC02_Del(["UC02: Excluir Comissão"])
+    UC03_Add(["UC03: Adicionar Membro à Equipe"])
+    UC03_Rem(["UC03: Remover Membro da Equipe"])
 
     %% Relacionamentos - Membro Comum
     OrgMember -->|Cria e se torna Admin| UC01
@@ -58,6 +54,7 @@ flowchart LR
     Facilitador -->|Apoia gestão| UC03_Add
     Facilitador -->|Remove membros comuns| UC03_Rem
 
-    %% Herança Visual (Facilitador e Admin também são Membros da Org)
+    %% Herança
     AdminComissao -.->|é um| OrgMember
     Facilitador -.->|é um| OrgMember
+```
