@@ -21,13 +21,6 @@ A arquitetura é composta por:
 
 ---
 
-## Diagrama da Arquitetura
-
-<div align="center">
-   <img width="724" height="520" alt="arquitetura" src="https://github.com/user-attachments/assets/d3c6d762-e8ed-40d6-8bc1-2937165a9562"/>
-</div>
----
-
 ## Estrutura Principal
 
 ### Servidor do Cliente
@@ -117,8 +110,6 @@ O aplicativo é responsável por disponibilizar as funcionalidades do sistema ao
 
 ## Painel Administrativo
 
-O sistema também possui um **Painel Administrativo Desktop desenvolvido em Java**.
-
 O painel permite realizar tarefas administrativas sem a necessidade de executar comandos diretamente no terminal do servidor.
 
 ### Funcionalidades previstas
@@ -185,15 +176,16 @@ O servidor deve possuir espaço suficiente para:
 | Linux | Sistema operacional recomendado para o servidor |
 | Docker | Execução dos containers |
 | Docker Compose | Gerenciamento dos serviços |
-| React Native | Aplicativo Mobile |
+| React Native v0.86.3 | Aplicativo Mobile |
 | React Native Web | Frontend |
 | Zustand | Gerenciamento de estado |
 | Node.js | Backend |
-| Express | API e rotas do backend |
-| MySQL | Banco de dados |
-| Prisma | Acesso e gerenciamento dos dados |
+| Express v5.2.1 | API e rotas do backend |
+| MySQL v8.4.0 | Banco de dados |
+| Prisma v7.10.0 | Acesso e gerenciamento dos dados |
 | BetterAuth | Autenticação |
-| Java | Painel Administrativo Desktop |
+| Yup v1.7.0 | Validação |
+| Expo v4.1.3 | Aplicativo Mobile |
 
 ---
 
