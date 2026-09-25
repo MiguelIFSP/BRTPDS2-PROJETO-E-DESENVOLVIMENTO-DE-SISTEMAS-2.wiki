@@ -4,7 +4,7 @@
 
 Este caso de uso ocorre quando o usuário autenticado deseja alterar a própria senha. O usuário deverá informar a senha atual e a nova senha, e o sistema deverá validar as informações e atualizar o registro.
 
-Para maiores informações sobre os requisitos, consulte o RF relacionado à troca de senha de usuário.
+Para maiores informações sobre os requisitos, consulte o [RF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF03) relacionado à troca de senha de usuário.
 
 ## Autores
 
