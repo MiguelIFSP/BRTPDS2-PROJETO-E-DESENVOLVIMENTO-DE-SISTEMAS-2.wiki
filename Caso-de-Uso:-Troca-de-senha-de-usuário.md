@@ -17,3 +17,17 @@ O usuário deve estar autenticado no sistema.
 ## Pós-condição
 
 A senha do usuário é atualizada no sistema com o novo hash armazenado.
+
+## Diagrama Geral de Casos de Uso
+
+```mermaid
+graph LR
+    U[Usuário autenticado]
+    V[Visitante]
+
+    U --> UC01(Trocar senha)
+    U --> UC03(Alterar dados pessoais)
+    U --> UC04(Alterar tema preferido)
+    V --> UC02(Recuperar conta)
+```
+
