@@ -26,25 +26,18 @@ classDiagram
         +Role role
         +DateTime createdAt
         +String? themePreference
-        +ComissaoEquipe[] comissoes
-        +OrganizacaoMembro[] organizacoes
-        +PasswordResetToken[] passwordResetTokens
     }
 
     class Organizacao {
         +Int id
         +String nome
         +String status
-        +Comissao[] comissoes
-        +OrganizacaoMembro[] membros
     }
 
     class OrganizacaoMembro {
         +Int organizacaoId
         +Int userId
         +PapelOrganizacao papel
-        +Organizacao organizacao
-        +User user
     }
 
     class Comissao {
@@ -53,16 +46,12 @@ classDiagram
         +String? descricao
         +DateTime createdAt
         +Int organizacaoId
-        +Organizacao organizacao
-        +ComissaoEquipe[] equipe
     }
 
     class ComissaoEquipe {
         +Int comissaoId
         +Int userId
         +String papel
-        +Comissao comissao
-        +User user
     }
 
     class PasswordResetToken {
@@ -71,17 +60,10 @@ classDiagram
         +String token
         +DateTime expiresAt
         +DateTime? usedAt
-        +User user
     }
 
     User --> Role
     OrganizacaoMembro --> PapelOrganizacao
-    User "1" --> "0..*" OrganizacaoMembro
-    Organizacao "1" --> "0..*" OrganizacaoMembro
-    Organizacao "1" --> "0..*" Comissao
-    User "1" --> "0..*" ComissaoEquipe
-    Comissao "1" --> "0..*" ComissaoEquipe
-    User "1" --> "0..*" PasswordResetToken
 ```
 
 ## Observações
