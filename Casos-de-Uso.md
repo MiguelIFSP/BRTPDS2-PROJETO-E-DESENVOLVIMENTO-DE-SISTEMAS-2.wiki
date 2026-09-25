@@ -32,7 +32,7 @@ Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.c
 
 O usuário autenticado pode selecionar o tema visual de sua preferência, escolhendo entre tema claro, escuro ou seguindo o sistema, com a preferência sendo armazenada para futuras sessões.
 
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Tema-preferido-do-aplicativo).
 
 # 7. Comissões
 
