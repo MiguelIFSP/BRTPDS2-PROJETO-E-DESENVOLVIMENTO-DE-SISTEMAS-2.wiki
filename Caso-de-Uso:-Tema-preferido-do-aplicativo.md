@@ -4,7 +4,7 @@
 
 Este caso de uso ocorre quando o usuário autenticado deseja alterar o tema visual do aplicativo. O usuário deverá selecionar uma das opções disponíveis (claro, escuro ou seguir o sistema), e o sistema deverá aplicar o tema imediatamente e armazenar a preferência.
 
-Para maiores informações sobre os requisitos, consulte o RF relacionado ao tema preferido do aplicativo.
+Para maiores informações sobre os requisitos, consulte o [RF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF06) relacionado ao tema preferido do aplicativo.
 
 ## Autores
 
