@@ -74,4 +74,4 @@ Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.c
 
 O sistema permite que o presidente convide os membros da comissão para participar de reuniões, possibilitando que os convidados aceitem ou recusem os convites. Além disso, os integrantes e o presidente podem registrar sua entrada e saída das reuniões, permitindo o controle e o acompanhamento da participação dos membros.
 
-Para mais detalhes, consulte o detalhamento deste caso de uso.
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Participação-em-reuniões-da-comissão).
