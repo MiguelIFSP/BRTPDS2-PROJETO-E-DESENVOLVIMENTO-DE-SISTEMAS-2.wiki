@@ -151,3 +151,9 @@ A falha no carregamento de um relatório não pode impedir a exibição dos dema
 
 ## RNF35 - Série temporal completa
 O crescimento mensal deve sempre apresentar os últimos 12 meses, incluindo meses sem registros (valor 0), para que os gráficos não tenham lacunas
+
+## RNF36 - Controle de acesso às reuniões
+O sistema deve permitir o gerenciamento de convites e o registro de presença somente a usuários autenticados e autorizados.
+
+## RNF37 - Integridade dos registros de participação
+O sistema deve impedir convites duplicados, registros de entrada repetidos e saídas sem uma entrada válida.
