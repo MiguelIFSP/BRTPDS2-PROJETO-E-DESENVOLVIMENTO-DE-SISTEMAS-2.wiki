@@ -14,22 +14,20 @@ Os convites e as respostas dos integrantes ficam registrados no sistema, com a s
 
 ## Diagrama Geral de Casos de Uso
 
-flowchart LR
-    Presidente["Presidente da Comissão"]
-    Integrante["Integrante da Comissão"]
+graph LR
+    P[Presidente da Comissão]
+    I[Integrante da Comissão]
 
-    subgraph Sistema["Sistema de Gerenciamento de Reuniões"]
-        Convite("Convidar membros da comissão")
-        Responder("Aceitar ou recusar convite")
-        Entrada("Informar entrada na reunião")
-        Saida("Informar saída da reunião")
-    end
+    P --> UC01(Convidar membros da comissão)
+    I --> UC02(Aceitar convite)
+    I --> UC03(Recusar convite)
 
-    Presidente --> Convite
-    Integrante --> Responder
-    Presidente --> Entrada
-    Integrante --> Entrada
-    Presidente --> Saida
-    Integrante --> Saida
+    P --> UC04(Informar entrada na reunião)
+    I --> UC04
 
-    Convite -.-> Responder
+    P --> UC05(Informar saída da reunião)
+    I --> UC05
+
+    UC01 --> UC02
+    UC01 --> UC03
+
