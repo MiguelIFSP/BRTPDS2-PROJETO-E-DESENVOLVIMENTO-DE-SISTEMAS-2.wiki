@@ -14,6 +14,7 @@ Os convites e as respostas dos integrantes ficam registrados no sistema, com a s
 
 ## Diagrama Geral de Casos de Uso
 
+```mermaid
 graph LR
     P[Presidente da Comissão]
     I[Integrante da Comissão]
@@ -30,4 +31,4 @@ graph LR
 
     UC01 --> UC02
     UC01 --> UC03
-
+```
