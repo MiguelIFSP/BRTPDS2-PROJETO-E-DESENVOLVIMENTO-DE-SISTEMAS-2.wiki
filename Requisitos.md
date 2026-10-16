@@ -40,6 +40,9 @@ Este requisito é realizado quando o administrador do servidor deseja preparar e
 ## RF13 - Reset do sistema
 Este requisito é realizado quando o administrador do servidor deseja encerrar todos os subsistemas e, se desejado, apagar os dados do sistema. Os subsistemas devem ser encerrados pelo PM2 ou pelo painel de gestão e, para o reset completo, os containers e volumes do Docker devem ser removidos, com a possibilidade de backup prévio dos volumes. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF13)
 
+## RF14 - Participação em reuniões da comissão
+Este requisito é realizado quando o presidente da comissão deseja convidar seus integrantes para participar de uma reunião, permitindo que cada convidado aceite ou recuse o convite. O sistema deve permitir o gerenciamento dos convites, o registro das respostas dos integrantes e o controle de presença por meio dos registros de entrada e saída dos participantes, armazenando o histórico de participação para consulta posterior. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF14)
+
 # Requisitos Não Funcionais
 Descrevem propriedades do sistema.
 
