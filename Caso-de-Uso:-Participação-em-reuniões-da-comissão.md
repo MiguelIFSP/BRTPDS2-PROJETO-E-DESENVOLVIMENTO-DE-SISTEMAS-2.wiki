@@ -3,7 +3,7 @@
 ## Descrição
 Este caso de uso ocorre quando o presidente da comissão deseja convidar seus integrantes para participar de uma reunião, permitindo que cada convidado aceite ou recuse o convite. Também ocorre quando um integrante ou o presidente informa sua entrada ou saída da reunião, possibilitando o registro e o acompanhamento da participação dos membros.
 
-Para maiores informações sobre os requisitos, consulte o  [RF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF02)  relacionados ao gerenciamento de reuniões, aos convites para os integrantes da comissão e ao controle de presença nas reuniões.
+Para maiores informações sobre os requisitos, consulte o  [RF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF14)  relacionados ao gerenciamento de reuniões, aos convites para os integrantes da comissão e ao controle de presença nas reuniões.
 
 ## Autores
 Presidente da Comissão, Integrante da Comissão e Sistema de Gerenciamento de Reuniões.
