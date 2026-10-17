@@ -12,4 +12,22 @@ O usuário deve estar autenticado no sistema. Para as operações administrativa
 # Pós-condição
 A solicitação de criação de organização é registrada ou a organização é gerenciada de acordo com a ação realizada pelo usuário ou administrador.
 
-<img width="880" height="760" alt="image" src="https://github.com/user-attachments/assets/92153eef-169d-40f1-8e49-6c5e29d948de" />
+```mermaid
+flowchart LR
+    %% Atores
+    Usuario([Usuário])
+    Admin([Administrador])
+
+    %% Herança (Administrador herda Usuário)
+    Admin -->|Herda| Usuario
+
+    %% Casos de Uso
+    UC1([Solicita criação de nova organização])
+    UC2([Autorizar / Revogar organização])
+    UC3([Gerenciar organizações])
+
+    %% Associações
+    Usuario --- UC1
+    Admin --- UC2
+    Admin --- UC3
+```
