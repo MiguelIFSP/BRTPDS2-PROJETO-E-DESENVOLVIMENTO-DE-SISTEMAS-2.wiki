@@ -29,10 +29,10 @@ Este requisito é realizado quando um Administrador ou Facilitador de uma comiss
 Este requisito é realizado quando um usuário autenticado deseja consultar o status atual e o histórico dos subsistemas, e automaticamente, quando o sistema verifica a saúde de cada subsistema a cada 3 horas. O sistema deve registrar cada checagem, permitir que os demais sistemas reportem o próprio status e exibir essas informações no aplicativo e no painel de gestão. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF09)
 
 ## RF10 - Relatórios de usuários, organizações e comissões
-Este requisito é realizado quando o usuário autenticado deseja visualizar indicadores sobre organizações, comissões e usuários. O sistema deve calcular os relatórios a partir dos dados atuais, exibindo ao administrador os relatórios globais e o de usuários, e ao usuário comum apenas os das organizações e comissões das quais participa. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF10)
+Este requisito é realizado quando o usuário autenticado deseja visualizar indicadores sobre organizações, comissões e usuários. O sistema deve calcular os relatórios a partir dos dados atuais, exibindo ao administrador os relatórios globais e o de usuários, e ao usuário comum apenas os das organizações e comissões das quais participa. A partir da listagem de usuários, o administrador pode promover ou rebaixar outros usuários, sem deixar a plataforma sem administrador. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF10)
 
 ## RF11 - Reinicialização de subsistemas
-Este requisito é realizado quando o administrador deseja iniciar, parar ou reiniciar um subsistema pelo painel de gestão, sem acessar o servidor. O sistema deve validar o administrador, executar a ação no PM2 ou no Docker apenas para subsistemas conhecidos e atualizar o status exibido no painel. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF11)
+Este requisito é realizado quando o administrador deseja iniciar, parar ou reiniciar um subsistema pelo painel de gestão ou pelo app mobile, sem acessar o servidor. O sistema deve validar o administrador, executar a ação no PM2 ou no Docker apenas para subsistemas conhecidos e atualizar o status exibido no painel. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF11)
 
 ## RF12 - Setup inicial e inicialização do sistema
 Este requisito é realizado quando o administrador do servidor deseja preparar e iniciar todos os subsistemas de uma só vez. O sistema deve fornecer um script que instala as dependências, configura os arquivos de ambiente, sobe os bancos e as APIs, cria o administrador padrão, registra o status inicial e disponibiliza o painel de gestão. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF12)
@@ -111,7 +111,7 @@ API REST implementada em Node.js + TypeScript + Express, com Prisma ORM sobre My
 Nenhum nome vindo do `body`/`params` pode virar comando arbitrário pro PM2 ou Docker — só os nomes conhecidos (`api`, `monitoring`, `management`, `database`, `monitoring-database`) são aceitos
 
 ## RNF22 - Autorização por papel
-Toda ação de start/stop/restart exige token JWT válido **e** `role: ADMIN`; um usuário comum autenticado recebe `403` mesmo com token válido
+Toda ação de start/stop/restart exige token JWT válido **e** `role: ADMIN`; um usuário comum autenticado recebe `403` mesmo com token válido. **Limitação conhecida**: a API de Gestão lê o `role` do próprio token, então um administrador rebaixado continua podendo agir sobre os subsistemas até o token vencer (7 dias) ou até fazer login de novo
 
 ## RNF23 - Resposta antes de efeito colateral irreversível
 Ao agir sobre si mesma, a API de Gestão responde `202` antes de disparar o comando de restart/stop, evitando deixar a conexão HTTP pendente indefinidamente
@@ -123,10 +123,10 @@ A API de Gestão não mantém estado persistente próprio (sem schema/tabelas); 
 A conexão com o Docker Engine detecta automaticamente o sistema operacional (named pipe no Windows, socket Unix no Linux), sem configuração manual
 
 ## RNF26 - Tecnologia
-API REST em Node.js + TypeScript + Express; comunicação com PM2 via API programática (pacote `pm2`) e com Docker via `dockerode`; painel administrativo em React Native Web (Expo), servido como build estático pela própria API de Gestão em `/admin`
+API REST em Node.js + TypeScript + Express; comunicação com PM2 via API programática (pacote `pm2`) e com Docker via `dockerode`; painel administrativo em React Native Web (Expo), servido como build estático pela própria API de Gestão em `/admin`. As mesmas ações também ficam disponíveis no app mobile para administradores
 
 ## RNF27 - Setup idempotente
-O script de setup (`start-all.ps1`) deve poder ser executado repetidas vezes sem duplicar containers, sem sobrescrever segredos já válidos nos `.env` e sem alterar o banco quando o schema já estiver em sincronia
+O script de setup (`start-all.ps1`) deve poder ser executado repetidas vezes sem duplicar containers, sem sobrescrever segredos já válidos nos `.env` e sem alterar o banco quando não houver migration pendente (API de dados) ou quando o schema já estiver em sincronia (monitoramento)
 
 ## RNF28 - Segredos compartilhados consistentes
 `JWT_SECRET` e a chave de API interna devem ter um único valor, gerado aleatoriamente (32 bytes) e replicado em todos os projetos que os usam — nunca um valor diferente por arquivo
@@ -150,10 +150,22 @@ Os relatórios devem ser calculados a partir dos dados atuais a cada requisiçã
 A falha no carregamento de um relatório não pode impedir a exibição dos demais — cada aba carrega de forma independente e mostra seu próprio erro
 
 ## RNF35 - Série temporal completa
-O crescimento mensal deve sempre apresentar os últimos 12 meses, incluindo meses sem registros (valor 0), para que os gráficos não tenham lacunas
+O crescimento mensal deve sempre apresentar os últimos 12 meses, incluindo meses sem registros (valor 0), para que os gráficos não tenham lacunas. O mês de cada registro é o de Brasília (`America/Sao_Paulo`)
 
 ## RNF36 - Controle de acesso às reuniões
 O sistema deve permitir o gerenciamento de convites e o registro de presença somente a usuários autenticados e autorizados.
 
 ## RNF37 - Integridade dos registros de participação
 O sistema deve impedir convites duplicados, registros de entrada repetidos e saídas sem uma entrada válida.
+
+## RNF38 - Dias no fuso do negócio
+Os horários são gravados em UTC, mas todo agrupamento por dia do monitoramento (relatório diário e histórico) deve usar o fuso `America/Sao_Paulo`, independentemente do fuso da máquina onde a API roda, para que uma checagem feita à noite não apareça no dia seguinte.
+
+## RNF39 - Perfil lido do banco a cada requisição
+Na Data API, o token comprova quem é a pessoa, mas o perfil (`role`) é lido do banco a cada requisição. Assim, promoção e rebaixamento valem na próxima requisição (sem esperar o token de 7 dias vencer), e o token de uma conta excluída deixa de valer (`401`).
+
+## RNF40 - Plataforma sempre com administrador
+Ninguém altera o próprio perfil (`403`), e o último administrador não pode ser rebaixado (`409`). A contagem de administradores e a gravação ficam na mesma transação, para que dois rebaixamentos simultâneos não deixem a plataforma sem administrador.
+
+## RNF41 - Confirmação de ações de perfil
+Promover ou rebaixar um usuário exige confirmação explícita, com a explicação do que a pessoa ganha ou perde de acesso.

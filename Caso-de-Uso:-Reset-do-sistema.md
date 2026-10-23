@@ -2,13 +2,13 @@
 
 ## Descrição
 
-Este caso de uso ocorre quando o administrador do servidor deseja encerrar todos os subsistemas pelo PM2 ou pelo painel de gestão e, se desejado, apagar os containers e os volumes do Docker para resetar completamente os dados do sistema, podendo antes fazer o backup dos volumes definidos no `docker-compose.yml`.
+Este caso de uso ocorre quando o administrador do servidor deseja encerrar todos os subsistemas pelo PM2, pelo painel de gestão ou pelo app mobile e, se desejado, apagar os containers e os volumes do Docker para resetar completamente os dados do sistema, podendo antes fazer o backup dos volumes definidos no `docker-compose.yml`.
 
 Para maiores informações sobre os requisitos, consulte o [RF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF13) relacionado ao reset do sistema.
 
 ## Autores
 
-Administrador do Servidor e, opcionalmente, Administrador (Painel de Gestão)
+Administrador do Servidor e, opcionalmente, Administrador (Painel de Gestão ou App Mobile)
 
 ## Pré-condição
 
@@ -20,19 +20,6 @@ Subsistemas encerrados e, no reset completo, bancos vazios; após a reinicializa
 
 ## Diagrama Geral de Casos de Uso
 
-```mermaid
-graph LR
-    A[Administrador do Servidor]
-    P[Administrador - Painel de Gestão]
-    PM2[PM2]
-    D[Docker Engine]
+![Diagrama de casos de uso — Reinicialização, Setup e Reset](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Gestao-Setup-Reset.svg)
 
-    A --> UC01(Encerrar os subsistemas)
-    P --> UC01
-    A --> UC02(Fazer backup dos volumes)
-    A --> UC03(Apagar containers e volumes)
-    A --> UC04(Reinicializar o sistema)
-    UC01 --> PM2
-    UC02 --> D
-    UC03 --> D
-```
+Notação UML (gerado com PlantUML; a fonte `.puml` está em `documentos/entrega2_Di1/Diagramas/` no repositório). Atores com nome em itálico são abstratos; seta com triângulo vazado é generalização.

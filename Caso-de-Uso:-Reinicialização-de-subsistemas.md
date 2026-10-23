@@ -2,39 +2,24 @@
 
 ## Descrição
 
-Este caso de uso ocorre quando o administrador deseja iniciar, parar ou reiniciar um subsistema pelo painel de gestão, sem acessar diretamente o servidor. O sistema deve executar a ação no PM2 ou no Docker e refletir o novo status no painel.
+Este caso de uso ocorre quando o administrador deseja iniciar, parar ou reiniciar um subsistema pelo painel de gestão ou pelo app mobile, sem acessar diretamente o servidor. O sistema deve executar a ação no PM2 ou no Docker e refletir o novo status no painel.
 
 Para maiores informações sobre os requisitos, consulte o [RF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF11) relacionado à reinicialização de subsistemas.
 
 ## Autores
 
-Administrador (Painel de Gestão)
+Administrador (Painel de Gestão ou App Mobile)
 
 ## Pré-condição
 
-O administrador deve possuir papel `ADMIN` e estar autenticado no painel de gestão.
+O administrador deve possuir papel `ADMIN` e estar autenticado no painel de gestão ou no app.
 
 ## Pós-condição
 
-O subsistema fica no estado solicitado e o painel exibe o status atualizado.
+O subsistema fica no estado solicitado e o painel ou o app exibe o status atualizado.
 
 ## Diagrama Geral de Casos de Uso
 
-```mermaid
-graph LR
-    A[Administrador - Painel de Gestão]
-    G[API de Gestão]
-    PM2[PM2]
-    D[Docker Engine]
-    M[API de Monitoramento]
+![Diagrama de casos de uso — Reinicialização, Setup e Reset](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Gestao-Setup-Reset.svg)
 
-    A --> UC01(Autenticar administrador)
-    A --> UC02(Iniciar, parar ou reiniciar um subsistema)
-    A --> UC03(Reiniciar a própria API de Gestão)
-    G --> UC04(Reportar o próprio status ao iniciar e parar)
-    UC02 --> PM2
-    UC02 --> D
-    UC02 --> M
-    UC03 --> PM2
-    UC04 --> M
-```
+Notação UML (gerado com PlantUML; a fonte `.puml` está em `documentos/entrega2_Di1/Diagramas/` no repositório). Atores com nome em itálico são abstratos; seta com triângulo vazado é generalização.

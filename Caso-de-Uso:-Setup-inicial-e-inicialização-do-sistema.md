@@ -20,15 +20,6 @@ Bancos de dados e APIs em execução, status inicial registrado e painel de gest
 
 ## Diagrama Geral de Casos de Uso
 
-```mermaid
-graph LR
-    A[Administrador do Servidor]
-    PM2[PM2]
-    D[Docker Engine]
-    M[API de Monitoramento]
+![Diagrama de casos de uso — Reinicialização, Setup e Reset](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Gestao-Setup-Reset.svg)
 
-    A --> UC01(Subir o ambiente completo)
-    UC01 --> D
-    UC01 --> PM2
-    UC01 --> M
-```
+Notação UML (gerado com PlantUML; a fonte `.puml` está em `documentos/entrega2_Di1/Diagramas/` no repositório). Atores com nome em itálico são abstratos; seta com triângulo vazado é generalização.

@@ -48,13 +48,13 @@ Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.c
 
 # 9. Relatórios do sistema
 
-O usuário autenticado visualiza indicadores de organizações e comissões, e o administrador também visualiza os relatórios globais e o de usuários.
+O usuário autenticado visualiza indicadores de organizações e comissões, e o administrador também visualiza os relatórios globais e o de usuários, podendo promover ou rebaixar outros usuários a partir da listagem.
 
 Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Relat%C3%B3rios-do-sistema).
 
 # 10. Reinicialização de subsistemas
 
-O administrador inicia, para ou reinicia os subsistemas pelo painel de gestão, sem acessar o servidor.
+O administrador inicia, para ou reinicia os subsistemas pelo painel de gestão ou pelo app mobile, sem acessar o servidor.
 
 Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Reinicializa%C3%A7%C3%A3o-de-subsistemas).
 
