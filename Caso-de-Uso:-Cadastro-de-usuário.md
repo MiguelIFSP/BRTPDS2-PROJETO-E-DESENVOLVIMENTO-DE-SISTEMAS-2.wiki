@@ -12,4 +12,4 @@ Para realizar o cadastro, o usuário não deve possuir uma conta cadastrada no s
 # Pós-condição
 O cadastro do usuário é registrado no sistema ou a solicitação de acesso é registrada para posterior análise e autorização.
 
-<img width="1066" height="700" alt="image" src="https://github.com/user-attachments/assets/79a561c6-d404-4fca-904d-b5ba2dba8014" />
+<img width="1066" height="829" alt="DCU - Usuario" src="https://github.com/user-attachments/assets/0dc65f35-5df7-4174-a80c-30365bba85a0" />
