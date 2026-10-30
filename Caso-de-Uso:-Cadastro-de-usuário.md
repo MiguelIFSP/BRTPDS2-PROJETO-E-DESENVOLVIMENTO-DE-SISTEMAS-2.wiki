@@ -12,20 +12,4 @@ Para realizar o cadastro, o usuário não deve possuir uma conta cadastrada no s
 # Pós-condição
 O cadastro do usuário é registrado no sistema ou a solicitação de acesso é registrada para posterior análise e autorização.
 
-```mermaid
-flowchart TB
-    subgraph UC["UC"]
-        direction TB
-
-        U["Usuário"]
-        A["Administrador"]
-
-        C(["Cadastrar no sistema"])
-        S(["Solicitar acesso"])
-        G(["Gerenciar usuários"])
-
-        U --- C
-        U --- S
-        A --- G
-    end
-```
+<img width="1066" height="794" alt="image" src="https://github.com/user-attachments/assets/79a561c6-d404-4fca-904d-b5ba2dba8014" />
