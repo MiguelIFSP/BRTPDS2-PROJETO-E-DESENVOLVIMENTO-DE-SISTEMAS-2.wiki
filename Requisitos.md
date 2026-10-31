@@ -169,3 +169,9 @@ Ninguém altera o próprio perfil (`403`), e o último administrador não pode s
 
 ## RNF41 - Confirmação de ações de perfil
 Promover ou rebaixar um usuário exige confirmação explícita, com a explicação do que a pessoa ganha ou perde de acesso.
+
+## RNF42 - Compatibilidade entre dispositivos
+O módulo de lista de presença deve funcionar corretamente nos sistemas Android e iOS, mantendo o mesmo comportamento e a consistência das informações apresentadas ao usuário.
+
+## RNF43 - Identificação dos participantes
+O sistema deve apresentar os participantes da lista de presença por meio de seus nomes e endereços de e-mail, permitindo sua identificação e seleção sem exigir que o usuário conheça ou informe IDs internos.
