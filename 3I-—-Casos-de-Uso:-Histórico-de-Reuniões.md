@@ -1,4 +1,4 @@
-### UC01 — Consultar histórico de reuniões
+### UC22 — Consultar histórico de reuniões
 
 - **Objetivo:** visualizar as reuniões em que o usuário participou e registrou presença.
 - **Atores:** Usuário comum; Membro da comissão.
@@ -16,7 +16,7 @@
 - **Relações UML:** só as associações com os dois atores.
 - **Rastreabilidade:** `HistoricoReunioesScreen` e `reuniaoService.listMine`.
 
-### UC02 — Registrar entrada
+### UC23 — Registrar entrada
 
 - **Objetivo:** registrar a entrada do usuário em uma reunião.
 - **Atores:** Usuário comum; Membro da comissão.
@@ -35,7 +35,7 @@
 - **Relações UML:** só as associações com os dois atores.
 - **Rastreabilidade:** `ReuniaoCheckIn` e `reuniaoService.checkIn`.
 
-### UC03 — Registrar saída
+### UC24 — Registrar saída
 
 - **Objetivo:** registrar a saída do usuário da reunião, mantendo o registro de entrada.
 - **Atores:** Usuário comum; Membro da comissão.
