@@ -234,4 +234,4 @@ O diagrama representa a consulta por `listMine` e os fluxos de check-in e check-
 
 ## Conclusão
 
-O RF17 cobre a consulta das reuniões em que o usuário registrou presença e as operações de entrada e saída que alimentam esse histórico. A persistência usa `ReuniaoRegistro`, relacionado a `Reuniao` e `User`. Para exibir somente reuniões realizadas, é necessário acrescentar à tela o filtro `status === 'REALIZADA'`, além do filtro existente por `meuRegistro`.
+O RF17 cobre a consulta das reuniões em que o usuário registrou presença e as operações de entrada e saída que alimentam esse histórico. A persistência usa `ReuniaoRegistro`, relacionado a `Reuniao` e `User`. 
