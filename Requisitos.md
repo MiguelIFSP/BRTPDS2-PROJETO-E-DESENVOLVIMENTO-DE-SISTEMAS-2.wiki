@@ -178,3 +178,6 @@ O módulo de lista de presença deve funcionar corretamente nos sistemas Android
 
 ## RNF43 - Identificação dos participantes
 O sistema deve apresentar os participantes da lista de presença por meio de seus nomes e endereços de e-mail, permitindo sua identificação e seleção sem exigir que o usuário conheça ou informe IDs internos.
+
+## RNF44 - Um voto por pessoa em cada votação
+A mesma pessoa não pode ter duas linhas de voto na mesma votação. A troca de opção atualiza a linha existente
