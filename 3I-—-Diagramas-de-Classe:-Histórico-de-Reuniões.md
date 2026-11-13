@@ -18,5 +18,5 @@ Os models não têm métodos. Os módulos abaixo exportam objetos ou componentes
 | `HistoricoReunioesScreen` | Tela | Exibe reuniões em que o usuário tem presença registrada | Carrega com `listMine` e filtra por `meuRegistro` | `sistema/better-meet/src/app/(tabs)/(reunioes)/historico.tsx` |
 | `ReuniaoCheckIn` | Componente | Registra a entrada e a saída do usuário | `handleCheckIn`, `handleCheckOut` | `sistema/better-meet/src/components/ReuniaoCheckIn.tsx` |
 
-**Observação:** no código atual, a tela filtra reuniões com presença registrada, mas não filtra pelo status `REALIZADA`.
+
 
