@@ -4,7 +4,7 @@
 
 ## Criar Votação
 
-<img width="1319" height="845" alt="image" src="https://github.com/user-attachments/assets/60cc1d97-8d0a-4f98-93da-453ac62d58fc" />
+<img width="1319" height="645" alt="image" src="https://github.com/user-attachments/assets/60cc1d97-8d0a-4f98-93da-453ac62d58fc" />
 
 ## Encerrar Votação
 
@@ -16,4 +16,4 @@
 
 ## Registrar Voto
 
-<img width="1415" height="881" alt="image" src="https://github.com/user-attachments/assets/9c0dd689-3a1d-490e-a12b-471de13cbe64" />
+<img width="1415" height="681" alt="image" src="https://github.com/user-attachments/assets/9c0dd689-3a1d-490e-a12b-471de13cbe64" />
