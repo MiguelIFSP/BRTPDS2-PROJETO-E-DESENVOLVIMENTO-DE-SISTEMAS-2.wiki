@@ -189,8 +189,5 @@ Não há tabela nova no banco de monitoramento.
 
 ## Diagramas e testes relacionados
 
-- Casos de uso: [Diagramas](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/3I-%E2%80%90-Casos-de-Uso:-Vota%C3%A7%C3%A3o)
-- Sequências: [DS-Consultar-Votacoes.svg](Diagramas/DS-Consultar-Votacoes.svg), [DS-Criar-Votacao.svg](Diagramas/DS-Criar-Votacao.svg), [DS-Registrar-Voto.svg](Diagramas/DS-Registrar-Voto.svg), [DS-Encerrar-Votacao.svg](Diagramas/DS-Encerrar-Votacao.svg), [DS-Excluir-Votacao.svg](Diagramas/DS-Excluir-Votacao.svg).
-- Classes: [DC-Votacoes.svg](Diagramas/DC-Votacoes.svg).
-- Dados: [DER-Votacoes.svg](Diagramas/DER-Votacoes.svg) e o dicionário desta página.
-- Testes: [testes_votacoes.md](testes_votacoes.md).
+- Casos de uso: [Diagrama](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/3I-%E2%80%90-Casos-de-Uso:-Vota%C3%A7%C3%A3o)
+- Sequências: [Diagramas](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/3I-%E2%80%90-Diagramas-de-Sequ%C3%AAncia:-Vota%C3%A7%C3%A3o).
