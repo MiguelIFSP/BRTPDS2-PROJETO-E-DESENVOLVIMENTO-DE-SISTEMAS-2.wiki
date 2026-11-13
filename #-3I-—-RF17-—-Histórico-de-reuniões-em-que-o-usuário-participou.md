@@ -1,6 +1,4 @@
-# 3I — RF17 — Histórico de reuniões em que o usuário participou
-
-## RF17 — Histórico de reuniões em que o usuário participou
+# RF17 — Histórico de reuniões em que o usuário participou
 
 - **Status:** Parcial. O app exibe reuniões em que o usuário tem presença registrada e permite registrar entrada e saída. Porém, não filtra pelo status `REALIZADA`; portanto, pode exibir uma reunião que ainda não foi encerrada.
 - **Objetivo:** permitir que o usuário consulte as reuniões já realizadas em que sua presença foi registrada.
