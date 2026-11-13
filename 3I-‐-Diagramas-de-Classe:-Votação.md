@@ -2,7 +2,7 @@
 
 **Tipo de modelo:** persistência Prisma. O diagrama mostra as três tabelas novas e só os campos de `Reuniao` e `User` usados na autorização. As outras relações desses models foram omitidas. `StatusConviteReuniao` não é coluna da votação: o service filtra `ConviteReuniao.status`.
 
-<img width="381" height="662" alt="image" src="https://github.com/user-attachments/assets/c35281f1-f7ca-48bf-8af0-dbf74dacc5ec" />
+<img width="381" height="662" align="center" alt="image" src="https://github.com/user-attachments/assets/c35281f1-f7ca-48bf-8af0-dbf74dacc5ec" />
 
 
 Os models não têm métodos. Os módulos abaixo exportam objetos, não classes, e por isso ficam fora do desenho.
