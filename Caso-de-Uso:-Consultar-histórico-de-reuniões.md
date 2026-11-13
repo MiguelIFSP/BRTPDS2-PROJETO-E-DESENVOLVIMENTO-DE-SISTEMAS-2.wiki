@@ -17,6 +17,12 @@
 - **Relações UML:** só as associações com os dois atores.
 - **Rastreabilidade:** `historico.tsx`; `reuniaoService.listMine` (app e API); `Reuniao`, `ReuniaoRegistro`, `ConviteReuniao`; CT-RF18-01 e CT-RF18-05 a CT-RF18-07.
 
+## Auditoria da ficha
+
+| Elipse do diagrama | Ficha | Pré-condições | Pós-condições | Fluxos e erros | Verificado no código |
+|---|---|---|---|---|---|
+| UC26 — Consultar histórico de reuniões | Ficha acima | Sim | Sim | Sim | Sim |
+
 ## Diagrama de casos de uso
 
 ![Diagrama de casos de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Historico-Reunioes.svg)

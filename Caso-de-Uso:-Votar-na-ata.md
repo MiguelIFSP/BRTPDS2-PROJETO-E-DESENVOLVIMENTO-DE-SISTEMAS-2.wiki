@@ -12,6 +12,12 @@
 - **Relações UML:** nenhuma; quatro associações individuais.
 - **Rastreabilidade:** S01–S03/S05; Reuniao/AtaVoto; DS-Votar-Ata; CT-RF16-03–05/11–16 e CT-RNF45-01–03.
 
+## Auditoria da ficha
+
+| Elipse do diagrama | Ficha | Pré-condições | Pós-condições | Fluxos e erros | Verificado no código |
+|---|---|---|---|---|---|
+| UC19 — Votar na ata | Ficha acima | Sim | Sim | Sim | Sim |
+
 ## Diagrama de casos de uso
 
 ![Diagrama de casos de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Ata-Reuniao.svg)

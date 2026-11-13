@@ -12,6 +12,12 @@
 - **Relações UML:** nenhuma; associação individual aos quatro atores.
 - **Rastreabilidade:** S01/S02/S05/S06; User, ComissaoEquipe, ReuniaoRegistro, Reuniao, AtaVoto; DS-Consultar-Ata; CT-RF16-01–05 e CT-RNF44-01/02.
 
+## Auditoria da ficha
+
+| Elipse do diagrama | Ficha | Pré-condições | Pós-condições | Fluxos e erros | Verificado no código |
+|---|---|---|---|---|---|
+| UC17 — Consultar ata | Ficha acima | Sim | Sim | Sim | Sim |
+
 ## Diagrama de casos de uso
 
 ![Diagrama de casos de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Ata-Reuniao.svg)

@@ -15,6 +15,12 @@
 - **Relações UML:** só as associações com os dois atores.
 - **Rastreabilidade:** `votacaoService.close`; .
 
+## Auditoria da ficha
+
+| Elipse do diagrama | Ficha | Pré-condições | Pós-condições | Fluxos e erros | Verificado no código |
+|---|---|---|---|---|---|
+| UC24 — Encerrar votação | Ficha acima | Sim | Sim | Sim | Sim |
+
 ## Diagrama de casos de uso
 
 ![Diagrama de casos de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Votacoes.svg)

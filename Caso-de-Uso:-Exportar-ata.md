@@ -13,6 +13,12 @@
 - **Relações UML:** nenhuma; quatro associações individuais.
 - **Rastreabilidade:** S05/S07; dois DS-Exportar-Ata-Pdf; sem tabela/endpoint de PDF; CT-RF16-17–19/21–23 e CT-RNF44-01.
 
+## Auditoria da ficha
+
+| Elipse do diagrama | Ficha | Pré-condições | Pós-condições | Fluxos e erros | Verificado no código |
+|---|---|---|---|---|---|
+| UC20 — Exportar ata | Ficha acima | Sim | Sim | Sim | Sim |
+
 ## Diagrama de casos de uso
 
 ![Diagrama de casos de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Ata-Reuniao.svg)
