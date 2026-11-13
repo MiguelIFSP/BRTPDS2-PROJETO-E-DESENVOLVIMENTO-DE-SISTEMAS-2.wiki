@@ -1,9 +1,9 @@
-Classes
-Tipo de modelo: persistência Prisma. O diagrama mostra os modelos envolvidos no histórico de reuniões realizadas e na presença do usuário. ReuniaoRegistro relaciona o usuário à reunião e armazena os horários de entrada e saída. Para fazer parte do histórico, a reunião deve estar com status REALIZADA e ter um registro de presença do usuário.
+# Classes
+**Tipo de modelo:** persistência Prisma. O diagrama mostra os modelos envolvidos no histórico de reuniões realizadas e na presença do usuário. ReuniaoRegistro relaciona o usuário à reunião e armazena os horários de entrada e saída. Para fazer parte do histórico, a reunião deve estar com status REALIZADA e ter um registro de presença do usuário.
 
-Os models não têm métodos. Os módulos abaixo exportam objetos ou componentes, não classes de domínio, e por isso ficam fora do desenho.
+
 <img width="1006" height="647" alt="REUNIAO" src="https://github.com/user-attachments/assets/510b3a36-1d79-4226-a0b2-61806128b94e" />
-
+Os models não têm métodos. Os módulos abaixo exportam objetos ou componentes, não classes de domínio, e por isso ficam fora do desenho.
 | Classe/modelo | Camada | Responsabilidade | Atributos e operações relevantes | Caminho no código |
 |---|---|---|---|---|
 | `Reuniao` | Persistência | Reunião que pode aparecer no histórico | `titulo`, `data`, `horaInicio`, `horaFim`, `status` | `sistema/api/prisma/schema.prisma` |
