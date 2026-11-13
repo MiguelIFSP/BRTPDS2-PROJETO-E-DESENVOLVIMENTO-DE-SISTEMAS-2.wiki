@@ -47,7 +47,7 @@ Este requisito é realizado quando o presidente da comissão deseja convidar seu
 Este requisito é realizado quando o usuário deseja visualizar, revisar e compartilhar a lista de presença de uma reunião. O sistema deve permitir a consolidação das informações dos participantes, incluindo dados de identificação, horários de entrada e saída, tempo de permanência e status de participação. Deve também permitir a visualização da lista, a realização de marcações e observações individuais, o salvamento de revisões em novas versões, a consulta ao histórico de versões e o compartilhamento ou exportação da lista nos formatos disponíveis.[(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF15)
 
 ## RF16 - Votar em opções de uma reunião
-[(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/3I-%E2%80%90-RF16-%E2%80%94-Votar-em-op%C3%A7%C3%B5es-de-uma-reuni%C3%A3o/_edit)
+Este requisito é realizado quando o usuário deseja criar uma votação dentro de uma reunião. O sistema deve permitir que o usuário informe os dados da votação, valide as informações fornecidas e registre-a, possibilitando posteriormente que os convidados da reunião votem. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/3I-%E2%80%90-RF16-%E2%80%94-Votar-em-op%C3%A7%C3%B5es-de-uma-reuni%C3%A3o/_edit)
 
 # Requisitos Não Funcionais
 Descrevem propriedades do sistema.
