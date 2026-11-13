@@ -75,3 +75,81 @@ Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.c
 O sistema permite que o presidente convide os membros da comissão para participar de reuniões, possibilitando que os convidados aceitem ou recusem os convites. Além disso, os integrantes e o presidente podem registrar sua entrada e saída das reuniões, permitindo o controle e o acompanhamento da participação dos membros.
 
 Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Participação-em-reuniões-da-comissão).
+
+# 14. Redigir ata
+
+O administrador ou o secretário da comissão redige e edita a ata da reunião, com formatação textual, parágrafos e tabelas, e a salva, disponibilizando-a para votação.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Redigir-ata).
+
+# 15. Consultar ata
+
+Os integrantes da comissão com registro de entrada leem a ata salva; facilitador e membro a veem sem controles de edição.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Consultar-ata).
+
+# 16. Votar na ata
+
+Os integrantes da comissão aprovam ou reprovam a ata salva, com um voto por integrante e possibilidade de troca.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Votar-na-ata).
+
+# 17. Exportar ata
+
+Qualquer integrante com acesso à leitura exporta a ata salva em PDF, para salvar ou compartilhar.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Exportar-ata).
+
+# 18. Consultar votações da reunião
+
+O administrador ou o usuário comum com vínculo à reunião vê as votações da reunião e, ao abrir uma, as opções e as contagens.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Consultar-vota%C3%A7%C3%B5es-da-reuni%C3%A3o).
+
+# 19. Criar votação
+
+Quem pode gerir a reunião cria uma votação aberta, com título e de duas a seis opções.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Criar-vota%C3%A7%C3%A3o).
+
+# 20. Registrar voto
+
+O participante da reunião grava a opção escolhida ou substitui a escolha anterior, enquanto a votação estiver aberta.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Registrar-voto).
+
+# 21. Encerrar votação
+
+Quem pode gerir a reunião encerra a votação, impedindo novos votos e trocas e mantendo o resultado.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Encerrar-vota%C3%A7%C3%A3o).
+
+# 22. Excluir votação
+
+Quem pode gerir a reunião exclui a votação, suas opções e seus votos.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Excluir-vota%C3%A7%C3%A3o).
+
+# 23. Consultar histórico de reuniões
+
+O usuário vê as reuniões em que sua presença foi registrada, da mais recente para a mais antiga.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Consultar-hist%C3%B3rico-de-reuni%C3%B5es).
+
+# 24. Registrar entrada na reunião
+
+O membro da comissão registra sua presença na reunião, gravando o horário de entrada.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Registrar-entrada-na-reuni%C3%A3o).
+
+# 25. Registrar saída da reunião
+
+O membro da comissão fecha sua presença, gravando o horário de saída sem perder a entrada.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Registrar-sa%C3%ADda-da-reuni%C3%A3o).
+
+# 26. Acessar e baixar o manual
+
+O usuário encontra e obtém o manual de utilização do Better Meet em PDF, pelo aviso de primeiro acesso ou pela seção Ajuda.
+
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Acessar-e-baixar-o-manual).

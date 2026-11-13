@@ -46,8 +46,19 @@ Este requisito é realizado quando o presidente da comissão deseja convidar seu
 ## RF15 - Geração e gerenciamento de lista de presença
 Este requisito é realizado quando o usuário deseja visualizar, revisar e compartilhar a lista de presença de uma reunião. O sistema deve permitir a consolidação das informações dos participantes, incluindo dados de identificação, horários de entrada e saída, tempo de permanência e status de participação. Deve também permitir a visualização da lista, a realização de marcações e observações individuais, o salvamento de revisões em novas versões, a consulta ao histórico de versões e o compartilhamento ou exportação da lista nos formatos disponíveis.[(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF15)
 
-## RF16 - Votar em opções de uma reunião
-Este requisito é realizado quando o usuário deseja criar uma votação dentro de uma reunião. O sistema deve permitir que o usuário informe os dados da votação, valide as informações fornecidas e registre-a, possibilitando posteriormente que os convidados da reunião votem. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/3I-%E2%80%90-RF16-%E2%80%94-Votar-em-op%C3%A7%C3%B5es-de-uma-reuni%C3%A3o/_edit)
+## RF16 - Ata de reunião
+Este requisito é realizado quando um integrante da comissão que registrou entrada em uma reunião deseja redigir, consultar, votar ou exportar a ata dessa reunião. O sistema deve permitir que o administrador e o secretário da comissão redijam e editem a ata com formatação textual, parágrafos e tabelas, e que os quatro cargos da comissão leiam a ata salva, aprovem ou reprovem o texto, com um voto por integrante e possibilidade de troca, e a exportem em PDF, sanitizando o conteúdo, detectando edições concorrentes e invalidando os votos quando o texto for alterado. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF16)
+
+## RF17 - Votar em opções de uma reunião
+Este requisito é realizado quando o usuário deseja criar uma votação com opções dentro de uma reunião ou participar de uma votação existente. O sistema deve permitir que o administrador do sistema ou o criador da reunião crie a votação com título e de duas a seis opções, a encerre ou a exclua e veja quem votou em cada opção, e que quem participa da reunião vote em uma das opções, com um voto por pessoa e possibilidade de troca enquanto a votação estiver aberta, acompanhando o resultado em barras. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF17)
+
+## RF18 - Consultar o histórico de reuniões e registrar presença
+Este requisito é realizado quando o usuário deseja ver as reuniões em que sua presença foi registrada e quando o membro da comissão deseja registrar sua entrada e sua saída em uma reunião. O sistema deve exibir, da mais recente para a mais antiga, as reuniões em que a presença do usuário foi registrada e permitir que o membro da comissão registre a entrada e a saída na página da reunião, mantendo um único registro de presença por pessoa e reunião. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF18)
+
+## RF19 - Disponibilizar o manual de utilização
+Este requisito é realizado quando o usuário deseja conhecer o funcionamento do sistema ou obter o manual de utilização do Better Meet. O sistema deve apresentar, no primeiro acesso após o cadastro, um aviso perguntando se o usuário deseja conhecer o sistema, e disponibilizar o manual em formato PDF para acesso e download pela seção de ajuda, informando o resultado da operação. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF19)
+
+---
 
 # Requisitos Não Funcionais
 Descrevem propriedades do sistema.
@@ -182,5 +193,35 @@ O módulo de lista de presença deve funcionar corretamente nos sistemas Android
 ## RNF43 - Identificação dos participantes
 O sistema deve apresentar os participantes da lista de presença por meio de seus nomes e endereços de e-mail, permitindo sua identificação e seleção sem exigir que o usuário conheça ou informe IDs internos.
 
-## RNF44 - Um voto por pessoa em cada votação
-A mesma pessoa não pode ter duas linhas de voto na mesma votação. A troca de opção atualiza a linha existente
+## RNF44 - [A CONFIRMAR] Conteúdo da ata de reunião
+O conteúdo da ata é um fragmento HTML sanitizado pela API, com limite de 50.000 caracteres de entrada, que exige texto visível após a sanitização e mantém apenas os elementos e atributos de formatação permitidos, sem scripts, imagens, eventos, CSS arbitrário ou conteúdo externo. [A CONFIRMAR: o título e a redação deste requisito não constam nas fontes; este texto foi derivado do dicionário de dados da ata, que o relaciona a `Reuniao.conteudoAta`.] [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF16)
+
+## RNF45 - [A CONFIRMAR] Versão e votos da ata
+A versão da ata é incrementada a cada alteração efetiva do texto, a edição e o voto sobre uma versão antiga são recusados (409) e cada integrante tem no máximo um voto por reunião, removido quando o texto muda, com a escrita condicional serializando edição e voto. [A CONFIRMAR: o título e a redação deste requisito não constam nas fontes; este texto foi derivado do dicionário de dados da ata, que o relaciona a `Reuniao.versaoAta` e `AtaVoto`.] [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF16)
+
+## RNF46 - Um voto por pessoa em cada votação
+A mesma pessoa não pode ter duas linhas de voto na mesma votação, garantido por chave única sobre a votação e o usuário. A troca de opção atualiza a linha existente. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF17)
+
+## RNF47 - Uma presença por pessoa em cada reunião, com horário do servidor
+A mesma pessoa não pode ter duas linhas de presença na mesma reunião. O cliente não controla quem registra nem os horários: a identidade vem do token, o horário de entrada vem do banco e o de saída vem do servidor, e requisições simultâneas resultam em uma só linha. Repetir a saída não altera o horário já gravado. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF18)
+
+## RNF48 - Autenticação obrigatória e sessão revalidada em cada requisição
+As rotas do histórico de reuniões e do registro de entrada e saída só executam consultas de negócio com um token válido, de conta que ainda existe, e o perfil do usuário é lido do banco a cada requisição. Requisições sem token, com token inválido ou expirado, com dados incompletos ou de conta excluída recebem 401, e identificadores inválidos recebem 400, antes de qualquer consulta. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF18)
+
+## RNF49 - Compatibilidade do manual
+O manual deve poder ser baixado ou salvo nas plataformas suportadas pelo sistema (Web, Android e iOS), mantendo o formato PDF e o nome de arquivo identificável `Manual-do-Usuario-Better-Meet.pdf`. O sistema deve informar claramente se a operação foi concluída ou se ocorreu algum erro, sem indicar sucesso em caso de falha. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF19)
+
+## RNF50 - Compatibilidade com o Expo SDK 58
+Os pacotes do SDK do Expo declarados no aplicativo mobile e no painel web de gestão devem estar nas versões exigidas pelo SDK 58, incluindo o framework (expo, react-native, react e expo-router), sem divergência de versão apontada pelo `expo-doctor`. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Manutencao-Migracao-Expo-58)
+
+## RNF51 - Qualidade estática do código migrado
+O código TypeScript do aplicativo mobile e do painel web deve compilar com o compilador TypeScript e passar no ESLint do Expo do SDK 58, sem erros nem avisos. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Manutencao-Migracao-Expo-58)
+
+## RNF52 - Ausência de regressão nos testes automatizados
+Todos os testes automatizados existentes do aplicativo mobile devem passar sobre o SDK 58, sem que nenhum teste tenha sido removido ou ignorado para isso. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Manutencao-Migracao-Expo-58)
+
+## RNF53 - Execução em Android e iOS
+O aplicativo mobile deve iniciar, autenticar e navegar nas quatro abas, em um dispositivo Android e em um dispositivo iOS, sobre o SDK 58, com o mesmo comportamento anterior à migração, e o painel web deve abrir e permitir o login do administrador. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Manutencao-Migracao-Expo-58)
+
+## RNF54 - Ambiente de execução (Node)
+A versão do Node usada no desenvolvimento e na construção dos aplicativos Expo deve atender ao campo `engines` do react-native 0.88.1: `^22.13.0 || ^24.3.0 || >= 26.0.0`. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Manutencao-Migracao-Expo-58)
