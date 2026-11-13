@@ -2,7 +2,7 @@
 
 - **Objetivo:** visualizar as reuniões em que o usuário participou e registrou presença.
 - **Atores:** Usuário comum; Membro da comissão.
-- **RF relacionado:** RF-HIST-01.
+- **RF relacionado:** RF17.
 - **Gatilho:** acesso à tela de histórico na aba de reuniões.
 - **Entradas:** `Authorization`; token JWT.
 - **Pré-condições (deste UC):** conta autenticada.
@@ -20,7 +20,7 @@
 
 - **Objetivo:** registrar a entrada do usuário em uma reunião.
 - **Atores:** Usuário comum; Membro da comissão.
-- **RF relacionado:** RF-HIST-01. RN-HIST-03, RN-HIST-04 e RN-HIST-06.
+- **RF relacionado:** RF17.
 - **Gatilho:** toque em **Confirmar presença**.
 - **Entradas:** `reuniaoId`; `Authorization`.
 - **Pré-condições (deste UC):** usuário autenticado; reunião existente e vinculada ao usuário; reunião com status `AGENDADA`.
@@ -39,7 +39,7 @@
 
 - **Objetivo:** registrar a saída do usuário da reunião, mantendo o registro de entrada.
 - **Atores:** Usuário comum; Membro da comissão.
-- **RF relacionado:** RF-HIST-01. RN-HIST-05.
+- **RF relacionado:** RF17.
 - **Gatilho:** toque em **Registrar saída**.
 - **Entradas:** `reuniaoId`; `Authorization`.
 - **Pré-condições (deste UC):** usuário autenticado; existe um registro de entrada do usuário na reunião.
