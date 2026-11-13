@@ -84,3 +84,5 @@
 - **Pós-condições (deste UC):** não restam linhas dessa votação em `Votacao`, `VotacaoOpcao` nem `VotacaoVoto`.
 - **Relações UML:** só as associações com os dois atores.
 - **Rastreabilidade:** `votacaoService.delete`;
+
+<img width="402" height="336" alt="image" src="https://github.com/user-attachments/assets/af76abeb-a8f0-4ced-b6c8-bc4296226055" />
