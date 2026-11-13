@@ -212,16 +212,16 @@ As rotas do histórico de reuniões e do registro de entrada e saída só execut
 O manual deve poder ser baixado ou salvo nas plataformas suportadas pelo sistema (Web, Android e iOS), mantendo o formato PDF e o nome de arquivo identificável `Manual-do-Usuario-Better-Meet.pdf`. O sistema deve informar claramente se a operação foi concluída ou se ocorreu algum erro, sem indicar sucesso em caso de falha. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF19)
 
 ## RNF50 - Compatibilidade com o Expo SDK 58
-Os pacotes do SDK do Expo declarados no aplicativo mobile e no painel web de gestão devem estar nas versões exigidas pelo SDK 58, incluindo o framework (expo, react-native, react e expo-router), sem divergência de versão apontada pelo `expo-doctor`. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Manutencao-Migracao-Expo-58)
+Os pacotes do SDK do Expo declarados no aplicativo mobile e no painel web de gestão devem estar nas versões exigidas pelo SDK 58, incluindo o framework (expo, react-native, react e expo-router), sem divergência de versão apontada pelo `expo-doctor`. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNF50)
 
 ## RNF51 - Qualidade estática do código migrado
-O código TypeScript do aplicativo mobile e do painel web deve compilar com o compilador TypeScript e passar no ESLint do Expo do SDK 58, sem erros nem avisos. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Manutencao-Migracao-Expo-58)
+O código TypeScript do aplicativo mobile e do painel web deve compilar com o compilador TypeScript e passar no ESLint do Expo do SDK 58, sem erros nem avisos. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNF51)
 
 ## RNF52 - Ausência de regressão nos testes automatizados
-Todos os testes automatizados existentes do aplicativo mobile devem passar sobre o SDK 58, sem que nenhum teste tenha sido removido ou ignorado para isso. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Manutencao-Migracao-Expo-58)
+Todos os testes automatizados existentes do aplicativo mobile devem passar sobre o SDK 58, sem que nenhum teste tenha sido removido ou ignorado para isso. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNF52)
 
 ## RNF53 - Execução em Android e iOS
-O aplicativo mobile deve iniciar, autenticar e navegar nas quatro abas, em um dispositivo Android e em um dispositivo iOS, sobre o SDK 58, com o mesmo comportamento anterior à migração, e o painel web deve abrir e permitir o login do administrador. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Manutencao-Migracao-Expo-58)
+O aplicativo mobile deve iniciar, autenticar e navegar nas quatro abas, em um dispositivo Android e em um dispositivo iOS, sobre o SDK 58, com o mesmo comportamento anterior à migração, e o painel web deve abrir e permitir o login do administrador. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNF53)
 
 ## RNF54 - Ambiente de execução (Node)
-A versão do Node usada no desenvolvimento e na construção dos aplicativos Expo deve atender ao campo `engines` do react-native 0.88.1: `^22.13.0 || ^24.3.0 || >= 26.0.0`. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Manutencao-Migracao-Expo-58)
+A versão do Node usada no desenvolvimento e na construção dos aplicativos Expo deve atender ao campo `engines` do react-native 0.88.1: `^22.13.0 || ^24.3.0 || >= 26.0.0`. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNF54)
