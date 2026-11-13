@@ -193,11 +193,11 @@ O módulo de lista de presença deve funcionar corretamente nos sistemas Android
 ## RNF43 - Identificação dos participantes
 O sistema deve apresentar os participantes da lista de presença por meio de seus nomes e endereços de e-mail, permitindo sua identificação e seleção sem exigir que o usuário conheça ou informe IDs internos.
 
-## RNF44 - [A CONFIRMAR] Conteúdo da ata de reunião
-O conteúdo da ata é um fragmento HTML sanitizado pela API, com limite de 50.000 caracteres de entrada, que exige texto visível após a sanitização e mantém apenas os elementos e atributos de formatação permitidos, sem scripts, imagens, eventos, CSS arbitrário ou conteúdo externo. [A CONFIRMAR: o título e a redação deste requisito não constam nas fontes; este texto foi derivado do dicionário de dados da ata, que o relaciona a `Reuniao.conteudoAta`.] [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF16)
+## RNF44 - Restrições do HTML da ata
+O conteúdo da ata deve ser um HTML limitado às tags, atributos e estilos permitidos. O leitor nativo da ata não executa JavaScript nem acessa arquivos, e a navegação fica restrita a about:blank. A sanitização é feita na API, na leitura web e nativa e na entrada do PDF.
 
-## RNF45 - [A CONFIRMAR] Versão e votos da ata
-A versão da ata é incrementada a cada alteração efetiva do texto, a edição e o voto sobre uma versão antiga são recusados (409) e cada integrante tem no máximo um voto por reunião, removido quando o texto muda, com a escrita condicional serializando edição e voto. [A CONFIRMAR: o título e a redação deste requisito não constam nas fontes; este texto foi derivado do dicionário de dados da ata, que o relaciona a `Reuniao.versaoAta` e `AtaVoto`.] [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF16)
+## RNF45 - Integridade de texto, versão e votos da ata
+O texto, a versão e a remoção dos votos da ata são gravados na mesma transação. Cada pessoa tem no máximo um voto por reunião, uma versão rejeitada não grava nada e uma falha na transação não deixa estado parcial.
 
 ## RNF46 - Um voto por pessoa em cada votação
 A mesma pessoa não pode ter duas linhas de voto na mesma votação, garantido por chave única sobre a votação e o usuário. A troca de opção atualiza a linha existente. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF17)

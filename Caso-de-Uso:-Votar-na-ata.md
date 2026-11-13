@@ -1,21 +1,17 @@
-# Votar na ata
+# UC19 — Votar na ata
 
-## Descrição
+- **Estado/objetivo:** Implementado; registrar/trocar concordância individual na versão salva.
+- **Atores:** Administrador da comissão; Secretário da comissão; Facilitador da comissão; Membro da comissão.
+- **RF/regras:** RF16; RN-ATA01/04–06/08; RNF45.
+- **Gatilho:** tocar Aprovar ou Reprovar.
+- **Entradas:** token string; reuniaoId number; status StatusAtaVoto; versaoAta number inteiro >= 0.
+- **Pré-condições:** identidade, vínculo, entrada, texto salvo e versão atual. UI sem rascunho, ocupação ou conflito; botão igual ao voto atual fica desabilitado.
+- **Fluxo:** 1) escolher status; 2) POST; 3) autenticar e validar id/corpo; 4) transação/loadAccess; 5) conferir conteúdo e versão; 6) updateMany condicional com incremento zero; 7) upsert pela UK; 8) present calcula voto próprio/totais; 9) 200 atualiza UI e mostra “Seu voto foi registrado.”.
+- **Alternativas/erros:** repetição HTTP retorna 200 sem duplicar; troca substitui status; sem texto ou versão antiga, 409; corpo inválido, 400; acesso, 401/403; reunião ausente, 404; exceção, 500. Após edição remota, recarregar e votar na nova versão; não existe encerramento/quórum.
+- **Pós-condições:** voto único sobre versão atual, contagens recalculadas e texto preservado. Erro não é confirmado como voto.
+- **Relações UML:** nenhuma; quatro associações individuais.
+- **Rastreabilidade:** S01–S03/S05; Reuniao/AtaVoto; DS-Votar-Ata; CT-RF16-03–05/11–16 e CT-RNF45-01–03.
 
-Este caso de uso ocorre quando um integrante da comissão, com acesso à leitura, deseja aprovar ou reprovar a ata depois de ela ser salva. O sistema registra um voto por integrante e permite a troca de voto; a tela exibe os totais e o voto do próprio usuário. Votar antes de existir ata é recusado, e o voto sobre uma versão desatualizada da ata recebe 409, caso em que o aplicativo orienta a atualizar. Alterar o texto da ata remove os votos existentes. Não há quórum, encerramento da votação nem resultado coletivo automático, pois essas regras não foram solicitadas.
+## Diagrama de casos de uso
 
-Identificador deste caso de uso nos documentos do incremento: UC19.
-
-Para maiores informações sobre os requisitos, consulte o [RF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF16) relacionado à ata de reunião.
-
-## Atores
-
-Administrador, Secretário, Facilitador e Membro da comissão (com registro de entrada na reunião)
-
-## Pré-condição
-
-O usuário deve estar autenticado, ter vínculo atual com a comissão e registro de entrada na reunião, e a ata deve ter sido salva. A versão enviada deve ser a versão atual da ata.
-
-## Pós-condição
-
-O voto do integrante (aprovado ou reprovado) fica registrado sobre a versão atual, substituindo o voto anterior, se existir, e os totais são atualizados.
+![Diagrama de casos de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Ata-Reuniao.svg)

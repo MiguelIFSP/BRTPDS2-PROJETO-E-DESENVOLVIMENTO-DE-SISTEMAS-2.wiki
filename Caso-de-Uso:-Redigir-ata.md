@@ -1,21 +1,17 @@
-# Redigir ata
+# UC18 — Redigir ata
 
-## Descrição
+- **Estado/objetivo:** Implementado; criar ou alterar o texto Rich Text.
+- **Atores:** Administrador da comissão; Secretário da comissão.
+- **RF/regras:** RF16; RN-ATA01–05/08; RNF44/RNF45.
+- **Gatilho:** editar e tocar Salvar.
+- **Entradas:** token string; reuniaoId number; conteudoAta string HTML; versaoAta number inteiro >= 0.
+- **Pré-condições:** identidade, vínculo e entrada válidos, papel editor e versão carregada; primeira gravação não exige ata anterior. UI requer alteração local e ausência de ocupação/conflito.
+- **Fluxo:** 1) editor fornece getHtml(); 2) confirmar se há votos carregados e mudança; 3) PUT passa por requireAuth e requireAtaEditor; 4) controller valida id/corpo; 5) service sanitiza/exige texto; 6) transação revalida acesso/papel/versão; 7) updateMany grava e incrementa se mudou; 8) deleteMany remove votos se mudou; 9) present devolve 200; 10) UI atualiza rascunho/objeto e informa disponibilidade de votação.
+- **Alternativas/erros:** HTML normalizado idêntico preserva votos/versão; cancelar confirmação não envia PUT; 400 de schema/sanitizador; 401/403 de acesso; 404 de reunião; 409 de versão/count=0; 500 de exceção. Rede permite nova tentativa; 403/409 bloqueia editar/votar, preservando rascunho até recarregar.
+- **Pós-condições:** sucesso com alteração: HTML normalizado, versão incrementada e votos removidos; sem alteração: versão/votos mantidos. Falha não confirma salvamento. Atomicidade física depende de teste real pendente.
+- **Relações UML:** nenhuma; associação aos dois atores elegíveis.
+- **Rastreabilidade:** S01–S03/S05/S06; Reuniao/AtaVoto; DS-Salvar-Ata; CT-RF16-06–12/15/16, CT-RNF44-01, CT-RNF45-01–03.
 
-Este caso de uso ocorre quando o administrador ou o secretário da comissão, depois de registrar a entrada na reunião, abre a opção Ata de reunião e redige ou edita o texto da ata no editor, com formatação textual, parágrafos e tabelas, usando a barra de ferramentas horizontal (histórico, texto, fonte, títulos, alinhamento, listas, recuo e tabelas). Ao salvar, o sistema sanitiza o conteúdo e disponibiliza a ata para votação; não há etapa separada de publicação. Alterar o texto incrementa a versão da ata e remove os votos de forma atômica, e o aplicativo pede confirmação quando há votos carregados na tela; salvar um texto idêntico não altera a versão nem os votos. Se a ata foi alterada por outra pessoa ou o texto não tem conteúdo visível, o sistema recusa a gravação (409 para a versão desatualizada), o aplicativo preserva o rascunho e orienta a atualizar, e atualizar ou sair com alterações locais exige confirmação.
+## Diagrama de casos de uso
 
-Identificador deste caso de uso nos documentos do incremento: UC17.
-
-Para maiores informações sobre os requisitos, consulte o [RF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF16) relacionado à ata de reunião.
-
-## Atores
-
-Administrador da comissão e Secretário da comissão
-
-## Pré-condição
-
-O usuário deve estar autenticado, ter vínculo atual com a comissão, ter registrado entrada na reunião e ter o cargo de administrador ou secretário da comissão. O perfil global de administrador do sistema não substitui essas condições. A versão enviada deve ser a versão atual da ata.
-
-## Pós-condição
-
-A ata fica salva e disponível para consulta e votação pelos integrantes com acesso. Se o texto mudou, a versão é incrementada e os votos anteriores são removidos; se o texto era idêntico, a versão e os votos permanecem. Em caso de recusa, nada é gravado e o rascunho é preservado no aplicativo.
+![Diagrama de casos de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Ata-Reuniao.svg)

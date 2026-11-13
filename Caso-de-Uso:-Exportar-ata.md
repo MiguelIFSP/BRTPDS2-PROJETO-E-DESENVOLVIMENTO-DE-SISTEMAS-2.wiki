@@ -1,21 +1,18 @@
-# Exportar ata
+# UC20 — Exportar ata
 
-## Descrição
+- **Estado/objetivo:** Implementado; preparar documento da versão salva carregada para guardar/compartilhar/imprimir.
+- **Atores:** Administrador da comissão; Secretário da comissão; Facilitador da comissão; Membro da comissão.
+- **RF/regras:** RF16; RN-ATA07; RNF44 no tratamento do HTML.
+- **Gatilho:** tocar Exportar PDF.
+- **Entradas:** AtaPdfInput com titulo string, dataReuniao string AAAA-MM-DD e conteudoAta string HTML, do objeto carregado.
+- **Pré-condições:** leitura já autorizada no carregamento e texto salvo não vazio; não há reautorização no clique. UI impede exportação repetida em andamento e enquanto busy.
+- **Fluxo nativo:** 1) bloquear chamada duplicada; 2) buildAtaPdfHtml valida conteúdo/data e monta template; 3) Sharing.isAvailableAsync; 4) Print.printToFileAsync com base64; 5) exigir base64, criar File em Paths.cache e aguardar write; 6) Sharing.shareAsync; 7) finally libera controle.
+- **Alternativa web:** sanitizeAtaHtml, template, window.open, isolar opener, escrever documento, registrar afterprint, focus/print; fechar após evento. O navegador controla salvar/imprimir.
+- **Erros:** conteúdo/data inválidos, compartilhamento indisponível, falta de base64, falha de Print/File/Sharing ou janela bloqueada; mensagem/fallback de B.1 e liberação para tentar novamente. Falha de gravação impede compartilhar. Rascunho não é salvo/exportado implicitamente.
+- **Pós-condições:** nativo prepara arquivo em cache e invoca gaveta; web invoca impressão isolada. Sem mudança no banco; cancelamento/resolução da chamada não confirma entrega externa.
+- **Relações UML:** nenhuma; quatro associações individuais.
+- **Rastreabilidade:** S05/S07; dois DS-Exportar-Ata-Pdf; sem tabela/endpoint de PDF; CT-RF16-17–19/21–23 e CT-RNF44-01.
 
-Este caso de uso ocorre quando um integrante da comissão, com acesso à leitura, aciona o botão Exportar PDF ao final do conteúdo da ata. O sistema gera um documento A4 com cabeçalho do BetterMeet, título, data da reunião e o conteúdo da ata salva. No celular, o PDF é gravado no cache do aplicativo e entregue ao recurso de compartilhamento do sistema; na web, abre-se uma janela só com o documento da ata e o diálogo de impressão, para salvar como PDF. O botão fica desabilitado quando não há ata salva, e toques repetidos são ignorados durante a exportação. Quem tem alterações locais é informado de que o PDF usa a versão salva. Em caso de falha, o aplicativo informa o erro e permite nova tentativa; cancelar o compartilhamento não exibe confirmação.
+## Diagrama de casos de uso
 
-Identificador deste caso de uso nos documentos do incremento: UC20.
-
-Para maiores informações sobre os requisitos, consulte o [RF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF16) relacionado à ata de reunião.
-
-## Atores
-
-Administrador, Secretário, Facilitador e Membro da comissão (com registro de entrada na reunião)
-
-## Pré-condição
-
-O usuário deve estar autenticado, ter vínculo atual com a comissão e registro de entrada na reunião, e a ata deve ter sido salva. O recurso de geração de PDF e compartilhamento deve estar disponível no dispositivo.
-
-## Pós-condição
-
-O PDF da versão salva da ata é disponibilizado para salvar ou compartilhar. O texto, a versão e os votos da ata não são alterados, e nenhum registro de envio ou download é gravado.
+![Diagrama de casos de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Ata-Reuniao.svg)
