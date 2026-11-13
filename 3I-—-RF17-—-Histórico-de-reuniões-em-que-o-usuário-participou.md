@@ -184,53 +184,6 @@ O diagrama representa a consulta por `listMine` e os fluxos de check-in e check-
 | Nova entrada | Aceita somente reunião `AGENDADA` | A API valida o status antes de criar a entrada | Atendido |
 | Saída | Só pode ocorrer após uma entrada | A API valida a existência do registro antes de preencher `saidaAt` | Atendido |
 
-## Casos de uso
-
-### UC01 — Consultar histórico de reuniões
-
-- **Objetivo:** visualizar reuniões realizadas em que o usuário registrou presença.
-- **Atores:** Usuário comum; Membro da comissão.
-- **Gatilho:** abrir a tela de histórico.
-- **Entradas:** `Authorization`.
-- **Pré-condições:** usuário autenticado e registro de presença associado às reuniões exibidas.
-- **Fluxo principal:**
-  1. O app chama `listMine`.
-  2. A API retorna reuniões relacionadas ao usuário e o respectivo `meuRegistro`.
-  3. A tela filtra as reuniões com presença registrada e ordena os resultados por data e horário.
-  4. Para corresponder ao requisito de reuniões encerradas, a tela também deve filtrar pelo status `REALIZADA`.
-- **Fluxos alternativos e erros:** lista vazia mostra “Você ainda não participou de nenhuma reunião.”; falhas de autenticação ou de rede são apresentadas ao usuário.
-- **Pós-condições:** o usuário visualiza as reuniões realizadas em que sua presença foi registrada.
-- **Rastreabilidade:** `HistoricoReunioesScreen` e `reuniaoService.listMine`.
-
-### UC02 — Registrar entrada
-
-- **Objetivo:** registrar a presença do usuário em uma reunião.
-- **Atores:** Usuário comum; Membro da comissão.
-- **Gatilho:** tocar em **Entrar na Reunião**.
-- **Entradas:** `reuniaoId`; `Authorization`.
-- **Pré-condições:** usuário autenticado; reunião existente; vínculo válido com a comissão e com a reunião; status `AGENDADA`.
-- **Fluxo principal:**
-  1. O app chama `checkIn`.
-  2. A API valida a reunião e o vínculo do usuário.
-  3. A API cria `ReuniaoRegistro` e preenche `entradaAt`.
-- **Fluxos alternativos e erros:** 403 sem vínculo; 404 se a reunião não existir; 409 se a reunião não estiver `AGENDADA`. Se já houver entrada, a API retorna o registro sem duplicá-lo.
-- **Pós-condições:** presença registrada uma única vez para o usuário e a reunião.
-- **Rastreabilidade:** `ReuniaoCheckIn` e `reuniaoService.checkIn`.
-
-### UC03 — Registrar saída
-
-- **Objetivo:** registrar a saída do usuário após a entrada.
-- **Atores:** Usuário comum; Membro da comissão.
-- **Gatilho:** tocar em **Registrar saída**.
-- **Entradas:** `reuniaoId`; `Authorization`.
-- **Pré-condições:** usuário autenticado e entrada registrada.
-- **Fluxo principal:**
-  1. O app chama `checkOut`.
-  2. A API valida o vínculo do usuário e localiza o registro de presença.
-  3. A API preenche `saidaAt`, preservando `entradaAt`.
-- **Fluxos alternativos e erros:** 403 sem vínculo; 404 se a reunião não existir; 409 se não houver entrada. Se a saída já estiver registrada, a API retorna o registro existente.
-- **Pós-condições:** a saída fica registrada sem remover a presença do histórico.
-- **Rastreabilidade:** `ReuniaoCheckIn` e `reuniaoService.checkOut`.
 
 ## Conclusão
 
