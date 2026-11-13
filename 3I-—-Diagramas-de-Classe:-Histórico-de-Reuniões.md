@@ -4,6 +4,8 @@
 
 <img width="1006" height="647" alt="REUNIAO" src="https://github.com/user-attachments/assets/510b3a36-1d79-4226-a0b2-61806128b94e" />
 Os models não têm métodos. Os módulos abaixo exportam objetos ou componentes, não classes de domínio, e por isso ficam fora do desenho.
+
+
 | Classe/modelo | Camada | Responsabilidade | Atributos e operações relevantes | Caminho no código |
 |---|---|---|---|---|
 | `Reuniao` | Persistência | Reunião que pode aparecer no histórico | `titulo`, `data`, `horaInicio`, `horaFim`, `status` | `sistema/api/prisma/schema.prisma` |
