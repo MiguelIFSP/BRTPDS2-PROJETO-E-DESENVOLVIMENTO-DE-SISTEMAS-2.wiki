@@ -188,3 +188,8 @@ O diagrama representa a consulta por `listMine` e os fluxos de check-in e check-
 ## Conclusão
 
 O RF17 cobre a consulta das reuniões em que o usuário registrou presença e as operações de entrada e saída que alimentam esse histórico. A persistência usa `ReuniaoRegistro`, relacionado a `Reuniao` e `User`. 
+
+## Diagramas e testes relacionados
+
+- Casos de uso: [Diagrama](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/3I-%E2%80%94-Casos-de-Uso:-Hist%C3%B3rico-de-Reuni%C3%B5es)
+- Sequências: [Diagramas](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/3I-%E2%80%90-Diagramas-de-Sequ%C3%AAncia:-Vota%C3%A7%C3%A3o).
