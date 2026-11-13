@@ -15,3 +15,4 @@ Os models não têm métodos. Os módulos abaixo exportam objetos ou componentes
 | `reuniaoService` (app) | Service (objeto) | Chama a API | `listMine`, `checkIn`, `checkOut`, com `token` | `sistema/better-meet/src/services/reuniaoService.ts` |
 | `HistoricoReunioesScreen` | Tela | Exibe reuniões em que o usuário tem presença registrada | Carrega com `listMine` e filtra por `meuRegistro` | `sistema/better-meet/src/app/(tabs)/(reunioes)/historico.tsx` |
 | `ReuniaoCheckIn` | Componente | Registra a entrada e a saída do usuário | `handleCheckIn`, `handleCheckOut` | `sistema/better-meet/src/components/ReuniaoCheckIn.tsx` |
+
