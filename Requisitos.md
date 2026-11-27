@@ -178,7 +178,7 @@ RNF14. A apresentação do manual aparece uma vez por conta neste aparelho. [(ve
 RNF15 a RNF16. A reunião nasce numa comissão cuja organização foi aceita, e só quem gere altera. Cada pessoa tem um convite na reunião. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNFS-%E2%80%90-Reuni%C3%B5es)
 
 ## Status do sistema
-RNF17 a RNF19. A consulta usa a sessão e o registro confere a chave interna. A checagem espera no máximo 5 segundos e não mascara erro recente do aplicativo. O dia do relatório é o de Brasília. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNFS-%E2%80%90-Status-do-sistema)
+RNF17 a RNF29. A consulta usa a sessão e o registro confere a chave interna. A checagem espera no máximo 5 segundos e não mascara erro recente do aplicativo. O dia do relatório é o de Brasília. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNFS-%E2%80%90-Status-do-sistema)
 
 ## Comissões
 As rotas de criação, listagem, exclusão e gestão de membros exigem o token no cabeçalho `Authorization`. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-Caso-de-uso:-comissao)
