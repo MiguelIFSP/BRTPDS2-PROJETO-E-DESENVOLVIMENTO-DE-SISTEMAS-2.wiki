@@ -6,7 +6,7 @@ Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste 
 
 # Cadastro de organizações
 O usuário solicita a criação de uma organização, o administrador autoriza/revoga e pode gerenciar as organizações criadas.
-Para mais detalhes, diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Cadastro-de-organiza%C3%A7%C3%B5es).
+Para mais detalhes, diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Organiza%C3%A7%C3%B5es).
 
 # Troca de senha de usuário
 
