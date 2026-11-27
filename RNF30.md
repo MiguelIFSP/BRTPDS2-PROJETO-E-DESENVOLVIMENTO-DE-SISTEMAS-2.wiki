@@ -1,9 +1,10 @@
-# RNF50 — Compatibilidade com o Expo SDK 58
+# RNF30 — Compatibilidade com o Expo SDK 58
 
 ```text
-RNF50 — Compatibilidade com o Expo SDK 58
+Incremento: 3
+Escopo: RF01 a RF03
+Responsável(eis): Bruno Soares Machado
 Categoria: Compatibilidade
-Escopo: dependências gerenciadas pelo Expo em sistema/better-meet e sistema/management-better-meet/web
 Exigência: todos os pacotes do SDK do Expo declarados no package.json de cada app devem estar na versão exata que o SDK 58 exige, e a versão do framework (expo, react-native, react, expo-router) deve ser a do SDK 58
 Métrica/critério de aceitação: expo-doctor com 20 de 20 checagens aprovadas, sem "Patch version mismatches", em cada um dos dois apps
 Método de verificação: npx expo-doctor em cada app; leitura do package.json e do package.json de cada pacote em node_modules
