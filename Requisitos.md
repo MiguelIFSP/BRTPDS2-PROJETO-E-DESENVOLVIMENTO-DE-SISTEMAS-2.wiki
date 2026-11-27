@@ -152,7 +152,7 @@ Este requisito é realizado quando o administrador do servidor prepara e sobe os
 Este requisito é realizado quando o administrador do servidor encerra os subsistemas e, se quiser, apaga os dados. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF39)
 
 ## Ata de reunião
-Este requisito é realizado quando um integrante que registrou entrada redige, consulta, vota ou exporta a ata. Não é a votação de opções da reunião. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF40)
+Registro histórico da documentação da ata, consolidado no DCU - Ata. As regras vigentes estão nos RF44 a RF47; o RF40 de origem é preservado para rastreabilidade. [Consultar DCU - Ata consolidado](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Ata)
 
 ---
 
