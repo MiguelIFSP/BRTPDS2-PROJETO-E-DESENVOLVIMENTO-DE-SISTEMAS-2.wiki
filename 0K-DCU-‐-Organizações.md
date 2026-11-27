@@ -1,6 +1,6 @@
 ```text
 Incremento: 1
-Escopo: RF08 a RF14
+Escopo: RF08 a RF16
 Responsável(eis): Cauê Watanabe de Campos
 Fontes: sistema/api/src/routes/organizacaoRoutes.ts; sistema/api/src/services/organizacaoService.ts; sistema/better-meet/src/app/(tabs)/organizacao/index.tsx; sistema/better-meet/src/app/(tabs)/organizacao/[id].tsx
 ```
@@ -9,10 +9,10 @@ Fontes: sistema/api/src/routes/organizacaoRoutes.ts; sistema/api/src/services/or
 
 | Ator | Tipo | Generalização | Responsabilidade | Evidência |
 |---|---|---|---|---|
-| Usuário | Humano | Nenhuma | Solicita a criação e vê as organizações das quais participa | `Role.USER`; `getMine` |
+| Usuário | Humano | Nenhuma | Solicita a criação, vê as organizações das quais participa, busca uma organização aceita e pede acesso | `Role.USER`; `getMine`; `listDisponiveis` |
 | Administrador | Humano | Nenhuma | Vê todas, aceita ou recusa, renomeia e exclui. `assertCanManage` libera `Role.ADMIN` | `requireAdmin`; `assertCanManage` |
-| Criador da organização | Humano | Nenhuma | Papel `CRIADOR`. Renomeia e exclui | `PapelOrganizacao.CRIADOR` |
-| Gerente da organização | Humano | Nenhuma | Papel `GERENTE`. Renomeia. Não exclui | `assertCanManage` |
+| Criador da organização | Humano | Nenhuma | Papel `CRIADOR`. Renomeia, exclui e analisa o pedido de acesso | `PapelOrganizacao.CRIADOR` |
+| Gerente da organização | Humano | Nenhuma | Papel `GERENTE`. Renomeia e analisa o pedido de acesso. Não exclui | `assertCanManage`; `assertPodeAnalisarPedido` |
 | Moderador da organização | Humano | Nenhuma | Papel `MODERADOR`. Abre a organização da qual participa | `getById` |
 | Membro da organização | Humano | Nenhuma | Papel `MEMBRO`. Abre a organização da qual participa | `getById` |
 
@@ -143,3 +143,39 @@ Fontes: sistema/api/src/routes/organizacaoRoutes.ts; sistema/api/src/services/or
 - **Pós-condições (deste caso):** não restam a organização nem os membros dela.
 - **Relações UML:** associação com Administrador e com Criador.
 - **Rastreabilidade:** `organizacaoService.delete`;
+
+# UC15 - Solicitar acesso a uma organização
+
+- **Objetivo:** achar uma organização aceita da qual a pessoa ainda não participa e pedir para entrar.
+- **Atores:** Usuário e Administrador, na própria conta.
+- **RF relacionado:** RF15. RNF07.
+- **Gatilho:** toque em **Solicitar acesso** na seção **Pedir acesso**.
+- **Entradas:** o nome digitado em **Buscar pelo nome**; o id da organização escolhida; sessão.
+- **Pré-condições (deste caso):** conta autenticada. A organização está `ACEITA` e a pessoa não é membro.
+- **Fluxo principal:**
+  1. Ao abrir a aba, `listDisponiveis` envia `GET /api/organizacoes/disponiveis`.
+  2. A pessoa digita em **Buscar pelo nome**. O filtro do nome acontece no aparelho.
+  3. `handleSolicitar` envia `POST /api/organizacoes/:id/pedidos`.
+  4. O aviso mostra "Pedido de acesso enviado." O card passa a "Aguardando análise do criador ou do gerente."
+- **Fluxos alternativos e erros:** lista vazia mostra "Não há organizações disponíveis para solicitar acesso." Nome sem resultado mostra "Nenhuma organização encontrada com esse nome." 404 "Organização aprovada não encontrada." 409 "Você já é membro desta organização." 409 "Você já solicitou acesso a esta organização." Pedido recusado, ou aceito de quem foi removido, volta a `PENDENTE`.
+- **Pós-condições (deste caso):** existe um `PedidoAcessoOrganizacao` `PENDENTE` dessa pessoa nessa organização. A pessoa ainda não é membro.
+- **Relações UML:** associação com Usuário e com Administrador.
+- **Rastreabilidade:** `organizacaoService.listDisponiveis` e `organizacaoService.solicitarAcesso`;
+
+# UC16 - Responder pedido de acesso
+
+- **Objetivo:** aceitar ou recusar o pedido de quem pediu para entrar.
+- **Atores:** Criador e Gerente. O administrador da plataforma não analisa só por ser administrador.
+- **RF relacionado:** RF16. RNF06 e RNF07.
+- **Gatilho:** toque em **Aceitar** ou **Recusar** no cartão **Pedidos de acesso**.
+- **Entradas:** `ACEITO` ou `RECUSADO`; id da organização; id de quem pediu; sessão.
+- **Pré-condições (deste caso):** a organização está `ACEITA`. Quem responde é `CRIADOR` ou `GERENTE`. O pedido está `PENDENTE`.
+- **Fluxo principal:**
+  1. A tela da organização, quando o papel local é criador ou gerente, chama `listPedidos`.
+  2. `responderPedido` envia `PATCH /api/organizacoes/:id/pedidos/:userId`.
+  3. Aceito: a pessoa entra como `MEMBRO` e o aviso mostra "Pedido aceito."
+  4. Recusado: o aviso mostra "Pedido recusado."
+- **Fluxos alternativos e erros:** sem pedido pendente, 404 "Pedido de acesso não encontrado." Sem o papel, 403 "Somente o criador ou o gerente pode analisar pedidos de acesso." Organização que não está aceita, 404 "Organização aprovada não encontrada." Lista vazia mostra "Nenhum pedido aguardando análise."
+- **Pós-condições (deste caso):** o pedido fica `ACEITO` ou `RECUSADO`. No aceite, existe a linha `OrganizacaoMembro` com papel `MEMBRO`.
+- **Relações UML:** associação com Criador e com Gerente.
+- **Rastreabilidade:** `organizacaoService.responderPedido`;
