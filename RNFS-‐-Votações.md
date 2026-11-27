@@ -1,5 +1,5 @@
 ```text
-Incremento: 1
+Incremento: 3
 Escopo: RNF08 a RNF09
 Responsável(eis): Cauê Watanabe de Campos
 Fontes: sistema/api/src/services/votacaoService.ts; sistema/api/prisma/schema.prisma
