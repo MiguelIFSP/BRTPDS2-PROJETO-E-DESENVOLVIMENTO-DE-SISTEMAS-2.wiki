@@ -19,11 +19,11 @@ Fontes: sistema/api/src/routes/reuniaoRoutes.ts; sistema/api/src/services/reunia
 <img width="362" height="483" alt="image" src="https://github.com/user-attachments/assets/990ddacf-e1dc-47bf-b585-c42d39e5a6bd" />
 
 
-# UC27 - Consultar as reuniões
+# UC28 - Consultar as reuniões
 
 - **Objetivo:** ver as reuniões que a pessoa criou ou cujo convite aceitou.
 - **Atores:** Membro da comissão. O Administrador vê as próprias, pela mesma rota.
-- **RF relacionado:** RF27.
+- **RF relacionado:** RF28.
 - **Gatilho:** a aba Reuniões ganha foco.
 - **Entradas:** sessão.
 - **Pré-condições (deste caso):** conta autenticada.
@@ -36,11 +36,11 @@ Fontes: sistema/api/src/routes/reuniaoRoutes.ts; sistema/api/src/services/reunia
 - **Relações UML:** associação com Membro da comissão.
 - **Rastreabilidade:** `reuniaoService.listMine`;
 
-# UC28 - Consultar uma reunião
+# UC29 - Consultar uma reunião
 
 - **Objetivo:** abrir os dados, a comissão, o local, a pauta e os participantes de uma reunião.
 - **Atores:** Membro da comissão, quando criou ou aceitou. Dono, Administrador e Administrador da comissão também, por `podeGerirReuniao`.
-- **RF relacionado:** RF28.
+- **RF relacionado:** RF29.
 - **Gatilho:** toque no card da reunião.
 - **Entradas:** id na rota; sessão.
 - **Pré-condições (deste caso):** a reunião existe. A pessoa criou, aceitou o convite ou pode gerir.
@@ -53,11 +53,11 @@ Fontes: sistema/api/src/routes/reuniaoRoutes.ts; sistema/api/src/services/reunia
 - **Relações UML:** associação com Membro da comissão, Dono, Administrador e Administrador da comissão.
 - **Rastreabilidade:** `reuniaoService.getById`;
 
-# UC29 - Criar reunião
+# UC30 - Criar reunião
 
 - **Objetivo:** gravar uma reunião `AGENDADA` numa comissão de que a pessoa participa, e convidar membros se ela escolher.
 - **Atores:** Membro da comissão.
-- **RF relacionado:** RF29. RNF15. RNF16.
+- **RF relacionado:** RF31.
 - **Gatilho:** toque em **Adicionar reunião** e, no fim do formulário, em **Salvar reunião**.
 - **Entradas:** comissão, título, data, horários, local, pauta, descrição e convidados.
 - **Pré-condições (deste caso):** a pessoa é membro de uma comissão cuja organização está `ACEITA`.
@@ -89,11 +89,11 @@ Fontes: sistema/api/src/routes/reuniaoRoutes.ts; sistema/api/src/services/reunia
 - **Relações UML:** associação com Dono e Administrador.
 - **Rastreabilidade:** `reuniaoService.update`;
 
-# UC31 - Excluir reunião
+# UC32 - Excluir reunião
 
 - **Objetivo:** apagar a reunião e avisar quem ainda participa.
 - **Atores:** Dono da reunião, Administrador e Administrador da comissão.
-- **RF relacionado:** RF31.
+- **RF relacionado:** RF32.
 - **Gatilho:** toque em **Excluir reunião** e confirmação em **Remover**.
 - **Entradas:** id; sessão.
 - **Pré-condições (deste caso):** a pessoa pode gerir. O botão só aparece se o status é `AGENDADA` e o horário final ainda não passou no aparelho.
@@ -110,7 +110,7 @@ Fontes: sistema/api/src/routes/reuniaoRoutes.ts; sistema/api/src/services/reunia
 
 - **Objetivo:** enviar convite a membros da comissão que ainda não foram convidados.
 - **Atores:** Dono da reunião, Administrador e Administrador da comissão.
-- **RF relacionado:** RF32. RNF16.
+- **RF relacionado:** RF32.
 - **Gatilho:** na aba **Participantes**, toque em **Convidar participantes** e envio no painel.
 - **Entradas:** ids dos membros.
 - **Pré-condições (deste caso):** a pessoa pode gerir. O botão só aparece se o status é `AGENDADA` e o horário final ainda não passou no aparelho.
@@ -123,11 +123,11 @@ Fontes: sistema/api/src/routes/reuniaoRoutes.ts; sistema/api/src/services/reunia
 - **Relações UML:** associação com Dono, Administrador e Administrador da comissão.
 - **Rastreabilidade:** `reuniaoService.inviteMembers`;
 
-# UC33 - Responder convite
+# UC34 - Responder convite
 
 - **Objetivo:** aceitar ou recusar o convite pendente da própria pessoa.
 - **Atores:** Membro da comissão.
-- **RF relacionado:** RF33.
+- **RF relacionado:** RF34.
 - **Gatilho:** no sino, toque em **Aceitar** ou **Recusar**.
 - **Entradas:** id do convite e status `ACEITO` ou `RECUSADO`.
 - **Pré-condições (deste caso):** o convite é da pessoa, está `PENDENTE` e a reunião ainda não terminou nem foi cancelada.
