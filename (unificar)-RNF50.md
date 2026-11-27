@@ -1,4 +1,4 @@
-# RNF30 — Compatibilidade com o Expo SDK 58
+# RNF50 — Compatibilidade com o Expo SDK 58
 
 ```text
 Incremento: 3
