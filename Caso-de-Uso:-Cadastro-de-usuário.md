@@ -1,81 +1,72 @@
 ```text
 Incremento: 1
-Escopo: UC01 a UC03; RF01 a RF03
-Data de revisão: 2026-11-27
+Escopo: RF01 a RF03
 Responsável(eis): Breno Nobre de Souza
-Estado: Finalizado
-Fontes: sistema/better-meet/src/app/usuario.tsx; sistema/better-meet/src/services/authService.ts; sistema/api/src/lib/auth.ts; sistema/api/src/services/organizacaoService.ts; sistema/better-meet/src/app/(tabs)/organizacao/index.tsx; sistema/better-meet/src/app/(tabs)/organizacao/[id].tsx
+Fontes: sistema/better-meet/src/app/usuario.tsx; sistema/better-meet/src/app/login.tsx; sistema/better-meet/src/services/authService.ts; sistema/api/src/lib/auth.ts
 ```
+
+Este bloco é o cadastro da pessoa: ela cria a conta e entra com e-mail e senha. O administrador gerencia as pessoas. 
+
 # Atores
 
-| Ator | Responsabilidade | Evidência |
+| Ator | Tipo | Generalização | Responsabilidade | Evidência |
 |---|---|---|---|---|
-| Usuário | Cadastra a conta e solicita acesso. A conta nova nasce `Role.USER` | `auth.ts`; `Role` default `USER` |
-| Administrador | Gerencia as pessoas da organização: inclui, muda o papel e remove. Também aceita ou recusa o pedido de acesso | `PapelOrganizacao.CRIADOR`; `assertCanManage`; `assertPodeAnalisarPedido` |
+| Usuário | Humano | Nenhuma | Cadastra a conta e entra. A conta nova nasce `Role.USER` | `auth.ts` |
+| Administrador | Humano | Usuário | Gerencia as pessoas: inclui, muda o papel e remove. | `assertCanManage` |
 
-No código, quem gerencia não é um único papel. Incluir pode o criador, o gerente, o moderador ou o `Role.ADMIN` da plataforma. Promover e remover ficam com o criador (e o administrador da plataforma, via `assertCanManage`); o gerente também remove. Aceitar ou recusar o pedido fica só com o criador ou o gerente da organização: `Role.ADMIN` não analisa pedido só por ser administrador da plataforma.
+### Diagrama
 
-### UC01 — Cadastrar no sistema
+<img width="445" height="189" alt="image" src="https://github.com/user-attachments/assets/f0cfd39e-096d-4957-ad86-0c77f2ae43a7" />
+
+### Cadastrar no sistema
 
 - **Objetivo:** criar a conta na plataforma, ainda sem confirmar o e-mail.
 - **Atores:** Usuário. O Administrador também, pela generalização.
 - **RF relacionado:** RF01.
 - **Gatilho:** toque em **Criar conta** na tela de cadastro.
 - **Entradas:** nome; e-mail; senha; confirmação da senha.
-- **Pré-condições (deste UC):** a pessoa ainda não precisa de sessão. A senha tem de 8 a 72 caracteres, com maiúscula, minúscula e número.
+- **Pré-condições (deste caso):** a pessoa ainda não precisa de sessão. A senha tem de 8 a 72 caracteres, com maiúscula, minúscula e número.
 - **Fluxo principal:**
   1. `UsuarioScreen.handleCreateUser` valida o formulário.
   2. `authService.signUp` envia `POST /api/auth/sign-up/email`.
   3. A conta nova fica com `role` `USER` e `emailVerified` falso.
   4. A tela passa para **Confirme seu e-mail**.
 - **Fluxos alternativos e erros:** campo inválido não chama a API. E-mail já cadastrado recebe a mesma resposta 200: o app não diz que a conta existe. **Reenviar** chama `resendVerification`.
-- **Pós-condições (deste UC):** existe `User` e uma `Account` de credencial. A pessoa ainda não entra enquanto o e-mail não for confirmado.
+- **Pós-condições (deste caso):** existe `User` e uma `Account` de credencial. A pessoa ainda não entra enquanto o e-mail não for confirmado.
 - **Relações UML:** associação com Usuário. Administrador alcança o caso pela generalização.
 - **Rastreabilidade:** `authService.signUp`; [DS-Cadastrar-Usuario.svg](Diagramas/DS-Cadastrar-Usuario.svg).
 
-### UC02 — Solicitar acesso
+### Solicitar acesso
 
-- **Objetivo:** pedir entrada numa organização já aceita. Quem administra a organização aceita ou recusa.
-- **Atores:** Usuário, na solicitação. Administrador, na resposta do pedido.
-- **RF relacionado:** RF02. RNF01 e RNF02.
-- **Gatilho:** toque em **Solicitar acesso** na seção **Pedir acesso**. A resposta é o toque em **Aceitar** ou **Recusar**.
-- **Entradas:** `id` da organização; `Authorization`. Na resposta, `status` (`ACEITO` ou `RECUSADO`) e `userId` de quem pediu.
-- **Pré-condições (deste UC):** conta autenticada. A organização está `ACEITA` e a pessoa ainda não é membro. Quem responde é `CRIADOR` ou `GERENTE` dessa organização.
+- **Objetivo:** entrar na conta com e-mail e senha. Este caso é o login. Ninguém aprova essa entrada.
+- **Atores:** Usuário. O Administrador também, pela generalização, na própria conta.
+- **RF relacionado:** RF02. RNF01.
+- **Gatilho:** na tela **Entrar**, toque em **Entrar**.
+- **Entradas:** e-mail; senha. Sem sessão.
+- **Pré-condições (deste caso):** a conta existe e o e-mail já foi confirmado.
 - **Fluxo principal:**
-  1. `loadOrganizacoes` chama `listDisponiveis` e a seção **Pedir acesso** mostra as organizações aceitas sem a pessoa, com o pedido dela se já existir. A busca por nome fica no aparelho.
-  2. `handleSolicitar` envia `POST /api/organizacoes/:id/pedidos`. Sem pedido anterior, a API cria a linha `PENDENTE`. Com pedido `RECUSADO` ou `ACEITO`, reabre a mesma linha.
-  3. A API responde 201 e o banner mostra "Pedido de acesso enviado."
-  4. `carregarPedidos` lista os pedidos `PENDENTE` para o criador ou o gerente.
-  5. **Aceitar** cria `OrganizacaoMembro` com papel `MEMBRO` e marca o pedido `ACEITO`. **Recusar** marca o pedido `RECUSADO`. O banner mostra "Pedido aceito." ou "Pedido recusado."
-- **Fluxos alternativos e erros:** 404 "Organização aprovada não encontrada." 409 "Você já é membro desta organização." 409 "Você já solicitou acesso a esta organização." se o pedido já está `PENDENTE`. 403 "Somente o criador ou o gerente pode analisar pedidos de acesso." 404 "Pedido de acesso não encontrado." se o pedido não está pendente.
-- **Pós-condições (deste UC):** uma única linha de pedido por pessoa e organização. No aceite, existe o vínculo de membro. Na recusa, a pessoa continua de fora.
-- **Relações UML:** associação com Usuário. A resposta do pedido é deste mesmo caso, feita pelo Administrador.
-- **Rastreabilidade:** `organizacaoService.solicitarAcesso` e `responderPedido`; [DS-Solicitar-Acesso-Organizacao.svg](Diagramas/DS-Solicitar-Acesso-Organizacao.svg); [DS-Responder-Pedido-Acesso.svg](Diagramas/DS-Responder-Pedido-Acesso.svg).
+  1. `LoginScreen.handleLogin` valida o e-mail e exige a senha.
+  2. `authService.signIn` envia `POST /api/auth/sign-in/email`.
+  3. Com a senha certa, a API devolve o token. O app lê `GET /usuarios/me`.
+  4. O aviso mostra "Login realizado com sucesso. Bem-vindo(a), `<nome>`!" e a pessoa segue para o início.
+- **Fluxos alternativos e erros:** campo inválido não chama a API. Senha vazia mostra "A senha é obrigatória." E-mail ou senha errados mostram "E-mail ou senha incorretos." E-mail ainda não confirmado abre o aviso "Seu e-mail ainda não foi confirmado..." e oferece **Reenviar e-mail**. Mais de 5 tentativas em 60 segundos responde 429 "Muitas tentativas. Aguarde alguns minutos e tente de novo."
+- **Pós-condições (deste caso):** existe sessão dessa conta, válida por 7 dias. O administrador não participa da entrada de outra pessoa.
+- **Relações UML:** associação com Usuário. Administrador alcança o caso pela generalização, só para a própria conta.
+- **Rastreabilidade:** `authService.signIn`; [DS-Solicitar-Acesso.svg](Diagramas/DS-Solicitar-Acesso.svg).
 
-### UC03 — Gerenciar usuários
+### Gerenciar usuários
 
-- **Objetivo:** incluir, promover, rebaixar ou remover uma pessoa dentro da organização.
+- **Objetivo:** o administrador inclui uma pessoa, muda o papel dela ou a remove.
 - **Atores:** Administrador.
 - **RF relacionado:** RF03. RNF02 e RNF03.
 - **Gatilho:** toque em **Adicionar à organização**, **Promover**, **Rebaixar** ou **Remover**.
-- **Entradas:** no convite, `email`. Na troca de papel, `papel`. Na remoção, o `userId`. Mais o `id` da organização e `Authorization`.
-- **Pré-condições (deste UC):** organização `ACEITA` na tela. O alvo da troca ou da remoção não é o criador. A tela anda um papel por vez e não oferece `CRIADOR`. Isto não muda o `Role` da plataforma.
+- **Entradas:** e-mail, no convite. Papel, na troca. A pessoa alvo, na troca e na remoção.
+- **Pré-condições (deste caso):** a pessoa incluída já tem conta. O alvo da troca ou da remoção não é o criador. A tela muda um papel por vez.
 - **Fluxo principal:**
-  1. **Adicionar** envia `POST /api/organizacoes/:id/membros`. A conta já existe e entra como `MEMBRO`. Pedido `PENDENTE` dessa pessoa passa a `ACEITO`.
-  2. **Promover** ou **Rebaixar** abre o diálogo sem chamar a API. A confirmação envia `PATCH /api/organizacoes/:id/membros/:userId`. A transação confere o teto e grava o papel. O banner mostra "`<nome>` agora é `<papel>`."
-  3. **Remover** abre o diálogo sem chamar a API. A confirmação envia `DELETE /api/organizacoes/:id/membros/:userId` sem corpo. A API responde 200 "Membro removido com sucesso."
-- **Fluxos alternativos e erros:** 404 "Usuário não encontrado. A pessoa precisa criar uma conta primeiro." 409 "Este usuário já é membro da organização." 403 "Somente criador, gerente ou moderador pode adicionar membros." 403 "Somente o criador pode promover ou rebaixar membros." 409 "Esta organização já possui o máximo de 1 gerente(es)." ou "Esta organização já possui o máximo de 2 moderador(es)." 400 "O criador não pode ser removido da organização." 409 "Escolha quem vai assumir cada comissão listada antes de continuar." A tela não escolhe o sucessor.
-- **Pós-condições (deste UC):** a pessoa incluída tem uma linha `MEMBRO`. O papel alterado respeita um criador, no máximo um gerente e no máximo dois moderadores. A pessoa removida sai da organização; a conta na plataforma continua.
+  1. **Adicionar** inclui a conta existente como membro. Se ela tinha pedido pendente, o pedido fica aceito.
+  2. **Promover** ou **Rebaixar** pede confirmação e grava o papel. O aviso mostra "`<nome>` agora é `<papel>`."
+  3. **Remover** pede confirmação. A API responde "Membro removido com sucesso."
+- **Fluxos alternativos e erros:** 404 "Usuário não encontrado. A pessoa precisa criar uma conta primeiro." 409 "Este usuário já é membro da organização." 403 "Somente criador, gerente ou moderador pode adicionar membros." 403 "Somente o criador pode promover ou rebaixar membros." 409 quando já existe o máximo de um gerente ou de dois moderadores. 400 "O criador não pode ser removido da organização."
+- **Pós-condições (deste caso):** a pessoa incluída entra como membro. O papel alterado respeita o teto. A pessoa removida perde o acesso. A conta dela na plataforma continua.
 - **Relações UML:** associação com Administrador.
 - **Rastreabilidade:** `addMember`, `updateMemberRole` e `removeMember`; [DS-Adicionar-Membro-Organizacao.svg](Diagramas/DS-Adicionar-Membro-Organizacao.svg); [DS-Alterar-Papel-Membro.svg](Diagramas/DS-Alterar-Papel-Membro.svg); [DS-Remover-Membro-Organizacao.svg](Diagramas/DS-Remover-Membro-Organizacao.svg).
-
-# Auditoria
-
-| Elipse | Ficha | Pré-condições | Pós-condições | Fluxos e erros | Verificado no código |
-|---|---|---|---|---|---|
-| UC01 — Cadastrar no sistema | Ficha acima | Sim | Sim | Sim | Sim |
-| UC02 — Solicitar acesso | Ficha acima | Sim | Sim | Sim | Sim |
-| UC03 — Gerenciar usuários | Ficha acima | Sim | Sim | Sim | Sim |
-
-# Diagrama
-<img width="446" height="216" alt="image" src="https://github.com/user-attachments/assets/fd49a021-209d-44cc-9b81-e9a057d9f9f3" />
