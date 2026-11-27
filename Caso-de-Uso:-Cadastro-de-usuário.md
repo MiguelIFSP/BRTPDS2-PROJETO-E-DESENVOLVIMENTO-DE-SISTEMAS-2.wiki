@@ -8,10 +8,10 @@ Fontes: sistema/better-meet/src/app/usuario.tsx; sistema/better-meet/src/service
 ```
 # Atores
 
-| Ator | Tipo | Generalização | Responsabilidade | Evidência |
+| Ator | Responsabilidade | Evidência |
 |---|---|---|---|---|
-| Usuário | Humano | Nenhuma | Cadastra a conta e solicita acesso. A conta nova nasce `Role.USER` | `auth.ts`; `Role` default `USER` |
-| Administrador | Humano | Usuário | Gerencia as pessoas da organização: inclui, muda o papel e remove. Também aceita ou recusa o pedido de acesso | `PapelOrganizacao.CRIADOR`; `assertCanManage`; `assertPodeAnalisarPedido` |
+| Usuário | Cadastra a conta e solicita acesso. A conta nova nasce `Role.USER` | `auth.ts`; `Role` default `USER` |
+| Administrador | Gerencia as pessoas da organização: inclui, muda o papel e remove. Também aceita ou recusa o pedido de acesso | `PapelOrganizacao.CRIADOR`; `assertCanManage`; `assertPodeAnalisarPedido` |
 
 No código, quem gerencia não é um único papel. Incluir pode o criador, o gerente, o moderador ou o `Role.ADMIN` da plataforma. Promover e remover ficam com o criador (e o administrador da plataforma, via `assertCanManage`); o gerente também remove. Aceitar ou recusar o pedido fica só com o criador ou o gerente da organização: `Role.ADMIN` não analisa pedido só por ser administrador da plataforma.
 
