@@ -176,7 +176,7 @@ O servidor deve possuir espaço suficiente para:
 | Linux | Sistema operacional recomendado para o servidor |
 | Docker | Execução dos containers |
 | Docker Compose | Gerenciamento dos serviços |
-| React Native v0.86.3 | Aplicativo Mobile |
+| React Native v0.88.1 | Aplicativo Mobile |
 | React Native Web | Frontend |
 | Zustand | Gerenciamento de estado |
 | Node.js | Backend |
@@ -185,7 +185,7 @@ O servidor deve possuir espaço suficiente para:
 | Prisma v7.10.0 | Acesso e gerenciamento dos dados |
 | BetterAuth | Autenticação |
 | Yup v1.7.0 | Validação |
-| Expo v4.1.3 | Aplicativo Mobile |
+| Expo SDK 58 | Aplicativo Mobile |
 
 ---
 

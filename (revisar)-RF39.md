@@ -1,3 +1,10 @@
+> **Consolidação concluída em 27/11/2026. Documento histórico.**
+> Referência vigente: [RF68](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF68). Este endereço foi mantido para preservar links. O rótulo no nome não é mais pendência.
+> O texto abaixo é uma versão anterior e não é a especificação atual.
+
+<details>
+<summary>Consultar texto histórico - não vigente</summary>
+
 # Reset do sistema
 
 ## Descrição 
@@ -115,3 +122,6 @@ sequenceDiagram
 ```
 
 Os volumes estão descritos no [Dicionário de Dados](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Dicion%C3%A1rio-de-Dados).
+
+
+</details>

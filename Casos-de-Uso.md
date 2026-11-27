@@ -38,31 +38,31 @@ Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste 
 
 O usuário autenticado consulta o status atual e o histórico dos subsistemas, que são verificados automaticamente a cada 3 horas e podem reportar o próprio status.
 
-Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Status-do-sistema-e-dos-subsistemas).
+Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Status-do-sistema).
 
 # Relatórios do sistema
 
 O usuário autenticado visualiza indicadores de organizações e comissões, e o administrador também visualiza os relatórios globais e o de usuários, podendo promover ou rebaixar outros usuários a partir da listagem.
 
-Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Relat%C3%B3rios-do-sistema).
+Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Relat%C3%B3rios).
 
 # Reinicialização de subsistemas
 
 O administrador inicia, para ou reinicia os subsistemas pelo painel de gestão ou pelo app mobile, sem acessar o servidor.
 
-Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Reinicializa%C3%A7%C3%A3o-de-subsistemas).
+Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Gest%C3%A3o-do-sistema).
 
 # Setup inicial e inicialização do sistema
 
 O administrador do servidor prepara e inicia todos os subsistemas de uma só vez com o script de setup.
 
-Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Setup-inicial-e-inicializa%C3%A7%C3%A3o-do-sistema).
+Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Gest%C3%A3o-do-sistema).
 
 # Reset do sistema
 
 O administrador do servidor encerra os subsistemas e, se desejado, apaga os dados do sistema, podendo fazer backup dos volumes antes.
 
-Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Reset-do-sistema).
+Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Gest%C3%A3o-do-sistema).
 
 # Participação em reuniões da comissão
 O sistema permite que o presidente convide os membros da comissão para participar de reuniões, possibilitando que os convidados aceitem ou recusem os convites. Além disso, os integrantes e o presidente podem registrar sua entrada e saída das reuniões, permitindo o controle e o acompanhamento da participação dos membros.
@@ -75,12 +75,12 @@ Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste 
 
 # Votações
 Quem pode gerir a reunião cria ou encerra uma votação aberta, com título e de duas a seis opções. O usuário registra seu voto.
-Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Criar-vota%C3%A7%C3%A3o).
+Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Vota%C3%A7%C3%B5es).
 
 # Consultar histórico de reuniões
 
 O usuário vê as reuniões em que sua presença foi registrada, da mais recente para a mais antiga.
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Vota%C3%A7%C3%B5es).
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Hist%C3%B3rico-de-reuni%C3%B5es).
 
 # Registrar entrada na reunião
 
@@ -116,10 +116,6 @@ Este índice reúne os diagramas de sequência publicados pelos integrantes da e
 
 ## Sequências de monitoramento e gestão
 
-Os diagramas abaixo estão publicados dentro das páginas de requisitos. Os links direcionam para a seção de sequência de cada documento; a indicação de revisão existente nessas páginas permanece preservada.
-
-- [Status do sistema e dos subsistemas](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF35#diagrama-de-sequência)
-- [Relatórios de usuários, organizações e comissões](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF36#diagrama-de-sequência)
-- [Reinicialização de subsistemas](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF37#diagrama-de-sequência)
-- [Setup inicial e inicialização do sistema](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF38#diagrama-de-sequência)
-- [Reset do sistema](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF39#diagrama-de-sequência)
+- [DS - Status do sistema](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DS-%E2%80%90-Status-do-sistema)
+- [DS - Relatórios](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DS-%E2%80%90-Relat%C3%B3rios)
+- [DS - Gestão do sistema](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DS-%E2%80%90-Gest%C3%A3o-do-sistema)

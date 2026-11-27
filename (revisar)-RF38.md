@@ -1,3 +1,10 @@
+> **Consolidação concluída em 27/11/2026. Documento histórico.**
+> Referência vigente: [RF67](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF67). Este endereço foi mantido para preservar links. O rótulo no nome não é mais pendência.
+> O texto abaixo é uma versão anterior e não é a especificação atual.
+
+<details>
+<summary>Consultar texto histórico - não vigente</summary>
+
 # Setup inicial e inicialização do sistema
 
 ## Descrição 
@@ -99,3 +106,6 @@ sequenceDiagram
 ```
 
 
+
+
+</details>

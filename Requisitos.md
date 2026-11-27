@@ -139,18 +139,6 @@ Este requisito é realizado quando um membro de uma organização aprovada cria,
 ## Gestão de equipa e papéis na comissão
 Este requisito é realizado quando o administrador ou o facilitador inclui ou remove participantes, com os papéis de administrador, facilitador, secretário e membro. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Comiss%C3%B5es)
 
-## Relatórios de usuários, organizações e comissões
-Este requisito é realizado quando a pessoa consulta indicadores. O administrador vê os relatórios globais e o de usuários. A pessoa comum vê as organizações e comissões das quais participa. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF36)
-
-## Reinicialização de subsistemas
-Este requisito é realizado quando o administrador inicia, para ou reinicia um subsistema pelo painel ou pelo aplicativo. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF37)
-
-## Setup inicial e inicialização do sistema
-Este requisito é realizado quando o administrador do servidor prepara e sobe os subsistemas de uma vez. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF38)
-
-## Reset do sistema
-Este requisito é realizado quando o administrador do servidor encerra os subsistemas e, se quiser, apaga os dados. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF39)
-
 ## Ata de reunião
 Registro histórico da documentação da ata, consolidado no DCU - Ata. As regras vigentes estão nos RF44 a RF47; o RF40 de origem é preservado para rastreabilidade. [Consultar DCU - Ata consolidado](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Ata)
 
@@ -232,6 +220,30 @@ Registrar uma saída esquecida por outro participante. [Ver detalhes](https://gi
 
 Gerar o PDF do manual do usuário, com o texto e as capturas de tela, para salvar, compartilhar ou imprimir. O arquivo permite, por exemplo, que a pessoa o envie a uma IA e pergunte como realizar um processo específico. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF62).
 
+## RF63 - Consultar o relatório de organizações
+
+Ver os indicadores de organizações. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF63).
+
+## RF64 - Consultar o relatório de comissões
+
+Ver os indicadores de comissões. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF64).
+
+## RF65 - Consultar o relatório de usuários
+
+Ver os indicadores das contas, só para o administrador. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF65).
+
+## RF66 - Iniciar, parar ou reiniciar um subsistema
+
+Controlar um subsistema pelo painel ou aplicativo. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF66).
+
+## RF67 - Preparar e iniciar o sistema
+
+Setup inicial pelo script do servidor. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF67).
+
+## RF68 - Resetar o sistema
+
+Encerrar os subsistemas e, se desejado, apagar os dados. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF68).
+
 ---
 
 # Requisitos Não Funcionais
@@ -268,19 +280,19 @@ RNF17 a RNF29. A consulta usa a sessão e o registro confere a chave interna. A 
 RNF58 a RNF60: controle de acesso, unicidade e continuidade da administração. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Comiss%C3%B5es)
 
 ## Relatórios
-O administrador vê o relatório global. A pessoa comum vê só as organizações e comissões das quais participa. O relatório de usuários fica restrito ao administrador e é calculado na hora. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF36)
+O administrador vê o relatório global. A pessoa comum vê só as organizações e comissões das quais participa. O relatório de usuários fica restrito ao administrador e é calculado na hora. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Relat%C3%B3rios)
 
 ## Reinicialização de subsistemas
-Só nomes conhecidos viram comando. Iniciar, parar e reiniciar exigem administrador. A API de gestão responde antes de reiniciar a si mesma. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF37)
+Só nomes conhecidos viram comando. Iniciar, parar e reiniciar exigem administrador. A API de gestão responde antes de reiniciar a si mesma. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Gest%C3%A3o-do-sistema)
 
 ## Setup e reset
-O setup pode rodar de novo sem duplicar containers nem apagar segredo válido. O reset completo não tem botão: exige o servidor e a remoção explícita dos volumes. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF38)
+O setup pode rodar de novo sem duplicar containers nem apagar segredo válido. O reset completo não tem botão: exige o servidor e a remoção explícita dos volumes. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Gest%C3%A3o-do-sistema)
 
 ## Ata de reunião
 RNF55 a RNF57: sanitização, consistência de versão e integridade após finalização. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNFS-%E2%80%90-Ata)
 
 ## Compatibilidade com o Expo SDK 58
-Os pacotes seguem o SDK 58, o TypeScript e o ESLint passam, os testes do aplicativo continuam, o app abre no Android e no iOS, e o Node atende ao `engines` do React Native. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28unificar%29-RNF50)
+Os pacotes seguem o SDK 58, o TypeScript e o ESLint passam, os testes do aplicativo continuam, o app abre no Android e no iOS, e o Node atende ao `engines` do React Native. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNFS-%E2%80%90-Migra%C3%A7%C3%A3o-Expo-58)
 
 ## Ata - entrega final
 

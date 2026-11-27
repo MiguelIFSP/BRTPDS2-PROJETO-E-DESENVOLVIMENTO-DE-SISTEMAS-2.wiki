@@ -71,7 +71,7 @@ Fontes: sistema/api/src/routes/reuniaoRoutes.ts; sistema/api/src/services/reunia
 - **Relações UML:** associação com Membro da comissão.
 - **Rastreabilidade:** `reuniaoService.create`;
 
-# UC30 - Editar reunião
+# UC31 - Editar reunião
 
 - **Objetivo:** alterar título, pauta, descrição, local, data e horários de uma reunião que ainda não terminou.
 - **Atores:** Dono da reunião e Administrador. O Administrador da comissão também, na API.
@@ -106,7 +106,7 @@ Fontes: sistema/api/src/routes/reuniaoRoutes.ts; sistema/api/src/services/reunia
 - **Relações UML:** associação com Dono, Administrador e Administrador da comissão.
 - **Rastreabilidade:** `reuniaoService.delete`;
 
-# UC32 - Convidar participantes
+# UC33 - Convidar participantes
 
 - **Objetivo:** enviar convite a membros da comissão que ainda não foram convidados.
 - **Atores:** Dono da reunião, Administrador e Administrador da comissão.

@@ -1,3 +1,10 @@
+> **Consolidação concluída em 27/11/2026. Documento histórico.**
+> Referência vigente: [RNFS - Migração Expo 58](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNFS-%E2%80%90-Migra%C3%A7%C3%A3o-Expo-58). Este endereço foi mantido para preservar links. O rótulo no nome não é mais pendência.
+> O texto abaixo é uma versão anterior e não é a especificação atual.
+
+<details>
+<summary>Consultar texto histórico - não vigente</summary>
+
 # RNF53 — Execução em Android e iOS
 
 ```text
@@ -15,3 +22,6 @@ Resultado: Aprovado no Android (CT-RNF53-01 a CT-RNF53-05) e no painel web (CT-R
 O slide do Incremento 3 diz que o aplicativo será executado em um dispositivo Android e um iOS. O **Android** foi testado e aprovado (2026-11-13), e o **painel web foi testado e validado** (2026-11-07, antes da atualização de patches do `ee65540`).
 
 **Limitação:** não tivemos acesso a um dispositivo iOS para realizar o teste. Por isso os casos CT-RNF53-01 a CT-RNF53-05 não foram executados no iOS, e o comportamento do app nesse sistema não foi verificado.
+
+
+</details>

@@ -54,11 +54,11 @@ Evidência: A documentação geral descreve uma lista fixa de subsistemas. Imple
 RNF21 — Autorização por papel
 Categoria: Produto (segurança)
 Escopo: API de Gestão; start, stop e restart
-Exigência: As operações de controle exigem JWT válido e role ADMIN.
+Exigência: As operações de controle exigem sessão válida e papel ADMIN, lido do perfil atual na API de Dados.
 Métrica/critério de aceitação: Usuário autenticado sem papel ADMIN recebe HTTP 403; tokens inválidos não autorizam operações.
-Método de verificação: Testar operações com administrador, usuário comum e token inválido. Verificar também o comportamento após rebaixamento de administrador. Sem teste executado nesta revisão.
-Versões/configuração: JWT com validade de 7 dias, conforme documentação.
-Evidência: A documentação informa que a API de Gestão lê o papel do token. Limitação: um administrador rebaixado pode conservar acesso até a expiração do token. Implementação não conferida nesta revisão.
+Método de verificação: Testar operações com administrador, usuário comum e token inválido. Verificar que o rebaixamento vale em até 30 segundos. Sem teste executado nesta revisão.
+Versões/configuração: Sessão do Better Auth; cache do perfil de até 30 segundos.
+Evidência: authMiddleware.ts e sessaoService.ts da API de Gestão (CACHE_PERFIL_MS = 30000), conferidos por leitura em 2026-11-27.
 ```
 # RNF22 — Resposta antes de interromper a API de Gestão
 ```text
@@ -76,10 +76,10 @@ Evidência: A documentação geral descreve o envio antecipado da resposta. Impl
 RNF23 — Ausência de banco de dados próprio
 Categoria: Organizacional (arquitetura)
 Escopo: API de Gestão; autenticação e consulta de status
-Exigência: A API de Gestão não deve manter banco de dados persistente próprio. A autenticação utiliza JWT compartilhado e a consulta de status é delegada à API de Monitoramento.
+Exigência: A API de Gestão não deve manter banco de dados persistente próprio. A sessão é validada na API de Dados e a consulta de status é delegada à API de Monitoramento.
 Métrica/critério de aceitação: Zero tabelas ou schemas exclusivos da API de Gestão; nenhuma dependência de um banco próprio para sua inicialização.
 Método de verificação: Inspecionar dependências, configuração e infraestrutura; verificar a ausência de banco exclusivo. Sem teste executado nesta revisão.
-Versões/configuração: JWT compartilhado com a Data API; API de Monitoramento.
+Versões/configuração: Sessão validada em GET /api/usuarios/me; API de Monitoramento.
 Evidência: A documentação geral descreve a API de Gestão como serviço sem persistência própria. Implementação não conferida nesta revisão.
 ```
 # RNF24 — Portabilidade do acesso ao Docker
@@ -119,11 +119,11 @@ Evidência: A documentação geral identifica start-all.ps1 como script de setup
 ```text
 RNF27 — Consistência dos segredos compartilhados
 Categoria: Produto (segurança)
-Escopo: Configuração dos serviços; autenticação JWT e comunicação interna
-Exigência: Cada segredo compartilhado deve ser gerado aleatoriamente e manter o mesmo valor entre os serviços que dependem dele. JWT_SECRET e a chave interna devem ser tratados como segredos distintos.
+Escopo: Configuração dos serviços; sessões e comunicação interna
+Exigência: Cada segredo compartilhado deve ser gerado aleatoriamente e manter o mesmo valor entre os serviços que dependem dele. INTERNAL_API_KEY e BETTER_AUTH_SECRET são segredos distintos.
 Métrica/critério de aceitação: Cada segredo deve ser gerado a partir de 32 bytes aleatórios; todas as cópias do mesmo segredo devem coincidir, sem exposição dos valores na verificação.
 Método de verificação: Inspecionar a geração dos segredos e comparar suas configurações de forma segura em ambiente de teste. Sem teste executado nesta revisão.
-Versões/configuração: JWT_SECRET; INTERNAL_API_KEY; arquivos .env; geração de 32 bytes.
+Versões/configuração: BETTER_AUTH_SECRET; INTERNAL_API_KEY; arquivos .env; geração de 32 bytes.
 Evidência: A documentação geral descreve geração aleatória e replicação dos segredos. Implementação não conferida nesta revisão.
 ```
 # RNF28 — Restrição de reset destrutivo
