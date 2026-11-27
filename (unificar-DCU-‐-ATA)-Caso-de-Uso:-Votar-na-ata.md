@@ -1,3 +1,9 @@
+> Entrega final (AF) · Ata, comissões e presença · Versão 1.0 · 27/11/2026.
+> Código auditado: `feature/refatoracao-ultima-entrega`, commit <code>614734c</code>. Responsável pela revisão acadêmica: [responsável a informar].
+> Estado: implementado, salvo ressalvas expressas. Verificação documental por leitura do código; não equivale à aprovação do professor.
+
+> Página de origem preservada. Consulte [DCU - Ata](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Ata) e seus RFs para as regras e os diagramas da versão atual.
+
 # UC19 — Votar na ata
 
 - **Estado/objetivo:** Implementado; registrar/trocar concordância individual na versão salva.

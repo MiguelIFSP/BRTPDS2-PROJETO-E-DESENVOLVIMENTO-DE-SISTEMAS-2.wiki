@@ -1,3 +1,9 @@
+> Entrega final (AF) · Ata, comissões e presença · Versão 1.0 · 27/11/2026.
+> Código auditado: `feature/refatoracao-ultima-entrega`, commit <code>614734c</code>. Responsável pela revisão acadêmica: [responsável a informar].
+> Estado: implementado, salvo ressalvas expressas. Verificação documental por leitura do código; não equivale à aprovação do professor.
+
+> Documentação atual desta entrega: [Ata, Comissões e Presença](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Entrega-final-%E2%80%90-Ata-Comiss%C3%B5es-e-Presen%C3%A7a). As páginas históricas abaixo permanecem disponíveis para rastreabilidade.
+
 Os casos de uso descrevem o comportamento básico do sistema.
 
 # Cadastro de usuário
@@ -15,7 +21,7 @@ Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste 
 
 O Módulo de Comissões que permite a estruturação de grupos de trabalho dentro do BetterMeet.
 
-Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-uso:-comissao).
+Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Comiss%C3%B5es).
 
 # Status do sistema e dos subsistemas
 
@@ -54,7 +60,7 @@ Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste 
 # Atas
 
 O administrador ou o secretário da comissão redige, consultar, edita ou exporta a ata da reunião, com formatação textual, parágrafos e tabelas, e a salva, disponibilizando-a para votação.
-Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](LINK).
+Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Ata).
 
 # Votações
 Quem pode gerir a reunião cria ou encerra uma votação aberta, com título e de duas a seis opções. O usuário registra seu voto.
@@ -69,14 +75,20 @@ Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.c
 
 O membro da comissão registra sua presença na reunião, gravando o horário de entrada.
 
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Registrar-entrada-na-reuni%C3%A3o).
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Presen%C3%A7a#uc49---registrar-entrada).
 
 # Registrar saída da reunião
 
 O membro da comissão fecha sua presença, gravando o horário de saída sem perder a entrada.
 
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Registrar-sa%C3%ADda-da-reuni%C3%A3o).
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Presen%C3%A7a#uc50---registrar-saída).
 
 # Manual
 O usuário encontra e obtém o manual de utilização do Better Meet em PDF, pelo aviso de primeiro acesso ou pela seção Ajuda.
 Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Manual-do-usu%C3%A1rio).
+
+# Diagramas de sequência - entrega final
+
+- [DS ‐ Ata](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DS-%E2%80%90-Ata)
+- [DS ‐ Comissões](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DS-%E2%80%90-Comiss%C3%B5es)
+- [DS ‐ Presença](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DS-%E2%80%90-Presen%C3%A7a)

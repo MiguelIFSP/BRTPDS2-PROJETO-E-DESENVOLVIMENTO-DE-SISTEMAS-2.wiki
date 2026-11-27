@@ -1,3 +1,11 @@
+> Entrega final (AF) · Ata, comissões e presença · Versão 1.0 · 27/11/2026.
+> Código auditado: `feature/refatoracao-ultima-entrega`, commit <code>614734c</code>. Responsável pela revisão acadêmica: [responsável a informar].
+> Estado: implementado, salvo ressalvas expressas. Verificação documental por leitura do código; não equivale à aprovação do professor.
+
+## Atualização: ata, comissões e presença
+
+[Consultar o recorte atualizado, diagramas e dicionários da entrega final](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Dados-%E2%80%90-Ata-Comiss%C3%B5es-e-Presen%C3%A7a). O conteúdo anterior permanece abaixo; para estes três módulos, utilizar o recorte auditado no commit 614734c.
+
 # Dicionário de Dados
 
 Diagramas de classes, diagramas relacionais e dicionários de dados, organizados por requisito. O modelo principal da Data API (usuários, organizações, comissões) está no [Diagrama de Classes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Diagrama-de-Classes).

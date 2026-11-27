@@ -1,3 +1,9 @@
+> Entrega final (AF) · Ata, comissões e presença · Versão 1.0 · 27/11/2026.
+> Código auditado: `feature/refatoracao-ultima-entrega`, commit <code>614734c</code>. Responsável pela revisão acadêmica: [responsável a informar].
+> Estado: implementado, salvo ressalvas expressas. Verificação documental por leitura do código; não equivale à aprovação do professor.
+
+> Documentação atual desta entrega: [Ata, Comissões e Presença](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Entrega-final-%E2%80%90-Ata-Comiss%C3%B5es-e-Presen%C3%A7a). As páginas históricas abaixo permanecem disponíveis para rastreabilidade.
+
 # Requisitos Funcionais
 Descrevem funcionalidades do sistema.
 
@@ -101,10 +107,10 @@ Este requisito é realizado quando quem gere a reunião convida membros da comis
 Este requisito é realizado quando a pessoa aceita ou recusa o próprio convite pendente. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF34)
 
 ## RF35 - Registrar a própria entrada
-Este requisito é realizado quando o membro da comissão registra a própria entrada com o código de presença e a confirmação do aparelho. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF35)
+Este requisito é realizado quando o membro da comissão registra a própria entrada com o código de presença e a confirmação do aparelho. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF58)
 
 ## RF36 - Registrar a própria saída
-Este requisito é realizado quando o membro da comissão registra a própria saída, depois da entrada, com o mesmo código. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF36)
+Este requisito é realizado quando o membro da comissão registra a própria saída, depois da entrada, com o mesmo código. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF59)
 
 ## RF37 - Acessar o manual
 Este requisito é realizado quando a pessoa abre o manual dentro do aplicativo, pela aba Mais ou pela apresentação do primeiro login neste aparelho. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF37)
@@ -128,10 +134,10 @@ Este requisito é realizado quando um sistema informa o próprio status com a ch
 Este requisito é realizado quando o administrador, o painel ou o script pede a checagem de um subsistema na hora. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF43)
 
 ## Cadastro e gestão de comissões
-Este requisito é realizado quando um membro de uma organização aprovada cria, consulta ou exclui uma comissão. O criador entra como administrador. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-Caso-de-uso:-comissao)
+Este requisito é realizado quando um membro de uma organização aprovada cria, consulta ou exclui uma comissão. O criador entra como administrador. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Comiss%C3%B5es)
 
 ## Gestão de equipa e papéis na comissão
-Este requisito é realizado quando o administrador ou o facilitador inclui ou remove participantes, com os papéis de administrador, facilitador, secretário e membro. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-Caso-de-uso:-comissao)
+Este requisito é realizado quando o administrador ou o facilitador inclui ou remove participantes, com os papéis de administrador, facilitador, secretário e membro. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Comiss%C3%B5es)
 
 ## Relatórios de usuários, organizações e comissões
 Este requisito é realizado quando a pessoa consulta indicadores. O administrador vê os relatórios globais e o de usuários. A pessoa comum vê as organizações e comissões das quais participa. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF36)
@@ -147,6 +153,80 @@ Este requisito é realizado quando o administrador do servidor encerra os subsis
 
 ## Ata de reunião
 Este requisito é realizado quando um integrante que registrou entrada redige, consulta, vota ou exporta a ata. Não é a votação de opções da reunião. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF40)
+
+---
+
+## RF44 - Consultar ata
+
+Consultar o texto salvo, permissões, versão, voto próprio e contagens da ata. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF44).
+
+## RF45 - Redigir ata
+
+Salvar o texto da ata e disponibilizar a versão aos participantes elegíveis. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF45).
+
+## RF46 - Votar na ata
+
+Registrar aprovação ou reprovação individual da versão salva. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF46).
+
+## RF47 - Exportar ata
+
+Exportar o PDF da versão aprovada e registrar sua finalização. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF47).
+
+## RF48 - Criar comissão
+
+Criar uma comissão vinculada à organização. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF48).
+
+## RF49 - Consultar comissões da organização
+
+Listar as comissões visíveis na organização. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF49).
+
+## RF50 - Consultar comissão
+
+Consultar identificação, organização e equipe da comissão. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF50).
+
+## RF51 - Editar comissão
+
+Alterar nome e descrição da comissão. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF51).
+
+## RF52 - Excluir comissão
+
+Excluir a comissão após confirmação explícita. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF52).
+
+## RF53 - Adicionar membro à comissão
+
+Vincular um integrante da organização à equipe da comissão. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF53).
+
+## RF54 - Alterar papel de membro
+
+Modificar o papel de um integrante da comissão. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF54).
+
+## RF55 - Remover membro da comissão
+
+Desvincular uma pessoa da equipe da comissão. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF55).
+
+## RF56 - Consultar código de presença
+
+Exibir o código de presença somente ao Administrador da comissão. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF56).
+
+## RF57 - Renovar código de presença
+
+Gerar ou substituir o código da reunião. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF57).
+
+## RF58 - Registrar entrada
+
+Registrar a própria entrada com código e confirmação local. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF58).
+
+## RF59 - Registrar saída
+
+Registrar a própria saída sem perder o horário da entrada. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF59).
+
+## RF60 - Registrar entrada por participante
+
+Registrar uma entrada esquecida por outro participante. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF60).
+
+## RF61 - Registrar saída por participante
+
+Registrar uma saída esquecida por outro participante. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF61).
 
 ---
 
@@ -181,7 +261,7 @@ RNF15 a RNF16. A reunião nasce numa comissão cuja organização foi aceita, e 
 RNF17 a RNF29. A consulta usa a sessão e o registro confere a chave interna. A checagem espera no máximo 5 segundos e não mascara erro recente do aplicativo. O dia do relatório é o de Brasília. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNFS-%E2%80%90-Status-do-sistema)
 
 ## Comissões
-As rotas de criação, listagem, exclusão e gestão de membros exigem o token no cabeçalho `Authorization`. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-Caso-de-uso:-comissao)
+RNF58 a RNF60: controle de acesso, unicidade e continuidade da administração. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Comiss%C3%B5es)
 
 ## Relatórios
 O administrador vê o relatório global. A pessoa comum vê só as organizações e comissões das quais participa. O relatório de usuários fica restrito ao administrador e é calculado na hora. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF36)
@@ -193,7 +273,19 @@ Só nomes conhecidos viram comando. Iniciar, parar e reiniciar exigem administra
 O setup pode rodar de novo sem duplicar containers nem apagar segredo válido. O reset completo não tem botão: exige o servidor e a remoção explícita dos volumes. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28revisar%29-RF38)
 
 ## Ata de reunião
-O HTML da ata fica limitado às tags permitidas. Texto, versão e votos são gravados na mesma transação. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF40)
+RNF55 a RNF57: sanitização, consistência de versão e integridade após finalização. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNFS-%E2%80%90-Ata)
 
 ## Compatibilidade com o Expo SDK 58
 Os pacotes seguem o SDK 58, o TypeScript e o ESLint passam, os testes do aplicativo continuam, o app abre no Android e no iOS, e o Node atende ao `engines` do React Native. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/%28unificar%29-RNF50)
+
+## Ata - entrega final
+
+RNF55 a RNF57. [RNFS ‐ Ata](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNFS-%E2%80%90-Ata).
+
+## Comissões - entrega final
+
+RNF58 a RNF60. [RNFS ‐ Comissões](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNFS-%E2%80%90-Comiss%C3%B5es).
+
+## Presença - entrega final
+
+RNF61 a RNF63. [RNFS ‐ Presença](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RNFS-%E2%80%90-Presen%C3%A7a).
