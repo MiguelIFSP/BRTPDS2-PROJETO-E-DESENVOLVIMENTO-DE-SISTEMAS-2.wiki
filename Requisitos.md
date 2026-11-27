@@ -107,10 +107,10 @@ Este requisito é realizado quando quem gere a reunião convida membros da comis
 Este requisito é realizado quando a pessoa aceita ou recusa o próprio convite pendente. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF34)
 
 ## RF35 - Registrar a própria entrada
-Este requisito é realizado quando o membro da comissão registra a própria entrada com o código de presença e a confirmação do aparelho. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF58)
+Este requisito é realizado quando o membro da comissão registra a própria entrada com o código de presença e a confirmação do aparelho. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF35)
 
 ## RF36 - Registrar a própria saída
-Este requisito é realizado quando o membro da comissão registra a própria saída, depois da entrada, com o mesmo código. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF59)
+Este requisito é realizado quando o membro da comissão registra a própria saída, depois da entrada, com o mesmo código. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF36)
 
 ## RF37 - Acessar o manual
 Este requisito é realizado quando a pessoa abre o manual dentro do aplicativo, pela aba Mais ou pela apresentação do primeiro login neste aparelho. [(ver mais detalhes)](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF37)
