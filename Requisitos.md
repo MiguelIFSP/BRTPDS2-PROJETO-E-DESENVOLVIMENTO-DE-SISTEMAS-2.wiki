@@ -244,6 +244,10 @@ Setup inicial pelo script do servidor. [Ver detalhes](https://github.com/MiguelI
 
 Encerrar os subsistemas e, se desejado, apagar os dados. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF68).
 
+## RF69 - Gerenciar ata de reunião
+
+Gerenciar o texto salvo, permissões, versão, voto próprio e contagens da ata. [Ver detalhes](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF69).
+
 ---
 
 # Requisitos Não Funcionais
