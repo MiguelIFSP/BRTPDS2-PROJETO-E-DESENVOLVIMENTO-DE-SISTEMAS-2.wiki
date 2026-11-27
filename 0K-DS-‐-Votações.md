@@ -1,5 +1,5 @@
 ```text
-Incremento: 1
+Incremento: 3
 Escopo: Votação da reunião
 Responsável(eis): Cauê Watanabe de Campos
 ```
