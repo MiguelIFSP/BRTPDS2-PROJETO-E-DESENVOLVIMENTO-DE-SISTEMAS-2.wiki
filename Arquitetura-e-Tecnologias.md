@@ -199,6 +199,58 @@ O servidor deve possuir espaço suficiente para:
 
 ---
 
+## Licenciamento das Tecnologias
+
+O BetterMeet utiliza prioritariamente tecnologias de código
+aberto (Open Source), permitindo sua implantação sem custos
+obrigatórios de licenciamento das ferramentas utilizadas,
+respeitando as condições de cada licença.
+
+| Tecnologia | Licença |
+|---|---|
+| Linux (Kernel) | GPL-2.0 |
+| Docker Engine | Apache 2.0 |
+| Docker Compose | Apache 2.0 |
+| React Native | MIT |
+| React Native Web | MIT |
+| Zustand | MIT |
+| Node.js | MIT |
+| Express | MIT |
+| TypeScript | Apache 2.0 |
+| MySQL Community Edition | GPL-2.0 |
+| Prisma ORM | Apache 2.0 |
+| Better Auth | MIT |
+| Yup | MIT |
+| Expo | MIT |
+| Expo Router | MIT |
+| OpenJDK | GPL-2.0 com Classpath Exception |
+| UFW | GPL-3.0 |
+
+### Condições de Licenciamento
+
+- **MIT:** permite utilização, modificação e distribuição,
+  mantendo os avisos de direitos autorais e de licença.
+
+- **Apache 2.0:** permite utilização, modificação e
+  distribuição, respeitando os avisos legais, as condições
+  da licença e a identificação das alterações realizadas.
+
+- **GPL:** permite utilização, modificação e distribuição,
+  exigindo o cumprimento das obrigações de disponibilização
+  do código-fonte aplicáveis à redistribuição.
+
+### Custos de Licenciamento
+
+A arquitetura proposta prioriza componentes gratuitos e de
+código aberto. A implantação em servidor próprio, utilizando
+Linux, Docker Engine e MySQL Community Edition, não exige
+a contratação obrigatória de licenças comerciais.
+
+Serviços comerciais opcionais e ferramentas como Docker
+Desktop possuem condições de licenciamento específicas.
+
+---
+
 ## Benefícios da Arquitetura
 
 A arquitetura proposta oferece os seguintes benefícios:
