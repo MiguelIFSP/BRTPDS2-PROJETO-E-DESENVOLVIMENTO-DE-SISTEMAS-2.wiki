@@ -1,7 +1,7 @@
 ```text
 Incremento: 1
 Escopo: RF04 a RF07
-Responsável(eis): Cauê Watanabe de Campos
+Responsável(eis): Miguel Augusto Baptista
 Fontes: sistema/better-meet/src/app/(tabs)/mais/perfil.tsx; sistema/better-meet/src/app/(tabs)/mais/index.tsx; sistema/better-meet/src/app/recuperar-senha.tsx; sistema/better-meet/src/app/redefinir-senha.tsx; sistema/better-meet/src/services/usuarioService.ts; sistema/better-meet/src/services/authService.ts; sistema/api/src/lib/auth.ts
 ```
 
