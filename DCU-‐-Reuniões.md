@@ -5,8 +5,6 @@ Responsável(eis): Cauê Watanabe de Campos
 Fontes: sistema/api/src/routes/reuniaoRoutes.ts; sistema/api/src/services/reuniaoService.ts; sistema/api/src/services/permissaoReuniaoService.ts; sistema/better-meet/src/app/(tabs)/(reunioes)/index.tsx; sistema/better-meet/src/app/(tabs)/(reunioes)/reuniao/[id].tsx
 ```
 
-Este bloco é a reunião em si: a pessoa vê as que criou ou aceitou, abre uma, cria, edita e exclui. Quem pode gerir convida membros da comissão. O convidado aceita ou recusa. Não é a ata, a votação, a lista de presença nem o histórico.
-
 # Atores
 
 | Ator | Tipo | Generalização | Responsabilidade | Evidência |
