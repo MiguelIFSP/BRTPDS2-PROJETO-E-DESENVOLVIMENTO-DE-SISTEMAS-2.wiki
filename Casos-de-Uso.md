@@ -84,7 +84,7 @@ O membro da comissão fecha sua presença, gravando o horário de saída sem per
 Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Presen%C3%A7a#uc50---registrar-saída).
 
 # Manual
-O usuário encontra e obtém o manual de utilização do Better Meet em PDF, pelo aviso de primeiro acesso ou pela seção Ajuda.
+O usuário lê o manual dentro do aplicativo, pelo aviso de primeiro acesso ou pela seção Ajuda, e pode exportá-lo em PDF (UC53).
 Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/DCU-%E2%80%90-Manual-do-usu%C3%A1rio).
 
 # Diagramas de sequência - entrega final

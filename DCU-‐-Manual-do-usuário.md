@@ -34,3 +34,25 @@ Este bloco é o manual lido dentro do aplicativo. A pessoa abre os capítulos pe
 - **Pós-condições (deste caso):** nenhuma gravação no banco. A apresentação não volta nesta instalação para essa conta.
 - **Relações UML:** associação com Usuário. Administrador alcança o caso pela generalização.
 - **Rastreabilidade:** `ManualScreen` e `PrimeiroAcessoDialog`;
+
+---
+
+```text
+Incremento: Entrega final
+Escopo: RF62 (UC53)
+Responsável(eis): Bruno Soares Machado
+Fontes: sistema/better-meet/src/app/manual.tsx; sistema/better-meet/src/utils/manualPdf.ts; sistema/better-meet/src/utils/manualPdf.web.ts; sistema/better-meet/src/utils/manualPdfHtml.ts; sistema/better-meet/src/content/manual/manualUsuario.ts
+```
+
+## Diagrama do UC53
+
+O diagrama mostra os atores que exportam o manual. A tela não diferencia os papéis da plataforma, e não há relações `include`, `extend` ou generalização.
+
+![Diagrama de casos de uso — Exportar manual em PDF](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Exportar-Manual-PDF.svg)
+
+# UC53 - Exportar manual em PDF
+
+- **Objetivo:** obter o manual do usuário em um arquivo PDF, com o texto e as capturas de tela.
+- **Atores:** Administrador e Usuário comum.
+- **RF relacionado:** [RF62](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/RF62). RNF64.
+- **Justificativa:** A pessoa usuária pode enviar o manual em PDF a uma Inteligência Artificial (IA) e perguntar como realizar um processo específico, sem precisar percorrer todo o manual manualmente. O envio é feito pela própria pessoa, fora do Better Meet; o aplicativo não envia o manual a nenhum serviço de IA. As respostas dependem da ferramenta escolhida e podem conter erros; em caso de divergência, vale o manual do aplicativo.
