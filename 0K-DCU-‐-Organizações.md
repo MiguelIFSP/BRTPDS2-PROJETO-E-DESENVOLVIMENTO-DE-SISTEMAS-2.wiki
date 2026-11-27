@@ -18,7 +18,7 @@ Fontes: sistema/api/src/routes/organizacaoRoutes.ts; sistema/api/src/services/or
 
 ## Diagrama
 
-![Casos de uso da organização](Diagramas/DCU-Organizacao.svg)
+<img width="345" height="758" alt="image" src="https://github.com/user-attachments/assets/b2cd1bea-6fbe-48f2-bbfe-e193403972a4" />
 
 # UC8 - Solicitar criação de organização
 
