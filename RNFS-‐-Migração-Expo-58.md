@@ -3,7 +3,7 @@ Incremento: 3
 Escopo: RNF50 a RNF54
 Versão: 1.1
 Branch: main
-Commit: 185575e (a atualização para o Expo 58.1.0 está na árvore de trabalho, sem commit)
+Commit: dd14034 (atualização para o Expo 58.1.0; as verificações rodaram sobre esses package.json e package-lock.json antes do commit)
 Data de revisão: 2026-11-27
 Responsável(eis): Bruno Soares Machado
 Estado: Parcial (verificações automáticas executadas em 2026-11-27, com o lint do better-meet reprovado; testes manuais não repetidos após a atualização)
@@ -56,7 +56,7 @@ Categoria: Compatibilidade
 Exigência: todos os pacotes do SDK do Expo declarados no package.json de cada app devem estar na versão exata que o SDK 58 exige, e a versão do framework (expo, react-native, react, expo-router) deve ser a do SDK 58
 Métrica/critério de aceitação: expo-doctor com 20 de 20 checagens aprovadas, sem "Patch version mismatches", em cada um dos dois apps
 Método de verificação: npx expo-doctor em cada app; leitura do package.json e do package.json de cada pacote em node_modules
-Versões/configuração: ver tabela abaixo (package.json e node_modules de 2026-11-27, branch main, sobre o commit 185575e, com a atualização sem commit). app.json: web.output = "static" nos dois apps
+Versões/configuração: ver tabela abaixo (package.json e node_modules de 2026-11-27, branch main, arquivos registrados no commit dd14034). app.json: web.output = "static" nos dois apps
 Evidência: expo-doctor de 2026-11-27, depois da atualização: "20/20 checks passed. No issues detected!" nos dois apps; npx expo install --check: "Dependencies are up to date". Antes da atualização, no mesmo dia: 19 de 20 nos dois apps, por versões abaixo das esperadas
 Resultado: Aprovado em 2026-11-27, com o expo 58.1.0
 ```
