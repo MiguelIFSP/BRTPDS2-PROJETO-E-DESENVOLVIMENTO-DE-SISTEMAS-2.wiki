@@ -5,7 +5,7 @@ Responsável(eis): Bruno Soares Machado
 Fontes: sistema/monitoring-better-meet/src/middlewares/authMiddleware.ts; sistema/monitoring-better-meet/src/middlewares/apiKeyMiddleware.ts; sistema/monitoring-better-meet/src/jobs/healthCheckJob.ts; sistema/monitoring-better-meet/src/utils/timeZone.ts; sistema/monitoring-better-meet/src/app.ts; documentação geral de requisitos não funcionais (gerenciamento e infraestrutura).
 ```
 
-RNF17 — Consulta com sessão e registro com a chave conferida
+# RNF17 — Consulta com sessão e registro com a chave conferida
 ```text
 RNF17 — Consulta com sessão e registro com a chave conferida
 Categoria: Externo (legal — privacidade e segurança)
@@ -16,7 +16,7 @@ Método de verificação: inspeção de requireAuth, requireApiKey, requireAuthO
 Versões/configuração: express 5.2.1; a chave é INTERNAL_API_KEY
 Evidência: safeCompare usa sha256 e timingSafeEqual; authenticate lê o perfil em GET /api/usuarios/me
 ```
-RNF18 — Checagem em 5 segundos, sem mascarar erro recente do aplicativo
+# RNF18 — Checagem em 5 segundos, sem mascarar erro recente do aplicativo
 ```text
 RNF18 — Checagem em 5 segundos, sem mascarar erro recente do aplicativo
 Categoria: Produto (confiabilidade)
@@ -27,7 +27,7 @@ Método de verificação: inspeção de healthCheckJob.ts. Sem teste executado n
 Versões/configuração: node-cron; o agendamento é 0 */3 * * *, no relógio do processo
 Evidência: HEALTH_CHECK_TIMEOUT_MS = 5000; CHECK_INTERVAL_MS = 6 horas; recordDown grava texto fixo e manda o erro bruto só para o log
 ```
-RNF19 — O dia do status é o de Brasília
+# RNF19 — O dia do status é o de Brasília
 ```text
 RNF19 — O dia do status é o de Brasília
 Categoria: Produto (usabilidade)
@@ -38,7 +38,7 @@ Método de verificação: inspeção de timeZone.ts e statusCheckService. Sem te
 Versões/configuração: APP_TIME_ZONE = America/Sao_Paulo
 Evidência: localDateKey e startOfLocalDay formatam com timeZone America/Sao_Paulo
 ```
-RNF20 — Lista de subsistemas autorizados
+# RNF20 — Lista de subsistemas autorizados
 ```text
 RNF20 — Lista de subsistemas autorizados
 Categoria: Produto (segurança)
@@ -49,7 +49,7 @@ Método de verificação: Testar nomes válidos, desconhecidos e entradas com ca
 Versões/configuração: Lista: api, monitoring, management, database, monitoring-database.
 Evidência: A documentação geral descreve uma lista fixa de subsistemas. Implementação não conferida nesta revisão.
 ```
-RNF21 — Autorização por papel
+# RNF21 — Autorização por papel
 ```text
 RNF21 — Autorização por papel
 Categoria: Produto (segurança)
@@ -60,7 +60,7 @@ Método de verificação: Testar operações com administrador, usuário comum e
 Versões/configuração: JWT com validade de 7 dias, conforme documentação.
 Evidência: A documentação informa que a API de Gestão lê o papel do token. Limitação: um administrador rebaixado pode conservar acesso até a expiração do token. Implementação não conferida nesta revisão.
 ```
-RNF22 — Resposta antes de interromper a API de Gestão
+# RNF22 — Resposta antes de interromper a API de Gestão
 ```text
 RNF22 — Resposta antes de interromper a API de Gestão
 Categoria: Produto (confiabilidade)
@@ -71,7 +71,7 @@ Método de verificação: Executar stop e restart em ambiente de testes e verifi
 Versões/configuração: HTTP 202; integração com PM2.
 Evidência: A documentação geral descreve o envio antecipado da resposta. Implementação não conferida nesta revisão.
 ```
-RNF23 — Ausência de banco de dados próprio
+# RNF23 — Ausência de banco de dados próprio
 ```text
 RNF23 — Ausência de banco de dados próprio
 Categoria: Organizacional (arquitetura)
@@ -82,7 +82,7 @@ Método de verificação: Inspecionar dependências, configuração e infraestru
 Versões/configuração: JWT compartilhado com a Data API; API de Monitoramento.
 Evidência: A documentação geral descreve a API de Gestão como serviço sem persistência própria. Implementação não conferida nesta revisão.
 ```
-RNF24 — Portabilidade do acesso ao Docker
+# RNF24 — Portabilidade do acesso ao Docker
 ```text
 RNF24 — Portabilidade do acesso ao Docker
 Categoria: Produto (portabilidade)
@@ -93,7 +93,7 @@ Método de verificação: Executar a conexão nos dois sistemas operacionais e v
 Versões/configuração: Named pipe no Windows; socket Unix no Linux.
 Evidência: A documentação geral descreve a detecção automática do sistema operacional. Implementação não conferida nesta revisão.
 ```
-RNF25 — Tecnologias da API de Gestão e do painel
+# RNF25 — Tecnologias da API de Gestão e do painel
 ```text
 RNF25 — Tecnologias da API de Gestão e do painel
 Categoria: Organizacional (implementação)
@@ -104,7 +104,7 @@ Método de verificação: Inspecionar package.json, arquivos de lock e configura
 Versões/configuração: Node.js, TypeScript, Express, pm2, dockerode, React Native Web e Expo. SDK 58 mencionado na documentação geral; demais versões a confirmar nos manifests.
 Evidência: A documentação geral identifica a stack e a rota /admin. Implementação não conferida nesta revisão.
 ```
-RNF26 — Setup idempotente
+# RNF26 — Setup idempotente
 ```text
 RNF26 — Setup idempotente
 Categoria: Organizacional (implantação)
@@ -115,7 +115,7 @@ Método de verificação: Executar o script duas vezes em ambiente de teste e co
 Versões/configuração: PowerShell; Docker; arquivos .env; migrações da API de dados e schema de monitoramento.
 Evidência: A documentação geral identifica start-all.ps1 como script de setup. Implementação não conferida nesta revisão.
 ```
-RNF27 — Consistência dos segredos compartilhados
+# RNF27 — Consistência dos segredos compartilhados
 ```text
 RNF27 — Consistência dos segredos compartilhados
 Categoria: Produto (segurança)
@@ -126,7 +126,7 @@ Método de verificação: Inspecionar a geração dos segredos e comparar suas c
 Versões/configuração: JWT_SECRET; INTERNAL_API_KEY; arquivos .env; geração de 32 bytes.
 Evidência: A documentação geral descreve geração aleatória e replicação dos segredos. Implementação não conferida nesta revisão.
 ```
-RNF28 — Restrição de reset destrutivo
+# RNF28 — Restrição de reset destrutivo
 ```text
 RNF28 — Restrição de reset destrutivo
 Categoria: Produto (segurança e integridade)
@@ -137,7 +137,7 @@ Método de verificação: Inspecionar rotas e interfaces e verificar preservaç�
 Versões/configuração: Docker Compose; remoção explícita de volumes com docker compose down -v.
 Evidência: A documentação geral descreve o reset como operação manual no servidor. Implementação não conferida nesta revisão.
 ```
-RNF29 — Persistência e recuperação por volumes
+# RNF29 — Persistência e recuperação por volumes
 ```text
 RNF29 — Persistência e recuperação por volumes
 Categoria: Produto (confiabilidade)
