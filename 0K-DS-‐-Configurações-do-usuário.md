@@ -1,7 +1,7 @@
 ```text
 Incremento: 1
 Escopo: Configurações de usuário
-Responsável(eis): Cauê Watanabe de Campos
+Responsável(eis): Miguel Augusto Baptista
 ```
 
 # Troca de senha de usuário
