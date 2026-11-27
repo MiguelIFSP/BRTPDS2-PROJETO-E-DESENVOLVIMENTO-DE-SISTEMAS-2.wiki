@@ -6,13 +6,6 @@ Responsável(eis): Breno Nobre de Souza
 Estado: Finalizado
 Fontes: sistema/better-meet/src/app/usuario.tsx; sistema/better-meet/src/services/authService.ts; sistema/api/src/lib/auth.ts; sistema/api/src/services/organizacaoService.ts; sistema/better-meet/src/app/(tabs)/organizacao/index.tsx; sistema/better-meet/src/app/(tabs)/organizacao/[id].tsx
 ```
-
-Este bloco tem três casos: a pessoa se cadastra, solicita acesso a uma organização e o administrador gerencia as pessoas dentro dela.
-
-A troca de senha, a recuperação, os dados pessoais e o tema estão em [configuracoes_usuario_casos_de_uso.md](configuracoes_usuario_casos_de_uso.md). A organização em si começa no UC09, em [organizacao_casos_de_uso.md](organizacao_casos_de_uso.md).
-
-Há uma generalização: Administrador é um Usuário, então também cadastra e solicita acesso. Não há `include` nem `extend`.
-
 # Atores
 
 | Ator | Tipo | Generalização | Responsabilidade | Evidência |
