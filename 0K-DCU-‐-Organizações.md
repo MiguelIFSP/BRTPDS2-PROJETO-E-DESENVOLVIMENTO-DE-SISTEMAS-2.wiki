@@ -5,8 +5,6 @@ Responsável(eis): Cauê Watanabe de Campos
 Fontes: sistema/api/src/routes/organizacaoRoutes.ts; sistema/api/src/services/organizacaoService.ts; sistema/better-meet/src/app/(tabs)/organizacao/index.tsx; sistema/better-meet/src/app/(tabs)/organizacao/[id].tsx
 ```
 
-Este bloco é a organização em si: a pessoa solicita a criação, consulta e, quando pode, renomeia. O administrador aceita ou recusa. O criador exclui.
-
 # Atores
 
 | Ator | Tipo | Generalização | Responsabilidade | Evidência |
