@@ -56,12 +56,6 @@ Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste 
 O administrador ou o secretário da comissão redige, consultar, edita ou exporta a ata da reunião, com formatação textual, parágrafos e tabelas, e a salva, disponibilizando-a para votação.
 Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](LINK).
 
-# Consultar votações da reunião
-
-O administrador ou o usuário comum com vínculo à reunião vê as votações da reunião e, ao abrir uma, as opções e as contagens.
-
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Consultar-vota%C3%A7%C3%B5es-da-reuni%C3%A3o).
-
 # Votações
 Quem pode gerir a reunião cria ou encerra uma votação aberta, com título e de duas a seis opções. O usuário registra seu voto.
 Para mais detalhes, consulte os diagramas de caso de uso no [detalhamento deste tópico](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/Caso-de-Uso:-Criar-vota%C3%A7%C3%A3o).
