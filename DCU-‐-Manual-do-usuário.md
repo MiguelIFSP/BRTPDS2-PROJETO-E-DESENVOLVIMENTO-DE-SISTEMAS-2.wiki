@@ -1,6 +1,6 @@
 ```text
 Incremento: 3
-Escopo: RF29
+Escopo: RF27
 Responsável(eis): Miguel Augusto Baptista
 Fontes: sistema/better-meet/src/app/manual.tsx; sistema/better-meet/src/app/(tabs)/mais/index.tsx; sistema/better-meet/src/components/PrimeiroAcessoDialog.tsx; sistema/better-meet/src/content/manual/manualUsuario.ts; sistema/better-meet/src/utils/firstAccessWelcome.ts
 ```
