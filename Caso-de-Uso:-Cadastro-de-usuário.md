@@ -18,7 +18,7 @@ Este bloco é o cadastro da pessoa: ela cria a conta e entra com e-mail e senha.
 
 <img width="445" height="189" alt="image" src="https://github.com/user-attachments/assets/f0cfd39e-096d-4957-ad86-0c77f2ae43a7" />
 
-## Cadastrar no sistema
+## UC1 - Cadastrar no sistema
 
 - **Objetivo:** criar a conta na plataforma, ainda sem confirmar o e-mail.
 - **Atores:** Usuário. O Administrador também, pela generalização.
@@ -36,7 +36,7 @@ Este bloco é o cadastro da pessoa: ela cria a conta e entra com e-mail e senha.
 - **Relações UML:** associação com Usuário. Administrador alcança o caso pela generalização.
 - **Rastreabilidade:** `authService.signUp`; [DS-Cadastrar-Usuario.svg](Diagramas/DS-Cadastrar-Usuario.svg).
 
-## Solicitar acesso
+## UC2 - Solicitar acesso
 
 - **Objetivo:** entrar na conta com e-mail e senha. Este caso é o login. Ninguém aprova essa entrada.
 - **Atores:** Usuário. O Administrador também, pela generalização, na própria conta.
@@ -54,7 +54,7 @@ Este bloco é o cadastro da pessoa: ela cria a conta e entra com e-mail e senha.
 - **Relações UML:** associação com Usuário. Administrador alcança o caso pela generalização, só para a própria conta.
 - **Rastreabilidade:** `authService.signIn`; [DS-Solicitar-Acesso.svg](Diagramas/DS-Solicitar-Acesso.svg).
 
-## Gerenciar usuários
+## UC3 - Gerenciar usuários
 
 - **Objetivo:** o administrador inclui uma pessoa, muda o papel dela ou a remove.
 - **Atores:** Administrador.
