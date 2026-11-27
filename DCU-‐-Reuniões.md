@@ -16,7 +16,8 @@ Fontes: sistema/api/src/routes/reuniaoRoutes.ts; sistema/api/src/services/reunia
 
 ## Diagrama
 
-![Reuniões](Diagramas/DCU-Reunioes.svg)
+<img width="362" height="483" alt="image" src="https://github.com/user-attachments/assets/990ddacf-e1dc-47bf-b585-c42d39e5a6bd" />
+
 
 # UC27 - Consultar as reuniões
 
