@@ -1,6 +1,6 @@
 ```text
 Incremento: 2
-Escopo: RF27 a RF33
+Escopo: RF28 a RF34
 Responsável(eis): Cauê Watanabe de Campos
 Fontes: sistema/api/src/routes/reuniaoRoutes.ts; sistema/api/src/services/reuniaoService.ts; sistema/api/src/services/permissaoReuniaoService.ts; sistema/better-meet/src/app/(tabs)/(reunioes)/index.tsx; sistema/better-meet/src/app/(tabs)/(reunioes)/reuniao/[id].tsx
 ```
