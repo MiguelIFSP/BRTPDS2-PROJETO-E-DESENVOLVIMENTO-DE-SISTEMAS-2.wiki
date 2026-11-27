@@ -34,7 +34,7 @@ Este bloco é o cadastro da pessoa: ela cria a conta e entra com e-mail e senha.
 - **Fluxos alternativos e erros:** campo inválido não chama a API. E-mail já cadastrado recebe a mesma resposta 200: o app não diz que a conta existe. **Reenviar** chama `resendVerification`.
 - **Pós-condições (deste caso):** existe `User` e uma `Account` de credencial. A pessoa ainda não entra enquanto o e-mail não for confirmado.
 - **Relações UML:** associação com Usuário. Administrador alcança o caso pela generalização.
-- **Rastreabilidade:** `authService.signUp`; [DS-Cadastrar-Usuario.svg](Diagramas/DS-Cadastrar-Usuario.svg).
+- **Rastreabilidade:** `authService.signUp`;
 
 # UC2 - Solicitar acesso
 
@@ -52,7 +52,7 @@ Este bloco é o cadastro da pessoa: ela cria a conta e entra com e-mail e senha.
 - **Fluxos alternativos e erros:** campo inválido não chama a API. Senha vazia mostra "A senha é obrigatória." E-mail ou senha errados mostram "E-mail ou senha incorretos." E-mail ainda não confirmado abre o aviso "Seu e-mail ainda não foi confirmado..." e oferece **Reenviar e-mail**. Mais de 5 tentativas em 60 segundos responde 429 "Muitas tentativas. Aguarde alguns minutos e tente de novo."
 - **Pós-condições (deste caso):** existe sessão dessa conta, válida por 7 dias. O administrador não participa da entrada de outra pessoa.
 - **Relações UML:** associação com Usuário. Administrador alcança o caso pela generalização, só para a própria conta.
-- **Rastreabilidade:** `authService.signIn`; [DS-Solicitar-Acesso.svg](Diagramas/DS-Solicitar-Acesso.svg).
+- **Rastreabilidade:** `authService.signIn`;
 
 # UC3 - Gerenciar usuários
 
@@ -69,4 +69,4 @@ Este bloco é o cadastro da pessoa: ela cria a conta e entra com e-mail e senha.
 - **Fluxos alternativos e erros:** 404 "Usuário não encontrado. A pessoa precisa criar uma conta primeiro." 409 "Este usuário já é membro da organização." 403 "Somente criador, gerente ou moderador pode adicionar membros." 403 "Somente o criador pode promover ou rebaixar membros." 409 quando já existe o máximo de um gerente ou de dois moderadores. 400 "O criador não pode ser removido da organização."
 - **Pós-condições (deste caso):** a pessoa incluída entra como membro. O papel alterado respeita o teto. A pessoa removida perde o acesso. A conta dela na plataforma continua.
 - **Relações UML:** associação com Administrador.
-- **Rastreabilidade:** `addMember`, `updateMemberRole` e `removeMember`; [DS-Adicionar-Membro-Organizacao.svg](Diagramas/DS-Adicionar-Membro-Organizacao.svg); [DS-Alterar-Papel-Membro.svg](Diagramas/DS-Alterar-Papel-Membro.svg); [DS-Remover-Membro-Organizacao.svg](Diagramas/DS-Remover-Membro-Organizacao.svg).
+- **Rastreabilidade:** `addMember`, `updateMemberRole` e `removeMember`;
