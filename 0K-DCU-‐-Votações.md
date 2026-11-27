@@ -18,7 +18,8 @@ Este bloco é a votação de opções dentro da reunião. O dono da reunião cri
 
 ## Diagrama
 
-![Votações da reunião](Diagramas/DCU-Votacoes.svg)
+<img width="378" height="384" alt="image" src="https://github.com/user-attachments/assets/200e17b3-c9e7-4f24-bf5d-103d4756e235" />
+
 
 # UC17 - Consultar votações da reunião
 
