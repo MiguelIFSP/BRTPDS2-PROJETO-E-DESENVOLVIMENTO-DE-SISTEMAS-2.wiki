@@ -17,7 +17,7 @@ Este bloco é a lista consolidada da reunião. O dono, o administrador da plataf
 
 ## Diagrama
 
-![Lista de presença](Diagramas/DCU-Lista-Presenca.svg)
+<img width="379" height="293" alt="image" src="https://github.com/user-attachments/assets/6be15134-77b4-4332-9455-9b0860da5fc3" />
 
 # UC22 - Consultar a lista de presença
 
