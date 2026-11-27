@@ -6,7 +6,9 @@ Responsável(eis): Miguel Augusto Baptista
 
 # Acessar o manual
 
-<img width="676" height="551" alt="image" src="https://github.com/user-attachments/assets/2240e84e-8041-46f7-ad8a-23e87140b37a" />
+O diagrama mostra os dois caminhos até o manual, o primeiro login da conta no aparelho e a aba Mais, com as funções do código.
+
+![Diagrama de sequência — Acessar o manual](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DS-Acessar-Manual.svg)
 
 ---
 

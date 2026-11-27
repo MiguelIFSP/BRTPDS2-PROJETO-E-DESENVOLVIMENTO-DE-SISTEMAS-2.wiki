@@ -11,17 +11,17 @@ Este bloco é o manual lido dentro do aplicativo. A pessoa abre os capítulos pe
 
 | Ator | Tipo | Generalização | Responsabilidade | Evidência |
 |---|---|---|---|---|
-| Usuário | Humano | Nenhuma | Lê o manual e responde a apresentação inicial na própria conta | `ManualScreen`; `PrimeiroAcessoDialog` |
-| Administrador | Humano | Usuário | Faz o mesmo na própria conta | A tela não testa `Role` |
+| Usuário comum | Humano | Nenhuma | Lê o manual e responde a apresentação inicial na própria conta | `ManualScreen`; `PrimeiroAcessoDialog` |
+| Administrador | Humano | Nenhuma | Faz o mesmo na própria conta | A tela não testa `Role` |
 
 ## Diagrama
 
-![Manual do usuário](Diagramas/DCU-Manual.svg)
+![Diagrama de casos de uso — Acessar o manual](https://github.com/MiguelIFSP/BRTPDS2-PROJETO-E-DESENVOLVIMENTO-DE-SISTEMAS-2/wiki/images/DCU-Manual.svg)
 
 # UC29 - Acessar o manual
 
 - **Objetivo:** ler, no aplicativo, as orientações de reuniões, organizações e comissões.
-- **Atores:** Usuário. O Administrador também, pela generalização, na própria conta.
+- **Atores:** Usuário comum e Administrador, cada um na própria conta.
 - **RF relacionado:** RF29. RNF14.
 - **Gatilho:** toque em **Abrir manual do usuário**, na seção **Ajuda** da aba Mais, ou toque em **Sim, quero aprender** na apresentação inicial.
 - **Entradas:** sessão. Não há formulário.
@@ -32,7 +32,7 @@ Este bloco é o manual lido dentro do aplicativo. A pessoa abre os capítulos pe
   3. Cada capítulo traz o texto e os passos numerados.
 - **Fluxos alternativos e erros:** no primeiro login, o diálogo **Bem-vindo ao Better Meet!** oferece **Sim, quero aprender**, que abre o manual, e **Não / Fechar**. Tocar fora ou voltar também fecha. As duas saídas gravam que a apresentação já foi vista. Falha ao ler ou gravar essa marca só escreve aviso no console. A navegação segue.
 - **Pós-condições (deste caso):** nenhuma gravação no banco. A apresentação não volta nesta instalação para essa conta.
-- **Relações UML:** associação com Usuário. Administrador alcança o caso pela generalização.
+- **Relações UML:** associações com Usuário comum e com Administrador. Não há `include`, `extend` ou generalização.
 - **Rastreabilidade:** `ManualScreen` e `PrimeiroAcessoDialog`;
 
 ---
