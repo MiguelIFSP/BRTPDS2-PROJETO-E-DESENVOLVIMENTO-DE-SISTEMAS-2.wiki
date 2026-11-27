@@ -1,5 +1,5 @@
 ```text
-Incremento: 1
+Incremento: 2
 Escopo: RNF10 a RNF11
 Responsável(eis): Miguel Augusto Baptista
 Fontes: sistema/api/src/services/listaPresencaService.ts; sistema/api/src/services/permissaoReuniaoService.ts; sistema/api/prisma/schema.prisma
