@@ -16,7 +16,7 @@ Este bloco é o cadastro da pessoa: ela cria a conta e entra com e-mail e senha.
 
 ## Diagrama
 
-<img width="485" height="229" alt="image" src="https://github.com/user-attachments/assets/f0cfd39e-096d-4957-ad86-0c77f2ae43a7" />
+<img width="535" height="229" alt="image" src="https://github.com/user-attachments/assets/f0cfd39e-096d-4957-ad86-0c77f2ae43a7" />
 
 # UC1 - Cadastrar no sistema
 
