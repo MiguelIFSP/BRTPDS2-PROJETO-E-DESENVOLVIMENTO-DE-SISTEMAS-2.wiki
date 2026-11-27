@@ -18,5 +18,5 @@ Responsável(eis): Miguel Augusto Baptista
 
 # Exportar a lista em PDF
 
-<img width="795" height="556" alt="image" src="https://github.com/user-attachments/assets/e1b64893-6ea9-4e7b-82dd-9bd912e95be8" />
+<img width="797" height="368" alt="image" src="https://github.com/user-attachments/assets/df82e584-6323-489d-a9df-fbd57ced98d4" />
 
