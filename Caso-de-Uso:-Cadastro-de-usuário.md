@@ -7,8 +7,6 @@ Estado: Finalizado
 Fontes: sistema/better-meet/src/app/usuario.tsx; sistema/better-meet/src/services/authService.ts; sistema/api/src/lib/auth.ts; sistema/api/src/services/organizacaoService.ts; sistema/better-meet/src/app/(tabs)/organizacao/index.tsx; sistema/better-meet/src/app/(tabs)/organizacao/[id].tsx
 ```
 
-Os identificadores UC01 a UC16 também aparecem na documentação do Di1, em monitoramento e relatórios. Nesta entrega a numeração segue a ordem do curso: cadastro de usuário, configurações de usuário e, em seguida, organização. [A CONFIRMAR]
-
 Este bloco tem três casos: a pessoa se cadastra, solicita acesso a uma organização e o administrador gerencia as pessoas dentro dela.
 
 A troca de senha, a recuperação, os dados pessoais e o tema estão em [configuracoes_usuario_casos_de_uso.md](configuracoes_usuario_casos_de_uso.md). A organização em si começa no UC09, em [organizacao_casos_de_uso.md](organizacao_casos_de_uso.md).
