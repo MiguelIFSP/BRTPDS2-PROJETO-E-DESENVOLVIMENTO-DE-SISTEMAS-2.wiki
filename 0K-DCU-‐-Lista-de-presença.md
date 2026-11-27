@@ -1,7 +1,7 @@
 ```text
 Incremento: 1
 Escopo: RF22 a RF25
-Responsável(eis): Cauê Watanabe de Campos
+Responsável(eis): Miguel Augusto Baptista
 Fontes: sistema/api/src/services/listaPresencaService.ts; sistema/api/src/services/permissaoReuniaoService.ts; sistema/better-meet/src/app/(tabs)/(reunioes)/lista-presenca.tsx; sistema/better-meet/src/components/presenca/ListaPresencaButton.tsx
 ```
 
