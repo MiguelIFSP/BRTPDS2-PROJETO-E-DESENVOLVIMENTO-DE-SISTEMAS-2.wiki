@@ -1,5 +1,5 @@
 ```text
-Incremento: 1
+Incremento: 2
 Escopo: RNF15 a RNF16
 Responsável(eis): Cauê Watanabe de Campos
 Fontes: sistema/api/src/services/reuniaoService.ts; sistema/api/src/services/permissaoReuniaoService.ts; sistema/api/prisma/schema.prisma
